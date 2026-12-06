@@ -3,7 +3,7 @@ title: Cross-Platform MOC
 type: moc
 technology_family: Cross-Platform
 note_count: 12
-last_updated: '2026-10-29'
+last_updated: '2026-11-26'
 generated_by: pipeline-moc-v1
 ---
 
@@ -50,8 +50,21 @@ Curated map of Zoo entries in the **Cross-Platform** family.
 - `surface-code-logical-qubit` and `color-code-logical-qubit` are the geometry-and-decoder layer: both answer the threshold problem, but with different overhead, layout, and gate-transversality tradeoffs.
 - `bacon-shor-code`, `floquet-codes`, and `qldpc-codes` are the check-structure layer: they move complexity respectively into gauge redundancy, time-ordered measurements, or sparse nonlocal connectivity. Their code-level comparison belongs in [[codes-moc]]; their control, connectivity, and decoder consequences belong here.
 - `erasure-qubit` is the noise-model layer: it does not replace a code family so much as change the decoder assumptions under which the other logical encodings should be judged.
+- `bosonic-qubit` and `gkp-codes` are the inner-encoding layer: they turn one oscillator and its control stack into an effective qubit whose residual channel can then be handed to an outer code.
 - `classical-control` and `quantum-transduction` are the systems layer: one closes the real-time local feedback loop, the other opens the nonlocal modular-network loop.
 - `nuclear-magnetic-resonance-qubit` is the historical transfer layer: its shaped pulses, refocusing sequences, and early algorithm demonstrations helped establish portable control abstractions, even though its ensemble processor architecture did not scale.
+
+## Oscillator encoding is a channel-conversion layer
+
+The two bosonic entries belong in this cross-platform facet because an oscillator encoding is not tied to one processor material: [[gkp-codes]] now spans superconducting cavities, trapped-ion motion, and optical modes. Their architectural job is to convert a hardware-native continuous-variable error process into a discrete logical channel before an outer code and decoder see it.
+
+| Graph layer | Primary note | Question it answers | Handoff condition |
+|---|---|---|---|
+| Oscillator-encoding family | [[bosonic-qubit]] | Which oscillator code and ancilla/control stack best reshape photon loss, displacement noise, or dephasing? | Use [[bosonic-code-hierarchy]] to compare cat, binomial, GKP, and dual-rail routes, then state the effective logical channel each produces |
+| Specific displacement-to-syndrome map | [[gkp-codes]] | Can finite-energy grid states digitize small quadrature shifts with useful analog syndrome information? | Hand the residual logical Pauli channel—and any retained analog reliability—to the chosen outer-code decoder |
+| Hardware-wide protection | [[codes-moc]] | Which repeated checks and code geometry suppress the remaining faults across many effective qubits? | Return here when inner-code gain must be priced against outer-code overhead, feedback latency, and connectivity |
+
+This ordering prevents two category errors. First, “GKP versus surface code” is usually not a one-layer choice: GKP can be the inner oscillator code whose residual faults are corrected by an outer surface-code-like architecture. Second, a beyond-break-even bosonic memory is evidence that the inner layer improved one stored qubit, not by itself evidence that scalable logical operations, repeated inter-mode checks, or the full feedback loop are below threshold. Track the inner-code output through [[noise-bias-and-asymmetric-error-channels]] when hidden Pauli faults are directional and through [[erasure-error-vs-pauli-error]] when loss or leakage produces a reliable location flag.
 
 ## NMR as a portability test
 

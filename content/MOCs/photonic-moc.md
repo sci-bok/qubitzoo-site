@@ -3,7 +3,7 @@ title: Photonic MOC
 type: moc
 technology_family: Photonic
 note_count: 9
-last_updated: '2026-09-17'
+last_updated: '2026-11-25'
 generated_by: pipeline-moc-v1
 ---
 
@@ -68,6 +68,21 @@ The two layers are composable rather than mutually exclusive. Use the row to cho
 | [[continuous-variable-photonic-qubit]] | Do not route through discrete single-photon KLM by default; Gaussian mode transformations are deterministic but not universal alone | CV cluster states are native, with non-Gaussian resources or [[bosonic-code-hierarchy|bosonic encodings]] needed for fault tolerance | Keep separate from the discrete-qubit fusion branch unless a specific hybrid or GKP construction supplies the bridge |
 
 [[photonic-qubit]] does not occupy one cell: it is the carrier-level umbrella above the matrix. Likewise, [[linear-optical-photonic-qubit]], [[photonic-cluster-state-mbqc-qubit]], and [[fusion-based-photonic-qubit]] label columns rather than alternative encodings. This prevents a category error such as asking whether “dual rail or fusion based” is the better qubit—the former chooses a Hilbert-space encoding, while the latter chooses a resource-building architecture.
+
+## Where photonic determinism is paid for
+
+“Deterministic” refers to different layers in different photonic architectures. A deterministic single-mode transformation does not imply a deterministic entangling primitive, and a probabilistic resource builder can still support deterministic logical computation once heralded outcomes, redundancy, and feed-forward are included. Keep these layers separate:
+
+| Architecture | Deterministic primitive | Irreducibly probabilistic or noisy step | How the architecture absorbs it | Systems metric that decides whether the trade closes |
+|---|---|---|---|---|
+| [[linear-optical-photonic-qubit|KLM-style linear optics]] | Passive single-qubit mode transformations | Measurement-induced entangling gates | Ancilla photons, teleportation, offline resource preparation, and classical feed-forward raise effective success probability | Accepted entangling operation per injected photon, including ancilla, switching, delay, detector, and loss overhead |
+| [[photonic-cluster-state-mbqc-qubit|Cluster-state MBQC]] | Logical evolution after a suitable cluster exists, modulo tracked Pauli byproducts | Probabilistic fusion during offline cluster construction; adaptive measurement outcomes remain random | Build the entangled resource ahead of the computation, then use Pauli-frame tracking and basis feed-forward during measurement | Usable fault-tolerant cluster volume delivered per clock cycle after source, fusion, loss, and feed-forward constraints |
+| [[fusion-based-photonic-qubit|Fusion-based computing]] | Constant-size resource-state circuits and the decoder's treatment of heralded outcomes | Each Bell/fusion measurement has a substantial, known failure probability | Make failed fusions part of the lattice-level error model; redundancy and percolation replace gate-level success boosting | Logical spacetime volume per resource state after fusion failure, photon loss, and residual unflagged error are all included |
+| [[continuous-variable-photonic-qubit|Continuous-variable photonics]] | Gaussian transformations, homodyne detection, and large time-multiplexed cluster generation | Non-Gaussian state preparation plus finite-squeezing displacement noise | Supply GKP-like or other non-Gaussian resources and repeat analog error correction | Delivered squeezing and non-Gaussian-state rate at the logical layer, not raw Gaussian mode count |
+
+This ledger exposes the common systems boundary: every route exchanges a weak native photon-photon interaction for a **factory plus timing problem**. The factory may produce teleportation ancillas, cluster fragments, fusion resource states, or non-Gaussian CV states; the timing layer must detect outcomes, route or delay surviving modes, update the Pauli frame or measurement basis, and do so before optical loss erases the gain. “In-principle deterministic” is therefore only an architectural claim until the full accepted-resource rate and latency budget are stated.
+
+Use [[classical-hardware-moc]] when the limiting question becomes detector-to-decision latency, switching, or feed-forward closure rather than the optical encoding itself. Use [[threshold-theorem]] only after the probabilistic step has been translated into a decoder-visible channel and the factory overhead has been included; postselected component success is not a logical throughput metric.
 
 ## CV scale-claim ladder
 

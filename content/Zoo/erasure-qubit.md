@@ -5,7 +5,7 @@ technology_family: Cross-Platform
 moc_facets: [Codes]
 status: demonstrated
 figure_reviewed: true
-first_proposed_year: 2009
+first_proposed_year: 2022
 first_demonstrated_year: 2023
 keywords:
 - erasure qubit
@@ -90,7 +90,7 @@ Quantum-error-correction overhead depends not only on how often hardware fails b
 - Maintained roughly $99.8\%$ performance across repeated rounds using in-circuit cooling and re-initialization.
 
 **Erasure-aware logical neutral-atom circuits — Zhang et al. (2026):**
-- Demonstrated $[[4,2,2]]$ logical encoding with erasure correction during decoding, adaptive circuit execution using erasure information, and logical teleportation with conditionally selected ancillas.
+- Demonstrated $\left[\!\left[4,2,2\right]\!\right]$ logical encoding with erasure correction during decoding, adaptive circuit execution using erasure information, and logical teleportation with conditionally selected ancillas.
 - This was a qualitative frontier shift: erasure information was used actively in logical circuits rather than only for post-selection.
 
 **Metastable trapped-ion entangling gate — Quinn et al. (2026):**

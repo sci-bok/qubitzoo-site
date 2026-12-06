@@ -3,7 +3,7 @@ title: Superconducting MOC
 type: moc
 technology_family: Superconducting
 note_count: 20
-last_updated: '2026-10-29'
+last_updated: '2026-11-24'
 generated_by: pipeline-moc-v1
 ---
 
@@ -79,6 +79,20 @@ The baseline branch is easy to misread as a flat list of competing qubits. It is
 | [[flux-qubit]] | persistent-current branch | encoded in opposite circulating-current states, preserving strong magnetic coupling and large anharmonicity while trading against flux-noise sensitivity |
 
 This separation prevents three category errors: treating `xmon` as a new encoding instead of a transmon layout, treating `tunable-coupler` or `circuit-qed` as peer qubits, and treating `mergemon` as a protection mechanism rather than a compactness-and-participation trade. When the comparison is about the **carrier Hamiltonian**, start with `cooper-pair-box-charge-qubit`, `transmon`, `unimon-qubit`, `phase-qubit`, or `flux-qubit`. When it is about **processor wiring**, start with `xmon`, `gmon`, `tunable-coupler`, or `circuit-qed`.
+
+## Coupling-resource routing matrix
+
+The baseline branch also mixes an interaction mechanism, a packaged processor lineage, and a reusable component. Route by **what is being claimed to create and control the two-qubit interaction**, not by the fact that all three use circuit-QED language.
+
+| Graph route | Architectural role | Interaction control | Evidence that matters | Failure mode not captured by ON-state gate fidelity |
+|---|---|---|---|---|
+| [[circuit-qed]] → [[resonator-as-quantum-bus]] | Shared electromagnetic infrastructure and the passive virtual-photon bus mechanism | Qubit frequencies, detunings, and fixed qubit–mode couplings set the effective exchange | Coherent state transfer or an entangling operation between qubits sharing the mode, with the mediator disentangled at gate end | Always-on exchange / $ZZ$, mode crowding, Purcell loss, and spectator participation |
+| [[gmon]] | Historically specific Xmon-plus-tunable-coupling processor architecture | A dedicated flux-controlled coupling element switches the pair interaction while preserving the qubit lineage | Demonstrated coupling through zero, fast pair gates, and deployment in a larger calibrated lattice | The architecture name alone does not establish a quiet idle point, simultaneous operation, or low spectator error |
+| [[tunable-coupler]] | General coupling-component family spanning integrated, separate-mode, floating, multichip, and longer-range variants | Flux or another control coordinate changes direct and mediated interaction paths, often creating a cancellation point | ON/OFF exchange range, residual $ZZ$, leakage, spectator sensitivity, drift, and long-duration / simultaneous gate performance | An exchange zero need not coincide with the $ZZ$ zero; the added mode or nonlinear element brings its own flux noise, crosstalk, and calibration debt |
+
+The hierarchy is therefore: [[circuit-qed]] supplies the multi-mode framework; [[resonator-as-quantum-bus]] isolates the passive shared-mode mechanism; [[gmon]] names one influential packaged architecture; and [[tunable-coupler]] is the broader component class. A resonator-mediated interaction can itself be tunable, but that does not collapse these notes: the routing hinge is whether the claim is about the shared-mode mechanism, the Google/Xmon lineage, or the dedicated switching element and its processor-level error budget.
+
+For idle behavior, keep at least two ledgers. The exchange amplitude controls unwanted excitation swapping, while residual $ZZ$ accumulates conditional phase; their zeros can occur at different biases and can shift when spectators participate. A useful coupler comparison must therefore report the chosen operating point together with both interaction channels, rather than treating “OFF” as a single scalar property.
 
 ## What the historical branches actually proved
 

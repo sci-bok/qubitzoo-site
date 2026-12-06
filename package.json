@@ -18,6 +18,7 @@
     "check": "tsc --noEmit && npx prettier --check 'quartz/**/*.{ts,tsx,scss}' 'quartz.config.ts' 'quartz.layout.ts'",
     "format": "npx prettier . --write",
     "test": "tsx --test",
+    "validate:katex": "node scripts/assert-no-katex-errors.mjs public",
     "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1"
   },
   "engines": {

@@ -3,38 +3,45 @@ title: Changelog
 description: Recent changes to the Qubit Zoo site and source content (rolling 24h window).
 ---
 
-_Auto-generated at 2026-11-20T15:00:11.397Z (UTC). Covers the last 24 hours. If a window passes with no activity, sections will be empty._
+_Auto-generated at 2026-12-06T17:32:01.208Z (UTC). Covers the last 24 hours. If a window passes with no activity, sections will be empty._
 
 ## Public-facing site changes
 
 Commits to this site repo (qubitzoo-site) — these have already shipped or will ship on the next deploy.
 
-**12148180** · 2026-11-19 10:09:51 — audit tunable coupler entry 2026-11-19
-
-<details><summary>files (1)</summary>
-
-- `content/Zoo/tunable-coupler.md`
-
-</details>
-
+_No site commits in the last 24 hours._
 
 ## Source/content changes affecting the next publish
 
 Commits in the source vault touching `Zoo/`, `References/`, `Evergreen/`, `MOCs/`, `Figures/`. These are queued to appear on the site at the next sync + deploy.
 
-**aaa4ae90** · 2026-11-19 10:48:01 — zettel synthesis: distinguish bosonic bus closure
+**29caa57a** · 2026-12-06 12:30:40 — reconcile audited Zoo entries and references
 
-<details><summary>files (1)</summary>
+<details><summary>files (23)</summary>
 
-- `MOCs/trapped-ion-moc.md`
-
-</details>
-
-**fe53abec** · 2026-11-19 10:10:05 — sync tunable coupler audit metadata 2026-11-19
-
-<details><summary>files (1)</summary>
-
-- `Zoo/tunable-coupler.md`
+- `References/an-2026-hardware-efficient-erasure-error-detection.md`
+- `References/cornell-2026-siv-mechanical-control.md`
+- `References/debroux-2021-snv-coherence.md`
+- `References/goerlitz-2020-snv-spectroscopy.md`
+- `References/harris-2025-snv-electronuclear-interface.md`
+- `References/hung-2026-fast-dual-rail-erasure-detection.md`
+- `References/karapatzakis-2024-snv-superconducting-waveguide.md`
+- `References/klotz-2026-siv-nuclear-register.md`
+- `References/knaut-2024-siv-entanglement.md`
+- `References/kubica-2023-erasure-overhead.md`
+- `References/lin-2026-sustaining-high-fidelity-neutral-atom-circuits.md`
+- `References/liu-2026-converting-qubit-relaxation-erasures.md`
+- `References/manetsch-2025-tweezer-array-6100-atoms.md`
+- `References/nguyen-2019-siv-network.md`
+- `References/quinn-2026-metastable-ion-erasure-conversion.md`
+- `References/rosenthal-2023-snv-microwave-control.md`
+- `References/rosenthal-2024-snv-single-shot-readout.md`
+- `References/rozanov-2025-benchmarking-single-qubit-gates-neutral-atom.md`
+- `References/saffman-2010-quantum-information-rydberg.md`
+- `References/senoo-2025-high-fidelity-entanglement-multiqubit-mapping.md`
+- `References/zhang-2026-logical-erasure-neutral-atoms.md`
+- `Zoo/erasure-qubit.md`
+- `Zoo/neutral-atom-qubit.md`
 
 </details>
 
@@ -43,11 +50,16 @@ Commits in the source vault touching `Zoo/`, `References/`, `Evergreen/`, `MOCs/
 
 Commits in the pipeline/automation repo (qubit-zoo-zettelkasten). These capture backend fixes, audits, and build/report changes that may not be visible on the public site yet.
 
-**4807c19f** · 2026-11-19 10:09:58 — record tunable coupler deep audit 2026-11-19
+**0ee7afcb** · 2026-12-06 12:31:51 — harden Zoo publishing routes and figure inventory
 
-<details><summary>files (1)</summary>
+<details><summary>files (6)</summary>
 
-- `data/audit-tracker.json`
+- `README.md`
+- `data/figure-style-audit-2026-08-04.json`
+- `data/zoo-metrics.json`
+- `scripts/automation/send-morning-summary.sh`
+- `scripts/automation/weekly-zoo-review.sh`
+- `scripts/weekly-review.py`
 
 </details>
 
@@ -55,6 +67,6 @@ Commits in the pipeline/automation repo (qubit-zoo-zettelkasten). These capture 
 ## Pipeline status
 
 - **Status:** `degraded` (mode: `full`)
-- **Last run:** 2026-11-02 06:00:01 EST
-- **Papers added in last run:** 5
+- **Last run:** 2026-12-02 06:00:01 EST
+- **Papers added in last run:** 0
 - **Failing steps:** `discovery`

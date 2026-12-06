@@ -62,6 +62,9 @@ jobs:
       - name: Build Quartz
         run: npx quartz build
 
+      - name: Reject rendered KaTeX errors
+        run: npm run validate:katex
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

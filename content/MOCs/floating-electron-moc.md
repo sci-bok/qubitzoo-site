@@ -3,7 +3,7 @@ title: Floating Electron MOC
 type: moc
 technology_family: Floating Electron
 note_count: 1
-last_updated: '2026-09-05'
+last_updated: '2026-11-20'
 generated_by: pipeline-moc-v1
 ---
 
@@ -48,6 +48,18 @@ The platform's evidence is now strong enough that **single-qubit quality is no l
 | Spatial control | [[zheng-2025-neon-surface-morphology]] diagnoses morphology-selected traps; [[wang-2026-fast-neon-charge-control]] still reports an unintended site | The dominant integration problem is experimentally visible rather than hypothetical | A demonstrated deterministic loader; [[inui-2026-levitated-neon-arrays]] and [[surse-2026-deterministic-neon-trapping]] remain architecture proposals |
 
 This ladder changes the comparison question. The near-term discriminator is not whether an isolated eNe qubit can be coherent and fast; it is whether fabrication can place known electrons at designed sites with reproducible frequencies and separations, then turn the observed interactions into calibrated two-qubit gates. Keep proposed spin storage downstream of that test: a magnetic-field-compatible resonator is enabling infrastructure, not evidence that an electron-spin eNe qubit has been realized.
+
+## Determinism is a three-gate claim
+
+“Deterministic trapping” compresses three separate integration gates that should be tracked independently:
+
+| Gate | Current evidence | Claim boundary |
+|---|---|---|
+| **Site definition** — does the device specify where a confining minimum should exist? | [[zheng-2025-neon-surface-morphology]] experimentally shows that fabrication-induced morphology selects strongly coupled states. [[surse-2026-deterministic-neon-trapping]] and [[inui-2026-levitated-neon-arrays]] propose engineered routes away from accidental surface minima. | A designed potential in simulation, or a morphology–coupling correlation, is not yet repeatable site placement across fabricated devices. |
+| **Occupancy assignment** — can one electron be loaded into the intended minimum while parasitic sites remain empty? | [[wang-2026-fast-neon-charge-control]] reaches fast control in spin-compatible hardware but still observes trapping at an unintended site. | Fast control of whichever electron couples best does not demonstrate deterministic loading or background-electron suppression. |
+| **Register calibration** — do several intended sites yield addressable frequencies, known separations, and a calibrated entangling operation? | [[li-2026-interacting-neon-qubits]] establishes direct coupling and coherent multi-qubit operations in a three-qubit device. | Interaction spectroscopy and coherent bSWAP / cross-resonance signals are upstream of a reported two-qubit gate fidelity and reproducible array yield. |
+
+The gates are ordered but not interchangeable: engineered geometry can improve site definition without solving electron loading; a loaded multi-site device can reveal coupling without yet providing a benchmarked entangler. Route new evidence to the narrowest gate it actually closes rather than promoting the whole platform to “deterministic.”
 
 ## Coverage frontier
 

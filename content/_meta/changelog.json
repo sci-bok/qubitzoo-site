@@ -1,38 +1,43 @@
 {
   "schema": "qubitzoo.changelog.v1",
-  "generated_at_utc": "2026-11-20T15:00:11.397Z",
+  "generated_at_utc": "2026-12-06T17:32:01.208Z",
   "window_hours": 24,
   "site": {
     "repo_root": "/Users/scibok/.openclaw/workspace/repos/qubitzoo-site",
-    "commits": [
-      {
-        "sha": "12148180",
-        "iso": "2026-11-19T10:09:51-05:00",
-        "subject": "audit tunable coupler entry 2026-11-19",
-        "files": [
-          "content/Zoo/tunable-coupler.md"
-        ]
-      }
-    ]
+    "commits": []
   },
   "vault": {
     "repo_root": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten",
     "available": true,
     "commits": [
       {
-        "sha": "aaa4ae90",
-        "iso": "2026-11-19T10:48:01-05:00",
-        "subject": "zettel synthesis: distinguish bosonic bus closure",
+        "sha": "29caa57a",
+        "iso": "2026-12-06T12:30:40-05:00",
+        "subject": "reconcile audited Zoo entries and references",
         "files": [
-          "MOCs/trapped-ion-moc.md"
-        ]
-      },
-      {
-        "sha": "fe53abec",
-        "iso": "2026-11-19T10:10:05-05:00",
-        "subject": "sync tunable coupler audit metadata 2026-11-19",
-        "files": [
-          "Zoo/tunable-coupler.md"
+          "References/an-2026-hardware-efficient-erasure-error-detection.md",
+          "References/cornell-2026-siv-mechanical-control.md",
+          "References/debroux-2021-snv-coherence.md",
+          "References/goerlitz-2020-snv-spectroscopy.md",
+          "References/harris-2025-snv-electronuclear-interface.md",
+          "References/hung-2026-fast-dual-rail-erasure-detection.md",
+          "References/karapatzakis-2024-snv-superconducting-waveguide.md",
+          "References/klotz-2026-siv-nuclear-register.md",
+          "References/knaut-2024-siv-entanglement.md",
+          "References/kubica-2023-erasure-overhead.md",
+          "References/lin-2026-sustaining-high-fidelity-neutral-atom-circuits.md",
+          "References/liu-2026-converting-qubit-relaxation-erasures.md",
+          "References/manetsch-2025-tweezer-array-6100-atoms.md",
+          "References/nguyen-2019-siv-network.md",
+          "References/quinn-2026-metastable-ion-erasure-conversion.md",
+          "References/rosenthal-2023-snv-microwave-control.md",
+          "References/rosenthal-2024-snv-single-shot-readout.md",
+          "References/rozanov-2025-benchmarking-single-qubit-gates-neutral-atom.md",
+          "References/saffman-2010-quantum-information-rydberg.md",
+          "References/senoo-2025-high-fidelity-entanglement-multiqubit-mapping.md",
+          "References/zhang-2026-logical-erasure-neutral-atoms.md",
+          "Zoo/erasure-qubit.md",
+          "Zoo/neutral-atom-qubit.md"
         ]
       }
     ]
@@ -42,11 +47,16 @@
     "available": true,
     "commits": [
       {
-        "sha": "4807c19f",
-        "iso": "2026-11-19T10:09:58-05:00",
-        "subject": "record tunable coupler deep audit 2026-11-19",
+        "sha": "0ee7afcb",
+        "iso": "2026-12-06T12:31:51-05:00",
+        "subject": "harden Zoo publishing routes and figure inventory",
         "files": [
-          "data/audit-tracker.json"
+          "README.md",
+          "data/figure-style-audit-2026-08-04.json",
+          "data/zoo-metrics.json",
+          "scripts/automation/send-morning-summary.sh",
+          "scripts/automation/weekly-zoo-review.sh",
+          "scripts/weekly-review.py"
         ]
       }
     ]
@@ -54,9 +64,9 @@
   "pipeline": {
     "status": "degraded",
     "mode": "full",
-    "timestamp_utc": "2026-11-02T11:00:01Z",
-    "timestamp_local": "2026-11-02 06:00:01 EST",
-    "papers_added": 5,
+    "timestamp_utc": "2026-12-02T11:00:01Z",
+    "timestamp_local": "2026-12-02 06:00:01 EST",
+    "papers_added": 0,
     "failing_steps": [
       "discovery"
     ]

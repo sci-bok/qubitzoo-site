@@ -1,6 +1,6 @@
 {
   "schema": "qubitzoo.genealogy.v1",
-  "generated_at": "2026-11-20T15:00:11.535307+00:00",
+  "generated_at": "2026-12-06T17:32:01.331308+00:00",
   "nodes": [
     {
       "id": "0-pi-qubit",
@@ -330,7 +330,7 @@
       "id": "heavy-fluxonium-qubit",
       "title": "Heavy Fluxonium Qubit",
       "family": "Superconducting",
-      "year": 2019,
+      "year": 2018,
       "status": "demonstrated",
       "color": "#3b82f6",
       "influence": 0.8
@@ -626,7 +626,7 @@
     {
       "id": "siv-color-center-qubit",
       "title": "SiV / SnV Color Center Qubit",
-      "family": "Spin-Photon",
+      "family": "Color Center",
       "year": 2017,
       "status": "demonstrated",
       "color": "#6b7280",
@@ -871,8 +871,8 @@
       "target": "ferbo-qubit"
     },
     {
-      "source": "bifluxon-qubit",
-      "target": "heavy-fluxonium-qubit"
+      "source": "heavy-fluxonium-qubit",
+      "target": "bifluxon-qubit"
     },
     {
       "source": "cat-codes",
@@ -1071,8 +1071,8 @@
       "target": "cos2phi-qubit"
     },
     {
-      "source": "cos2phi-qubit",
-      "target": "heavy-fluxonium-qubit"
+      "source": "heavy-fluxonium-qubit",
+      "target": "cos2phi-qubit"
     },
     {
       "source": "cos2phi-qubit",
@@ -1159,11 +1159,23 @@
       "target": "erasure-qubit"
     },
     {
+      "source": "neutral-atom-qubit",
+      "target": "erasure-qubit"
+    },
+    {
       "source": "alkaline-earth-neutral-atom-clock-qubit",
       "target": "erasure-qubit"
     },
     {
+      "source": "trapped-ion-qubit",
+      "target": "erasure-qubit"
+    },
+    {
       "source": "surface-code-logical-qubit",
+      "target": "erasure-qubit"
+    },
+    {
+      "source": "qubit-readout",
       "target": "erasure-qubit"
     },
     {
@@ -1172,6 +1184,10 @@
     },
     {
       "source": "transmon",
+      "target": "erasure-qubit"
+    },
+    {
+      "source": "fluxonium",
       "target": "erasure-qubit"
     },
     {
@@ -1347,6 +1363,14 @@
       "target": "gmon"
     },
     {
+      "source": "gkp-codes",
+      "target": "heavy-fluxonium-qubit"
+    },
+    {
+      "source": "bosonic-qubit",
+      "target": "heavy-fluxonium-qubit"
+    },
+    {
       "source": "transmon",
       "target": "heavy-fluxonium-qubit"
     },
@@ -1493,10 +1517,6 @@
     {
       "source": "surface-code-logical-qubit",
       "target": "neutral-atom-qubit"
-    },
-    {
-      "source": "neutral-atom-qubit",
-      "target": "erasure-qubit"
     },
     {
       "source": "trapped-ion-qubit",
@@ -1693,10 +1713,6 @@
     {
       "source": "qubit-readout",
       "target": "neutral-atom-qubit"
-    },
-    {
-      "source": "qubit-readout",
-      "target": "erasure-qubit"
     },
     {
       "source": "nv-center-qubit",

@@ -1,6 +1,6 @@
 {
   "schema": "qubitzoo.fidelity_tracker.v1",
-  "generated_at": "2026-11-20T15:00:11.496384+00:00",
+  "generated_at": "2026-12-06T17:32:01.299140+00:00",
   "families": [
     {
       "name": "Superconducting",
@@ -58,29 +58,6 @@
             "T1": {
               "value_us": 99.99999999999999,
               "raw": "20\u2013100 \u03bcs"
-            }
-          }
-        },
-        {
-          "slug": "heavy-fluxonium-qubit",
-          "title": "Heavy Fluxonium Qubit",
-          "year": 2019,
-          "status": "demonstrated",
-          "influence": 0.8,
-          "metrics": {
-            "1Q_fidelity": {
-              "value": 99.9,
-              "raw": "99.9%+",
-              "ref": "[Somoroff et al. 2023](https://doi.org/10.1103/PhysRevLett.130.267001)"
-            },
-            "2Q_fidelity": {
-              "value": 99.2,
-              "raw": "99.2%",
-              "ref": "[Ficheux et al. 2021](https://doi.org/10.1103/PhysRevX.11.021026)"
-            },
-            "T1": {
-              "value_us": 1500.0,
-              "raw": "0.5\u20131.5 ms"
             }
           }
         },
@@ -530,74 +507,8 @@
       ]
     },
     {
-      "name": "Cross-Platform",
-      "entries": [
-        {
-          "slug": "erasure-qubit",
-          "title": "Erasure Qubit",
-          "year": 2022,
-          "status": "demonstrated",
-          "influence": 0.82,
-          "metrics": {
-            "2Q_fidelity": {
-              "value": 99.5,
-              "raw": "99.0\u201399.5%",
-              "ref": "[Scholl et al. 2023](https://doi.org/10.1038/s41586-023-06516-4)"
-            }
-          }
-        },
-        {
-          "slug": "color-code-logical-qubit",
-          "title": "Color-Code Logical Qubit",
-          "year": 2006,
-          "status": "demonstrated",
-          "influence": 0.77,
-          "metrics": {
-            "1Q_fidelity": {
-              "value": 99.0,
-              "raw": "99%+ (d=3)",
-              "ref": "[Ryan-Anderson et al. 2024](https://doi.org/10.1126/science.adp6016)"
-            },
-            "2Q_fidelity": {
-              "value": 99.0,
-              "raw": "~97\u201399% (d=3, small scale)",
-              "ref": "[Postler et al. 2022](https://doi.org/10.1038/s41586-022-04721-1)"
-            }
-          }
-        }
-      ]
-    },
-    {
       "name": "Neutral Atom",
       "entries": [
-        {
-          "slug": "neutral-atom-qubit",
-          "title": "Neutral Atom Qubit",
-          "year": 2000,
-          "status": "demonstrated",
-          "influence": 0.92,
-          "metrics": {
-            "1Q_fidelity": {
-              "value": 99.97,
-              "raw": "99.97%",
-              "ref": "[Bluvstein et al. 2024](https://doi.org/10.1038/s41586-023-06927-3)"
-            },
-            "2Q_fidelity": {
-              "value": 99.5,
-              "raw": "99.5%",
-              "ref": "[Bluvstein et al. 2024](https://doi.org/10.1038/s41586-023-06927-3)"
-            },
-            "readout": {
-              "value": 99.8,
-              "raw": "99.8%",
-              "ref": "[Bluvstein et al. 2024](https://doi.org/10.1038/s41586-023-06927-3)"
-            },
-            "T2": {
-              "value_us": 10000000.0,
-              "raw": "~10 s"
-            }
-          }
-        },
         {
           "slug": "rydberg-neutral-atom-qubit",
           "title": "Rydberg Neutral-Atom Qubit",
@@ -618,6 +529,53 @@
             "T1": {
               "value_us": 10000000.0,
               "raw": "1\u201310 s"
+            }
+          }
+        },
+        {
+          "slug": "neutral-atom-qubit",
+          "title": "Neutral Atom Qubit",
+          "year": 2000,
+          "status": "demonstrated",
+          "influence": 0.92,
+          "metrics": {
+            "1Q_fidelity": {
+              "value": 99.963,
+              "raw": "99.963%",
+              "ref": "[Rozanov et al. 2025](https://arxiv.org/abs/2509.06881)"
+            },
+            "readout": {
+              "value": 99.8,
+              "raw": "99.8%",
+              "ref": "[Bluvstein et al. 2024](https://doi.org/10.1038/s41586-023-06927-3)"
+            },
+            "T2": {
+              "value_us": 12600000.0,
+              "raw": "~10\u201312.6 s"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cross-Platform",
+      "entries": [
+        {
+          "slug": "color-code-logical-qubit",
+          "title": "Color-Code Logical Qubit",
+          "year": 2006,
+          "status": "demonstrated",
+          "influence": 0.77,
+          "metrics": {
+            "1Q_fidelity": {
+              "value": 99.0,
+              "raw": "99%+ (d=3)",
+              "ref": "[Ryan-Anderson et al. 2024](https://doi.org/10.1126/science.adp6016)"
+            },
+            "2Q_fidelity": {
+              "value": 99.0,
+              "raw": "~97\u201399% (d=3, small scale)",
+              "ref": "[Postler et al. 2022](https://doi.org/10.1038/s41586-022-04721-1)"
             }
           }
         }
