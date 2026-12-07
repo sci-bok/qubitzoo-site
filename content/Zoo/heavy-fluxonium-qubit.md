@@ -15,12 +15,12 @@ influence_score: 0.80
 last_updated: '2026-11-26'
 generated_by: scibok-curation
 verified_by: scibok-deep-audit-2026-11-26
-figure_reviewed: false
+figure_reviewed: true
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/heavy-fluxonium-qubit-figure.provenance.json"
-figure_reviewed_by: "Scibok deep audit 2026-11-26"
-figure_reviewed_at: "2026-11-26T15:09:50.962057+00:00"
+figure_reviewed_by: "Independent physics review 2026-12-07 (non-generating Codex reviewer)"
+figure_reviewed_at: "2026-12-07T15:09:58.129221+00:00"
 ---
 
 ## Figure

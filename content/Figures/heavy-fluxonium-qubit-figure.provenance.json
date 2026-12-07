@@ -2,13 +2,19 @@
   "artifact": {
     "media_type": "image/png",
     "path": "heavy-fluxonium-qubit-figure.png",
-    "sha256": "77b16ee5d31a3b359af7602884362e9f800a5126fef02bcfc73cd5716279d6e3"
+    "sha256": "401ead29a0a193c7e50733777b41700f88bfec4f52a08af95f3a0ea39d13c2b1"
   },
   "artifact_role": "primary",
-  "blueprint": null,
+  "blueprint": {
+    "media_type": "image/png",
+    "path": "/Users/scibok/.openclaw/workspace/repos/qubit-zoo-zettelkasten/data/figure-blueprints/2026-12-07/heavy-fluxonium-qubit-physics-blueprint.png",
+    "role": "physics-blueprint",
+    "sha256": "13891dd727043129cfce4f00a96abf6de6b10341cfaae435adea4f12a3f07975",
+    "strict": true
+  },
   "entry_slug": "heavy-fluxonium-qubit",
   "lineage": {
-    "candidate_path": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten/Figures/.candidates/heavy-fluxonium-qubit-figure-20260805T043811641152Z.png",
+    "candidate_path": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten/Figures/.candidates/heavy-fluxonium-qubit-figure-20261207T150732006669Z.png",
     "supersedes_file": "heavy-fluxonium-qubit-figure.png"
   },
   "renderer": {
@@ -19,17 +25,17 @@
   },
   "request": {
     "aspect_ratio": "4:3",
-    "generated_at": "2026-08-05T04:38:11.641152+00:00",
-    "id": "gen-1785904680-HQzaSblKrOunlxV96l9q",
-    "image_size": "1K",
-    "prompt_sha256": "d2cd5e8223f4dabe5e72877deb546fea7c22c7fead71c143534adfdc11b592bd",
+    "generated_at": "2026-12-07T15:07:32.006669+00:00",
+    "id": "gen-1796656035-7GJTqn9ejT1pf54tVaxL",
+    "image_size": "2K",
+    "prompt_sha256": "8c05c5a5b417596013c010109ada34b4a396a64fb5bbd1f18e8f55abac3acb2c",
     "source_media_type": "image/jpeg",
     "style_profile": "qubit-zoo-rich-explanatory-v1"
   },
   "review": {
-    "notes": "Approved rich explanatory Wave 2 plate after full-resolution scientific review. Central device/code structure, logical encoding, control, error mechanism, and readout/system consequence pass; minor ancillary typography is accepted.",
-    "reviewed_at": "2026-08-05T04:45:11.120239+00:00",
-    "reviewer": "Codex scientific visual audit 2026-08-05",
+    "notes": "Approved after independent full-resolution physics review. Panel (a) has exactly three parallel branches (C, one small JJ, one serial JJ-array superinductance) and no coil. Panel (b) correctly separates localized |L>,|R> basis states from normalized symmetric/antisymmetric half-flux eigenstates. Panel (c) preserves |0><|1><|2> ordering, upward nonadiabatic 0-to-1 fast-flux control, 1-to-2 plasmon-assisted readout, and virtual higher-level dispersive paths. The figure contains no competing Hamiltonian; the entry standard fluxonium Hamiltonian and protection limits were separately verified. Panel (d) correctly places finite-energy GKP states in the on-chip spiral resonator under heavy-fluxonium control with measurement-free QEC and exact Jha metrics. Rich-style and critical-label gates pass.",
+    "reviewed_at": "2026-12-07T15:09:58.129221+00:00",
+    "reviewer": "Independent physics review 2026-12-07 (non-generating Codex reviewer)",
     "status": "passed"
   },
   "schema_version": 1
