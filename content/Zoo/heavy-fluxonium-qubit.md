@@ -19,8 +19,8 @@ figure_reviewed: true
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/heavy-fluxonium-qubit-figure.provenance.json"
-figure_reviewed_by: "Independent physics review 2026-12-07 (non-generating Codex reviewer)"
-figure_reviewed_at: "2026-12-07T15:09:58.129221+00:00"
+figure_reviewed_by: "Independent physics review 2026-12-11 (non-generating Codex reviewer)"
+figure_reviewed_at: "2026-12-11T20:46:47.723077+00:00"
 ---
 
 ## Figure

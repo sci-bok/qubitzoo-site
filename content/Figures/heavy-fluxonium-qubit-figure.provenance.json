@@ -2,19 +2,19 @@
   "artifact": {
     "media_type": "image/png",
     "path": "heavy-fluxonium-qubit-figure.png",
-    "sha256": "401ead29a0a193c7e50733777b41700f88bfec4f52a08af95f3a0ea39d13c2b1"
+    "sha256": "411b38a2196ca9831ac3addc3f6112025485846c721339a888a334ba72eb2cfe"
   },
   "artifact_role": "primary",
   "blueprint": {
     "media_type": "image/png",
-    "path": "/Users/scibok/.openclaw/workspace/repos/qubit-zoo-zettelkasten/data/figure-blueprints/2026-12-07/heavy-fluxonium-qubit-physics-blueprint.png",
+    "path": "/Users/scibok/.openclaw/workspace/repos/qubit-zoo-zettelkasten/data/figure-blueprints/2026-12-11/heavy-fluxonium-qubit-physics-blueprint.png",
     "role": "physics-blueprint",
-    "sha256": "13891dd727043129cfce4f00a96abf6de6b10341cfaae435adea4f12a3f07975",
+    "sha256": "742f28d07858be94646e48cd32a2bb275ca539a86d2020cf087dd45d19450e61",
     "strict": true
   },
   "entry_slug": "heavy-fluxonium-qubit",
   "lineage": {
-    "candidate_path": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten/Figures/.candidates/heavy-fluxonium-qubit-figure-20261207T150732006669Z.png",
+    "candidate_path": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten/Figures/.candidates/heavy-fluxonium-qubit-figure-20261211T204455868942Z.png",
     "supersedes_file": "heavy-fluxonium-qubit-figure.png"
   },
   "renderer": {
@@ -25,17 +25,17 @@
   },
   "request": {
     "aspect_ratio": "4:3",
-    "generated_at": "2026-12-07T15:07:32.006669+00:00",
-    "id": "gen-1796656035-7GJTqn9ejT1pf54tVaxL",
+    "generated_at": "2026-12-11T20:44:55.868942+00:00",
+    "id": "gen-1797021880-cWfPxCuE9I6N4xQvlacA",
     "image_size": "2K",
-    "prompt_sha256": "8c05c5a5b417596013c010109ada34b4a396a64fb5bbd1f18e8f55abac3acb2c",
+    "prompt_sha256": "9e2cdf738d88e99b7fdaeb68972242882ff1f3dd0e6fa5c0525e3224f7061787",
     "source_media_type": "image/jpeg",
     "style_profile": "qubit-zoo-rich-explanatory-v1"
   },
   "review": {
-    "notes": "Approved after independent full-resolution physics review. Panel (a) has exactly three parallel branches (C, one small JJ, one serial JJ-array superinductance) and no coil. Panel (b) correctly separates localized |L>,|R> basis states from normalized symmetric/antisymmetric half-flux eigenstates. Panel (c) preserves |0><|1><|2> ordering, upward nonadiabatic 0-to-1 fast-flux control, 1-to-2 plasmon-assisted readout, and virtual higher-level dispersive paths. The figure contains no competing Hamiltonian; the entry standard fluxonium Hamiltonian and protection limits were separately verified. Panel (d) correctly places finite-energy GKP states in the on-chip spiral resonator under heavy-fluxonium control with measurement-free QEC and exact Jha metrics. Rich-style and critical-label gates pass.",
-    "reviewed_at": "2026-12-07T15:09:58.129221+00:00",
-    "reviewer": "Independent physics review 2026-12-07 (non-generating Codex reviewer)",
+    "notes": "Approved after independent full-resolution physics review. Panels (a) and (d) both show the defining three parallel branches: large C, one small JJ, and a serial JJ-array superinductance. Panel (b) correctly distinguishes localized |L>,|R> basis states from the normalized symmetric/antisymmetric half-flux eigenstates, and separates bit-flip/first-order flux-noise protection from residual dielectric, thermal, flux-noise, and control/readout limits. Panel (c) has correct |0><|1><|2> ordering, upward omega_01 and omega_12 paths, unambiguous nonadiabatic fast-flux association with omega_01, and plasmon-assisted virtual-level dispersive readout. No competing Hamiltonian is printed; the large-C/small-E_C/heavy-mass relation is correct. Panel (d) has a correctly drawn heavy-fluxonium controller, on-chip Archimedean spiral resonator, distinct finite-energy GKP grid-state inset, measurement-free QEC loop, and exact Jha metrics. The vague Heavy analogy callout and small Phl_d(t)/Phi_c pulse-label artifacts are ancillary and do not obscure central physics. Rich explanatory-style gate passes.",
+    "reviewed_at": "2026-12-11T20:46:47.723077+00:00",
+    "reviewer": "Independent physics review 2026-12-11 (non-generating Codex reviewer)",
     "status": "passed"
   },
   "schema_version": 1
