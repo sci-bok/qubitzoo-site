@@ -25,6 +25,10 @@ First complete experimental demonstration of a quantum algorithm. Implements Gro
 
 The formerly attached arXiv identifier `quant-ph/9801037` belongs to a different 1998 NMR paper and has been removed.
 
+## Links
+
+- **DOI:** [10.1103/PhysRevLett.80.3408](https://doi.org/10.1103/PhysRevLett.80.3408)
+
 ## Cited In
 
 - [[nuclear-magnetic-resonance-qubit]]

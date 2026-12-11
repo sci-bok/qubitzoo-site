@@ -32,6 +32,11 @@ tags:
 
 Demonstrates a partially protected fluxonium operated at zero external flux with a roughly $1\,\mu\text{H}$ superinductor. Resonant $4\pi$ phase slips couple wells differing by two fluxons while the qubit states retain different fluxon parity and nearly disjoint wavefunction support. The device achieved $T_1=177\pm3\,\mu\text{s}$ and Hahn-echo $T_2^E=75\pm5\,\mu\text{s}$ near a 3 GHz qubit frequency. This is a simpler, fluxonium-based bifluxon-tunnelling realization rather than the split-CPB Aharonov-Casher circuit demonstrated by Kalashnikov et al.
 
+## Links
+
+- **DOI:** [10.1103/PhysRevX.14.041014](https://doi.org/10.1103/PhysRevX.14.041014)
+- **arXiv:** [2402.04495](https://arxiv.org/abs/2402.04495)
+
 ## Cited In
 
 - [[bifluxon-qubit]]
