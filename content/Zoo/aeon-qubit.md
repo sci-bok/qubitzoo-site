@@ -153,7 +153,6 @@ Two-qubit entangling gates and resonator coupling have **not yet been experiment
 ## Linked Papers
 - [[shim-2016-aeon]]
 - [[divincenzo-2000-exchange-only]]
-- [[divincenzo-2000-universal-computation-exchange]]
 - [[doherty-2013-qubit-gates-resonant]]
 - [[knill-2000-theory-quantum-error-correction-general-noise]]
 - [[landig-2018-coherent-spin-photon]]

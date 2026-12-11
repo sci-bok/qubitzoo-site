@@ -91,7 +91,7 @@ where $\tau$ is the channel transparency, $\varphi$ the superconducting phase di
 
 - [[hays-2021-andreev-spin-qubit]]
 - [[aghaee-2021-majorana-spectroscopy]]
-- [[janvier-2015-coherent-manipulation-andreev]]
+- [[janvier-2015-andreev-coherent-control]]
 - [[larsen-2015-gatemon]]
 - [[buka-2026-search-for-majorana-bound]]
 - [[ilicin-2026-quasiparticle-resolved-variational-theory-of]]

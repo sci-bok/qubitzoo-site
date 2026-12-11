@@ -194,6 +194,7 @@ State-of-the-art snapshot (October 2026): planar tantalum-on-silicon transmons h
 - [[huang-2026-high-fidelity-and-robust-controlled-z]]
 - [[uchida-2026-epitaxial-nbn-junction-based-self-shunted]]
 - [[gao-2026-nonreciprocal-generation-of-bell]]
+- [[arnaldi-2026-the-qick-box-a]]
 
 ## Evergreen context
 

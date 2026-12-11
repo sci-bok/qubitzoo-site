@@ -168,7 +168,6 @@ Trapped ions offer natural identical qubits (every $^{171}\text{Yb}^+$ ion is id
 - [[wang-2017-single-qubit-quantum-memory]]
 - [[smith-2024-single-qubit-gate-errors]]
 - [[olmschenk-2007-yb171-qubit]]
-- [[wang-2017-ten-minute-coherence]]
 - [[pi-2026-beyond-ten-hour-coherence]]
 - [[dasu-2026-beyond-break-even]]
 - [[wahl-2026-ion-trap-on-borosilicate]]

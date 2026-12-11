@@ -143,6 +143,7 @@ up to sign conventions and higher-level corrections. The interaction is approxim
 - [[spring-2026-low-leakage-superconducting-qubit-measurement]]
 - [[laine-2026-high-fidelity-dispersive-spin-sensing]]
 - [[xin-2026-improved-error-correction-leakage-reduction]]
+- [[morales-hashemi-2026-what-must-a-quantum-memory]]
 
 ## Evergreen context
 

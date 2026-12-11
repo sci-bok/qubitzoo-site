@@ -145,7 +145,7 @@ Thus $J_{12}$ and $J_{23}$ generate rotations about axes separated by $120^\circ
 - J. D. Broz, J. C. Hoke, E. Acuna, and J. R. Petta, “Leakage-protected idle operation of a triangular exchange-only spin qubit,” [PRX Quantum 7, 020324 (2026)](https://doi.org/10.1103/sljc-cmdw) — [arXiv:2603.06320](https://arxiv.org/abs/2603.06320)
 
 ## Linked Papers
-- [[divincenzo-2000-universal-computation-exchange]]
+- [[divincenzo-2000-exchange-only]]
 - [[kempe-2001-theory-decoherence-free]]
 - [[fong-2011-universal-exchange-only]]
 - [[medford-2013-self-consistent-measurement]]
