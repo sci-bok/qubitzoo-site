@@ -2,19 +2,19 @@
   "artifact": {
     "media_type": "image/png",
     "path": "heavy-fluxonium-qubit-figure.png",
-    "sha256": "411b38a2196ca9831ac3addc3f6112025485846c721339a888a334ba72eb2cfe"
+    "sha256": "1214afc4065d7ac516fc2a27d535e3d4c597881d4169b70a32754dc75e891a32"
   },
   "artifact_role": "primary",
   "blueprint": {
     "media_type": "image/png",
-    "path": "/Users/scibok/.openclaw/workspace/repos/qubit-zoo-zettelkasten/data/figure-blueprints/2026-12-11/heavy-fluxonium-qubit-physics-blueprint.png",
+    "path": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten/Figures/heavy-fluxonium-qubit-figure.png",
     "role": "physics-blueprint",
-    "sha256": "742f28d07858be94646e48cd32a2bb275ca539a86d2020cf087dd45d19450e61",
+    "sha256": "411b38a2196ca9831ac3addc3f6112025485846c721339a888a334ba72eb2cfe",
     "strict": true
   },
   "entry_slug": "heavy-fluxonium-qubit",
   "lineage": {
-    "candidate_path": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten/Figures/.candidates/heavy-fluxonium-qubit-figure-20261211T204455868942Z.png",
+    "candidate_path": "/Users/scibok/.openclaw/workspace/repos/qubit-zettelkasten/Figures/.candidates/heavy-fluxonium-qubit-figure-20261217T150854561804Z.png",
     "supersedes_file": "heavy-fluxonium-qubit-figure.png"
   },
   "renderer": {
@@ -25,17 +25,17 @@
   },
   "request": {
     "aspect_ratio": "4:3",
-    "generated_at": "2026-12-11T20:44:55.868942+00:00",
-    "id": "gen-1797021880-cWfPxCuE9I6N4xQvlacA",
+    "generated_at": "2026-12-17T15:08:54.561804+00:00",
+    "id": "gen-1797520119-pceN9qJlUHaqrRMpwFcJ",
     "image_size": "2K",
-    "prompt_sha256": "9e2cdf738d88e99b7fdaeb68972242882ff1f3dd0e6fa5c0525e3224f7061787",
+    "prompt_sha256": "08511445f635309c03167343cf8acb908511da3ec09d1b854703b9bd479c1b36",
     "source_media_type": "image/jpeg",
     "style_profile": "qubit-zoo-rich-explanatory-v1"
   },
   "review": {
-    "notes": "Approved after independent full-resolution physics review. Panels (a) and (d) both show the defining three parallel branches: large C, one small JJ, and a serial JJ-array superinductance. Panel (b) correctly distinguishes localized |L>,|R> basis states from the normalized symmetric/antisymmetric half-flux eigenstates, and separates bit-flip/first-order flux-noise protection from residual dielectric, thermal, flux-noise, and control/readout limits. Panel (c) has correct |0><|1><|2> ordering, upward omega_01 and omega_12 paths, unambiguous nonadiabatic fast-flux association with omega_01, and plasmon-assisted virtual-level dispersive readout. No competing Hamiltonian is printed; the large-C/small-E_C/heavy-mass relation is correct. Panel (d) has a correctly drawn heavy-fluxonium controller, on-chip Archimedean spiral resonator, distinct finite-energy GKP grid-state inset, measurement-free QEC loop, and exact Jha metrics. The vague Heavy analogy callout and small Phl_d(t)/Phi_c pulse-label artifacts are ancillary and do not obscure central physics. Rich explanatory-style gate passes.",
-    "reviewed_at": "2026-12-11T20:46:47.723077+00:00",
-    "reviewer": "Independent physics review 2026-12-11 (non-generating Codex reviewer)",
+    "notes": "PASS \u2014 independent non-generating full-resolution review passed both three-branch heavy-fluxonium circuits, localized-basis versus half-flux eigenstates, omega_01 fast-flux control and omega_12 plasmon-assisted readout endpoints, Hamiltonian/heavy-mass consistency, explicit protection limits, and the complete planar-GKP consequence. The Jha footer is legible and correctly identifies the Pauli-averaged corrected/uncorrected ratio 1.59\u00b10.05 (35.3\u00b10.9 to 56.2\u00b11.0 us) and below-break-even status. Exact Lin, Zhang, Somoroff, and Jha metrics and title-page authors match the primary sources; only minor ancillary label artifacts remain.",
+    "reviewed_at": "2026-12-17T15:10:41.455005+00:00",
+    "reviewer": "Independent physics review 2026-12-17 (non-generating Codex reviewer)",
     "status": "passed"
   },
   "schema_version": 1

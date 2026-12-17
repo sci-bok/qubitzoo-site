@@ -19,8 +19,8 @@ figure_reviewed: true
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/heavy-fluxonium-qubit-figure.provenance.json"
-figure_reviewed_by: "Independent physics review 2026-12-11 (non-generating Codex reviewer)"
-figure_reviewed_at: "2026-12-11T20:46:47.723077+00:00"
+figure_reviewed_by: "Independent physics review 2026-12-17 (non-generating Codex reviewer)"
+figure_reviewed_at: "2026-12-17T15:10:41.455005+00:00"
 ---
 
 ## Figure
@@ -72,8 +72,8 @@ Heavy fluxonium targets hardware-level suppression of bit-flip errors without gi
 
 **Planar bosonic error correction — Jha et al. (2026, preprint):**
 - Coupled a heavy-fluxonium control qubit with $451\pm70\,\mu\mathrm{s}$ bit-flip lifetime to an on-chip Archimedean spiral resonator.
-- Prepared and stabilized finite-energy GKP states with measurement-free error correction, extending the Pauli-averaged logical lifetime by $1.59\pm0.05$.
-- Demonstrated the first standalone bosonic QEC experiment in a fully planar superconducting architecture.
+- Prepared and stabilized finite-energy GKP states with measurement-free error correction. The corrected-to-uncorrected Pauli-averaged GKP lifetime ratio was $1.59\pm0.05$ ($35.3\pm0.9$ to $56.2\pm1.0\,\mu\mathrm{s}$).
+- Demonstrated the first standalone bosonic QEC experiment in a fully planar superconducting architecture, but did not yet exceed break-even relative to the Fock qubit or fluxonium controller.
 
 ## Key Metrics
 
@@ -84,7 +84,7 @@ Heavy fluxonium targets hardware-level suppression of bit-flip errors without gi
 | 1Q physical-gate fidelity | $99.991(1)\%$ | Average gate fidelity | [Somoroff et al. 2023](https://doi.org/10.1103/PhysRevLett.130.267001) |
 | Fast-flux 1Q gates | $99.8\%$ in 20–60 ns | 14 MHz heavy fluxonium; nonadiabatic Landau-Zener control | [Zhang et al. 2021](https://doi.org/10.1103/PhysRevX.11.011010) |
 | Planar GKP control-qubit lifetime | $451\pm70\,\mu\mathrm{s}$ | Heavy-fluxonium bit-flip lifetime | [Jha et al. 2026](https://arxiv.org/abs/2609.26880) |
-| Planar GKP logical-lifetime gain | $1.59\pm0.05$ | Measurement-free QEC with an on-chip spiral resonator; preprint | [Jha et al. 2026](https://arxiv.org/abs/2609.26880) |
+| Planar GKP corrected/uncorrected lifetime ratio | $1.59\pm0.05$ | Pauli-averaged GKP lifetime, $35.3\pm0.9$ to $56.2\pm1.0\,\mu\mathrm{s}$; below break-even; preprint | [Jha et al. 2026](https://arxiv.org/abs/2609.26880) |
 
 ## References
 
