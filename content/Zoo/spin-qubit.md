@@ -207,6 +207,15 @@ Semiconductor spin qubits promise integration with existing CMOS fabrication inf
 - [[murphy-2026-radio-frequency-electron-cascade-in]]
 - [[johannsen-2026-exact-fermionic-matrix-elements]]
 - [[incerti-medici-2026-towards-optimal-routing-strategies]]
+- [[wang-2026-full-edge-control-of]]
+- [[abdullah-2026-energy-filtered-readout-preserves-gap-enhanced]]
+- [[bharadwaj-2026-a-resonant-tunneling-quantum-dot]]
+- [[adriano-2026-quantum-simulation-of-electronic]]
+- [[studenikin-2026-sound-wave-interference-reveals-the]]
+- [[yu-2026-kinetic-cluster-embedding-for]]
+- [[rychetsky-2026-fno-based-inverse-co-design-of]]
+- [[lefloic-2026-trapping-photo-carriers-in-undoped]]
+- [[wiedemann-2026-near-quantum-limited-readout-for-the]]
 
 ## Evergreen context
 

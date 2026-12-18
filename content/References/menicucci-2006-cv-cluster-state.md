@@ -25,6 +25,11 @@ tags:
 
 Generalizes the cluster-state model of quantum computation from discrete to continuous variables. Shows that CV cluster states combined with homodyne detection enable arbitrary multimode Gaussian transformations. Universality requires any single non-Gaussian measurement. Proposes an optical implementation using squeezed-light sources, linear optics, and homodyne detection.
 
+## Links
+
+- **DOI:** [10.1103/PhysRevLett.97.110501](https://doi.org/10.1103/PhysRevLett.97.110501)
+- **arXiv:** [quant-ph/0605198](https://arxiv.org/abs/quant-ph/0605198)
+
 ## Cited In
 
 - [[continuous-variable-photonic-qubit]]

@@ -128,6 +128,7 @@ Compared with earlier lumped-element proposals, lithographic transmission-line r
 - [[rathnakaran-2026-squeezing-fueled-quantum-otto-engine]]
 - [[wang-2026-quantum-simulation-of-the]]
 - [[kulikov-2026-arbitrary-phase-cz-gate-and]]
+- [[somech-2026-collectively-pumped-superradiant-laser]]
 
 ## Evergreen context
 

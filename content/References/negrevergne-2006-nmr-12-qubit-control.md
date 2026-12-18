@@ -15,6 +15,11 @@ tags: [NMR, quantum control, 12 qubits, pseudo-pure state]
 
 Liquid-state NMR control benchmark extended to 12 nuclear spins. The experiment prepared a 12-coherence (pseudo-pure cat) state and decoded it to an 11-qubit-plus-one-qutrit labeled pseudo-pure state. It demonstrates sophisticated coherent control, not efficient scalable initialization or readout.
 
+## Links
+
+- **DOI:** [10.1103/PhysRevLett.96.170501](https://doi.org/10.1103/PhysRevLett.96.170501)
+- **arXiv:** [quant-ph/0603248](https://arxiv.org/abs/quant-ph/0603248)
+
 ## Cited In
 
 - [[nuclear-magnetic-resonance-qubit]]

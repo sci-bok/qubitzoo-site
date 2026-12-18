@@ -25,6 +25,10 @@ tags:
 
 Demonstrates quantum nondemolition measurement of a single Er³⁺ ion qubit spin state with 94.6% single-shot readout fidelity. Cavity enhancement of the cycling transition enables high-fidelity projective measurement despite the weak oscillator strength of 4f–4f transitions. Demonstrates coherent spin dynamics and quantum jumps from optical pumping.
 
+## Links
+
+- **DOI:** [10.1038/s41467-020-15138-7](https://doi.org/10.1038/s41467-020-15138-7)
+
 ## Cited In
 
 - [[rare-earth-ion-qubit]]

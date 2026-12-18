@@ -15,6 +15,11 @@ tags: [NMR, quantum simulation, superchannels, open systems]
 
 Experimental simulation of qubit superchannels on a liquid-state NMR processor. The work illustrates NMR's continuing role as a precise small-system testbed for open-system protocols while explicitly retaining its qubit-number and sampling limitations.
 
+## Links
+
+- **DOI:** [10.1088/1367-2630/ad1c91](https://doi.org/10.1088/1367-2630/ad1c91)
+- **arXiv:** [2308.14262](https://arxiv.org/abs/2308.14262)
+
 ## Cited In
 
 - [[nuclear-magnetic-resonance-qubit]]

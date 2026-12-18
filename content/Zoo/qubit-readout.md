@@ -144,6 +144,9 @@ up to sign conventions and higher-level corrections. The interaction is approxim
 - [[laine-2026-high-fidelity-dispersive-spin-sensing]]
 - [[xin-2026-improved-error-correction-leakage-reduction]]
 - [[morales-hashemi-2026-what-must-a-quantum-memory]]
+- [[tongloy-2026-reading-why-born-measured-attention]]
+- [[kim-2026-dynamite-dynamic-measurement-scheduling]]
+- [[wu-2026-optimal-finite-copy-readout-of]]
 
 ## Evergreen context
 

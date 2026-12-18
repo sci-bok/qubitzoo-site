@@ -195,6 +195,11 @@ State-of-the-art snapshot (October 2026): planar tantalum-on-silicon transmons h
 - [[uchida-2026-epitaxial-nbn-junction-based-self-shunted]]
 - [[gao-2026-nonreciprocal-generation-of-bell]]
 - [[arnaldi-2026-the-qick-box-a]]
+- [[tian-2026-resetting-a-superconducting-qubit]]
+- [[harutyunyan-2026-multirobust-control-pulses-designed]]
+- [[kim-2026-parametric-mathrm-cz-gates-in]]
+- [[kim-2026-superconducting-qubits-as-quantum]]
+- [[bugu-2026-persistent-level-resolved-transmon-population]]
 
 ## Evergreen context
 

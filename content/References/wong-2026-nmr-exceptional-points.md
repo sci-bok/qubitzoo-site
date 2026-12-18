@@ -14,6 +14,11 @@ tags: [NMR, quantum channels, exceptional points, open systems]
 
 Single-qubit quantum-channel interpolation implemented on an NMR processor. The experiment observed second-order exceptional points with process fidelities above 93% and extended the construction to third-order exceptional points.
 
+## Links
+
+- **DOI:** [10.1038/s41534-026-01205-2](https://doi.org/10.1038/s41534-026-01205-2)
+- **arXiv:** [2507.16049](https://arxiv.org/abs/2507.16049)
+
 ## Cited In
 
 - [[nuclear-magnetic-resonance-qubit]]

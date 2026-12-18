@@ -23,6 +23,11 @@ tags:
 
 Demonstrates deterministic continuous-variable cluster states with one-, two-, and three-dimensional connectivity in time-frequency modes, verified through Gaussian-state tomography, nullifier measurements, and full-inseparability tests.
 
+## Links
+
+- **DOI:** [10.1038/s41566-025-01631-2](https://doi.org/10.1038/s41566-025-01631-2)
+- **arXiv:** [2309.05437](https://arxiv.org/abs/2309.05437)
+
 ## Cited In
 
 - [[continuous-variable-photonic-qubit]]

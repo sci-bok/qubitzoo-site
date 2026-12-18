@@ -117,6 +117,7 @@ Standard bosonic codes (like GKP) require complex active error correction. The c
 - [[kinase-2026-mode-selective-micromotion-compensation-via]]
 - [[yurtseven-2026-bias-preserving-entanglement-of-kerr-cat]]
 - [[kim-2026-performance-analysis-of-cat]]
+- [[hazanov-2026-autonomous-cooling-of-kerr-cat]]
 
 ## Evergreen context
 

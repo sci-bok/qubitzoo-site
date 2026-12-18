@@ -178,6 +178,7 @@ Trapped ions offer natural identical qubits (every $^{171}\text{Yb}^+$ ion is id
 - [[wu-2026-trapped-ion-quantum-networking]]
 - [[li-2026-coherent-optical-control-of]]
 - [[iseke-2026-void-free-through-glass-vias-for]]
+- [[maiti-2026-dynamically-modulated-light-matter-interactions]]
 
 ## Evergreen context
 

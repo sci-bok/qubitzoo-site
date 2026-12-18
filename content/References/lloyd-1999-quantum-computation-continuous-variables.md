@@ -20,6 +20,11 @@ tags:
 
 Establishes necessary and sufficient conditions for universal continuous-variable quantum computation and gives an optical construction using Gaussian linear optics and squeezing supplemented by a nonlinear interaction.
 
+## Links
+
+- **DOI:** [10.1103/PhysRevLett.82.1784](https://doi.org/10.1103/PhysRevLett.82.1784)
+- **arXiv:** [quant-ph/9810082](https://arxiv.org/abs/quant-ph/9810082)
+
 ## Cited In
 
 - [[continuous-variable-photonic-qubit]]

@@ -98,6 +98,7 @@ which implements rotations about the $X$ axis of the logical Bloch sphere. Combi
 - [[knill-2001-klm]]
 - [[grassl-1997-codes-quantum-erasure-channel]]
 - [[reck-1994-experimental-realization-any]]
+- [[letty-2026-from-fabrication-disorder-to]]
 
 ## Evergreen context
 

@@ -1,26 +1,26 @@
 {
   "schema": "qubitzoo.content_sync.v1",
-  "synced_at_utc": "2026-12-11T20:35:19.534550+00:00",
+  "synced_at_utc": "2026-12-18T15:00:10.090687+00:00",
   "source": {
     "vault_repo": "/Users/scibok/.openclaw/workspace/repos/qubit-zoo-zettelkasten/../qubit-zettelkasten",
-    "vault_head": "e46d0e17242e7c28dfba03e564f0d871bca5a208",
+    "vault_head": "8277681ac581b3c412e0ba6d32205cb9c21ddaa3",
     "pipeline_summary": "/Users/scibok/.openclaw/workspace/repos/qubit-zoo-zettelkasten/data/reports/latest-run-summary.json",
-    "pipeline_run_timestamp_utc": "2026-12-07T11:00:01Z",
-    "pipeline_run_timestamp_local": "2026-12-07 06:00:01 EST",
-    "pipeline_run_status": "degraded",
+    "pipeline_run_timestamp_utc": "2026-12-18T11:00:03Z",
+    "pipeline_run_timestamp_local": "2026-12-18 06:00:03 EST",
+    "pipeline_run_status": "ok",
     "pipeline_run_mode": "full"
   },
   "counts": {
     "vault": {
       "zoo": 82,
-      "references": 651,
+      "references": 678,
       "evergreen": 24,
       "mocs": 16,
       "figures": 192
     },
     "site_content": {
       "zoo": 82,
-      "references": 651,
+      "references": 678,
       "evergreen": 24,
       "mocs": 16,
       "figures": 192

@@ -123,6 +123,7 @@ NV centers operate at room temperature, can be optically initialized and read ou
 - [[kozodaev-2026-squeezing-for-dispersive-readout]]
 - [[rana-2026-spin-bath-mediated-long-lived]]
 - [[ivanov-2026-experimental-benchmarking-of-a]]
+- [[wang-2026-adaptive-self-optimization-of-polarization]]
 
 ## Evergreen context
 

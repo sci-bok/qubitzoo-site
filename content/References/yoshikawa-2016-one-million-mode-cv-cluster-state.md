@@ -27,6 +27,11 @@ tags:
 
 Extends the earlier time-domain-multiplexed continuous-variable cluster-state experiment by using continuous phase-feedback control to overcome long-term optical drift. The system successively generates and verifies a fully inseparable dual-rail cluster state containing more than one million optical qumodes.
 
+## Links
+
+- **DOI:** [10.1063/1.4962732](https://doi.org/10.1063/1.4962732)
+- **arXiv:** [1606.06688](https://arxiv.org/abs/1606.06688)
+
 ## Cited In
 
 - [[continuous-variable-photonic-qubit]]

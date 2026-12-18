@@ -54,6 +54,10 @@ tags:
 
 Demonstrates an integrated silicon-nitride source of optical GKP states at 1550 nm using photon-number-resolving detection. The states show at least four resolved peaks in each quadrature and a $3 \times 3$ lattice of negative-Wigner-function regions, while remaining outside the fault-tolerant regime because of optical loss.
 
+## Links
+
+- **DOI:** [10.1038/s41586-025-09044-5](https://doi.org/10.1038/s41586-025-09044-5)
+
 ## Cited In
 
 - [[continuous-variable-photonic-qubit]]

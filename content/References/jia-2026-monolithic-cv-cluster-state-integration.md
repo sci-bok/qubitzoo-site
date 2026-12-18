@@ -29,6 +29,10 @@ tags:
 
 Demonstrates a monolithic silicon-nitride photonic circuit integrating squeezed-light generation, single- and two-qumode control, local oscillators, and balanced homodyne detection. The device prepares, manipulates, and verifies four-qumode continuous-variable cluster states on one chip, providing an integrated route from bulk-optics demonstrations toward scalable continuous-variable quantum processors.
 
+## Links
+
+- **DOI:** [10.1038/s41566-026-01868-5](https://doi.org/10.1038/s41566-026-01868-5)
+
 ## Cited In
 
 - [[continuous-variable-photonic-qubit]]

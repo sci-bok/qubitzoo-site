@@ -15,6 +15,11 @@ tags: [NMR, Petz recovery, quantum channels, error mitigation]
 
 Experimental realization of reference-state-dependent Petz recovery maps for amplitude- and phase-damping channels on an NMR processor using duality quantum computing. The result is a protocol-level benchmark rather than a scalable error-correction demonstration.
 
+## Links
+
+- **DOI:** [10.1103/xd6k-swv7](https://doi.org/10.1103/xd6k-swv7)
+- **arXiv:** [2508.08998](https://arxiv.org/abs/2508.08998)
+
 ## Cited In
 
 - [[nuclear-magnetic-resonance-qubit]]

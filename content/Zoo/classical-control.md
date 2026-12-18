@@ -163,6 +163,7 @@ Calibration and digital predistortion seek an inverse filter $g$ such that $g*h\
 - [[liu-2026-scalable-open-source-qec-system]]
 - [[ommen-2026-two-qubit-cryo-cmos-control-of]]
 - [[morisaka-2026-charge-coupled-device-based-arbitrary-waveform]]
+- [[sipani-2026-trinetra-q-statistical-and-behavioral]]
 
 ## Related Entries
 

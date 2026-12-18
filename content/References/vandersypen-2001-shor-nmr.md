@@ -26,6 +26,11 @@ tags:
 
 First experimental implementation of Shor's quantum factoring algorithm. Uses a 7-qubit NMR quantum computer based on a custom-synthesized perfluorobutadienyl iron complex molecule with seven spin-1/2 nuclei. Successfully factors 15 = 3 × 5 using room-temperature liquid-state NMR spectroscopy. Dominant errors from decoherence, demonstrating the practical limits of NMR quantum computing while validating Shor's algorithm experimentally.
 
+## Links
+
+- **DOI:** [10.1038/414883a](https://doi.org/10.1038/414883a)
+- **arXiv:** [quant-ph/0112176](https://arxiv.org/abs/quant-ph/0112176)
+
 ## Cited In
 
 - [[nuclear-magnetic-resonance-qubit]]
