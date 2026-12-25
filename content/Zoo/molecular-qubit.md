@@ -128,6 +128,7 @@ Molecular qubits offer a distinct advantage over lithographic platforms: synthet
 - [[greule-2026-spin-electric-control-molecules]]
 - [[gaitaario-2019-molecular-spins-computation]]
 - [[baldov-2017-design-magnetic-polyoxometalates]]
+- [[leppakangas-2026-direct-decision-quantum-sensing-for]]
 
 ## Evergreen context
 

@@ -113,6 +113,10 @@ Rydberg neutral-atom qubits combine three key advantages: (1) native all-to-all 
 - [[sun-2026-nako-a-benchmarking-framework]]
 - [[zhao-2026-certifying-the-rydberg-exposure-limit]]
 - [[garrigues-2026-neutral-atom-quantum-features-as]]
+- [[zhang-2026-cryogenic-suppression-of-correlated]]
+- [[zhang-2026-a-universal-fault-tolerant-quantum]]
+- [[chen-2026-analog-quantum-approximate-optimization]]
+- [[mostaan-2026-unified-architecture-for-arbitrary]]
 
 ## Evergreen context
 

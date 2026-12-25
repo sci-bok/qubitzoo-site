@@ -151,6 +151,7 @@ GKP codes convert sufficiently small shifts in either phase-space quadrature int
 - [[koudia-2026-joint-gkp-encoding-for]]
 - [[aoki-2026-remote-gottesman-kitaev-preskill-entanglement]]
 - [[chakraborty-2026-stabilizer-codes-over-general]]
+- [[zhu-2026-long-distance-quantum-secure-direct]]
 
 ## Evergreen context
 

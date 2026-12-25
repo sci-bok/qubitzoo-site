@@ -112,6 +112,8 @@ Computation via measurements: measuring qubit $i$ in the basis $\{|+_\theta\rang
 - [[yarkoni-2026-the-pangaea-architecture-fault-tolerant]]
 - [[feng-2026-on-chip-generation-of-multi-qubit]]
 - [[mclauchlan-2026-error-corrected-memory-and-logic]]
+- [[slim-2026-quantized-memory-of-measurement]]
+- [[bazulin-2026-field-induced-phase-matching-in-josephson]]
 
 ## Evergreen context
 

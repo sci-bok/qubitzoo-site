@@ -200,6 +200,10 @@ State-of-the-art snapshot (October 2026): planar tantalum-on-silicon transmons h
 - [[kim-2026-parametric-mathrm-cz-gates-in]]
 - [[kim-2026-superconducting-qubits-as-quantum]]
 - [[bugu-2026-persistent-level-resolved-transmon-population]]
+- [[damas-2026-finite-time-thermodynamic-routing-in]]
+- [[li-2026-time-and-phase-resolved-emulation]]
+- [[valadares-2026-dynamical-light-matter-coupling-with]]
+- [[aranda-lozano-2026-real-time-spectral-combs-from]]
 
 ## Evergreen context
 

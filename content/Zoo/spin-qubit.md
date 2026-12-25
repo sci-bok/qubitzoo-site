@@ -216,6 +216,14 @@ Semiconductor spin qubits promise integration with existing CMOS fabrication inf
 - [[rychetsky-2026-fno-based-inverse-co-design-of]]
 - [[lefloic-2026-trapping-photo-carriers-in-undoped]]
 - [[wiedemann-2026-near-quantum-limited-readout-for-the]]
+- [[das-2026-anisotropic-g-tensor-and-strong]]
+- [[andersson-2026-coherent-electrometer-using-hybridised]]
+- [[pengerla-2026-deterministically-fabricated-c-band-single]]
+- [[zhang-2026-trajectory-dependent-decoherence-and-leakage]]
+- [[o-connor-2026-theory-of-optical-and]]
+- [[joseph-2026-enhancing-valley-splitting-in]]
+- [[miglani-2026-spin-shuttling-through-quantum-dot]]
+- [[kong-2026-industrial-rpcvd-growth-of]]
 
 ## Evergreen context
 

@@ -145,6 +145,7 @@ The transmon's Achilles heel is its weak anharmonicity (typically about $-200\,\
 - [[mazhorin-2026-native-ccz-gate-fluxonium]]
 - [[an-2026-hardware-efficient-erasure-error-detection]]
 - [[schirk-2026-high-fidelity-entangled-states-in]]
+- [[hensel-2026-tensor-network-simulation-of-strongly]]
 
 ## Evergreen context
 

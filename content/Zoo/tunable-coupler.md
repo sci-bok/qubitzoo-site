@@ -179,6 +179,8 @@ That combination is why tunable couplers became a dominant design choice for man
 - [[chen-2026-fast-adiabatic-cz-floating-coupler]]
 - [[wang-2026-spectator-leakage-suppression]]
 - [[gao-2026-flux-crosstalk-calibration]]
+- [[gao-2026-flux-crosstalk-calibration-from]]
+- [[song-2026-universal-photonic-synthetic-temporal-mode]]
 
 ## Evergreen context
 

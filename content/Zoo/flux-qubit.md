@@ -98,6 +98,7 @@ The flux qubit was one of the three original superconducting qubit types (alongs
 - [[de-lange-2015-hybrid-nanowire-josephson-elements]]
 - [[orlando-1999-superconducting-persistent-current]]
 - [[yan-2016-flux-qubit-revisited]]
+- [[lupo-2026-all-to-all-connectivity-via-adiabatic]]
 
 ## Evergreen context
 

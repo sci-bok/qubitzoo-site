@@ -147,6 +147,14 @@ up to sign conventions and higher-level corrections. The interaction is approxim
 - [[tongloy-2026-reading-why-born-measured-attention]]
 - [[kim-2026-dynamite-dynamic-measurement-scheduling]]
 - [[wu-2026-optimal-finite-copy-readout-of]]
+- [[hossain-2026-qaoa-inside-admm-subproblem]]
+- [[werlang-2026-thermally-driven-quantum-reservoir-computing]]
+- [[sequeira-2026-trainability-simulability-tradeoff-in]]
+- [[jang-2026-coherent-optical-readout-of]]
+- [[chow-2026-syndrome-extraction-for-quantum]]
+- [[miniskar-2026-a-compiler-for-fault]]
+- [[chen-2026-exceptional-points-in-non-markovian]]
+- [[karagiannis-2026-how-wide-must-an]]
 
 ## Evergreen context
 
