@@ -12,9 +12,9 @@ keywords:
 - protected qubit
 - superconducting
 influence_score: 0.80
-last_updated: '2026-11-26'
+last_updated: '2026-12-27'
 generated_by: scibok-curation
-verified_by: scibok-deep-audit-2026-11-26
+verified_by: scibok-deep-audit-2026-12-27
 figure_reviewed: true
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
@@ -56,7 +56,7 @@ Heavy fluxonium targets hardware-level suppression of bit-flip errors without gi
 **Selection-rule protection — Lin et al. (2018):**
 - Demonstrated a fluxonium transition whose dipole could be tuned down while dispersive cavity coupling survived through virtual transitions to higher levels.
 - Energy-relaxation time increased by two orders of magnitude and exceeded $2\,\mathrm{ms}$, validating hardware-level suppression of bit flips.
-- The device was not simultaneously protected from dephasing: first-order flux noise limited dephasing to about $4\,\mu\mathrm{s}$.
+- The device was not simultaneously protected from dephasing: first-order flux noise limited the measured echo coherence to $T_2\approx2\,\mu\mathrm{s}$.
 
 **High-coherence fluxonium — Nguyen et al. (2019):**
 - Reported $T_2>100\,\mu\mathrm{s}$ reproducibly and above $300\,\mu\mathrm{s}$ in one device at the half-flux sweet spot.
