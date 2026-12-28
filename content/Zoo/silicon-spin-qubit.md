@@ -3,7 +3,7 @@ title: Silicon Spin Qubit
 entry_type: qubit
 technology_family: Semiconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 1998
 first_demonstrated_year: 2014
 keywords:
@@ -15,28 +15,27 @@ keywords:
 - isotopic purification
 - valley splitting
 influence_score: 0.90
-last_updated: '2026-03-28'
+last_updated: '2026-12-27'
 generated_by: scibok-curation
 extracted_by: manual
 verified_by: scibok-audit-2026-03-28
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/silicon-spin-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-08-05"
-figure_reviewed_at: "2026-08-05T04:34:35.575001+00:00"
 ---
 
 ## Figure
 
-![[silicon-spin-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The blockade drawing incorrectly shows parallel spins in the lowest (2,0) orbital. Only the singlet can enter that orbital; the triplet is blocked below the excited-state threshold. The residual spinful silicon isotope is ²⁹Si, not ²⁸Si.
 
 ## Description
 
-The silicon spin qubit encodes quantum information in the spin of a single electron (or hole) confined in a gate-defined quantum dot fabricated on a silicon substrate (Si/SiGe heterostructure or Si-MOS). Silicon is uniquely suited to spin qubits because isotopic purification (²⁸Si) eliminates hyperfine noise from nuclear spins, enabling coherence times exceeding 10 ms — orders of magnitude beyond III-V semiconductors.
+Silicon spin qubits encode information in an electron or hole confined in a gate-defined dot. The Hamiltonian and coherence benchmarks below describe electron spins unless specified otherwise.
 
 Gate-defined quantum dots in silicon confine individual electrons using electrostatic potentials created by nanoscale metallic gates on a Si/SiGe or Si-MOS stack. Qubit states are the spin-up and spin-down states of a single electron, split by an external magnetic field (Zeeman splitting, typically ~14–42 GHz at 0.5–1.5 T, with $g \approx 2$ giving ~28 GHz/T). Single-qubit gates use **electric dipole spin resonance** (EDSR) via a micromagnet gradient or oscillating gate voltages exploiting spin-orbit coupling. Two-qubit gates use the **exchange interaction** $J$ between neighboring dots, controlled by barrier gate voltages.
 
-Silicon's key advantage is the availability of isotopically enriched ²⁸Si, which has zero nuclear spin. In natural silicon (~4.7% ²⁹Si), hyperfine interaction is the dominant dephasing mechanism. With enrichment to >99.99% ²⁸Si, $T_2^*$ improves from ~1 μs to >100 μs, and $T_2$ (Hahn echo) exceeds 10 ms.
+Spin-zero ²⁸Si enrichment reduces the abundance of spinful ²⁹Si. Residual hyperfine and electrical noise still matter. A 500-pulse decoupling time is not an intrinsic Hahn-echo time.
 
 The materials system also benefits from decades of CMOS fabrication infrastructure, making silicon the most plausible path to industrial-scale qubit manufacturing.
 
@@ -50,35 +49,35 @@ Two-qubit exchange Hamiltonian:
 
 $$H_{2Q} = J(V_B)\,\mathbf{S}_1 \cdot \mathbf{S}_2$$
 
-where $J(V_B)$ is the exchange coupling controlled by the barrier gate voltage $V_B$, tunable from <1 kHz to >100 MHz. In the $|{\uparrow\downarrow}\rangle$, $|{\downarrow\uparrow}\rangle$ subspace, this generates a $\sqrt{\text{SWAP}}$ gate. A controlled-phase (CZ) gate is obtained when $J \ll \Delta E_Z$ (the Zeeman energy difference between qubits), which converts the exchange into an effective Ising $ZZ$ interaction.
+With dimensionless $\mathbf S=\boldsymbol\sigma/2$, $J$ is an energy. Near resonance, $\int J\,dt/\hbar=\pi/2$ produces $\sqrt{\mathrm{SWAP}}$ in the common rotating frame. Adding a large Zeeman difference ($|\Delta E_Z|\gg |J|$) suppresses flip-flops; the leading secular interaction is $J\sigma_{z1}\sigma_{z2}/4$. A calibrated conditional phase plus local rotations can implement CZ. This is distinct from resonantly driving a conditional spin flip.
 
 Valley splitting Hamiltonian (silicon-specific):
 
-$$H_{\text{valley}} = \Delta_v |z\rangle\langle \bar{z}| + \text{h.c.}$$
+$$H_{\text{valley}} = v |z\rangle\langle \bar{z}| + v^* |\bar{z}\rangle\langle z|$$
 
-where $\Delta_v$ is the valley splitting (typically 0.03–1 meV in Si/SiGe, 0.3–1.5 meV in Si-MOS). Insufficient valley splitting is a yield-limiting factor.
+For otherwise degenerate opposite valleys, the splitting is $\Delta_v=2|v|$. Small splitting can bring leakage states close to the spin transition.
 
 ## Motivation
 
 - **CMOS compatibility:** Fabrication leverages existing semiconductor foundry processes — the only qubit technology with a direct path to billion-transistor-scale manufacturing.
-- **Isotopic purification:** Enriched ²⁸Si eliminates hyperfine noise, giving coherence times 3–4 orders of magnitude better than GaAs spin qubits.
+- **Isotopic purification:** Reduced nuclear noise extends the coherence available for control.
 - **Small footprint:** Quantum dot pitch ~60–100 nm enables extremely dense qubit arrays.
 - **High-temperature operation:** Demonstrated at 1 K (vs. 10–20 mK for superconducting qubits), significantly reducing cryogenic overhead.
 - **Industry backing:** Intel, GlobalFoundries, imec, and UNSW/SQC actively pursuing silicon spin qubits at foundry scale.
 
 ## Experimental Status
 
-**First single-electron spin qubit in Si — Veldhorst et al. (2014):**
+**Enriched silicon MOS dot — Veldhorst et al. (2014):**
 - Demonstrated a single-qubit gate with fault-tolerant control fidelity of 99.6% in isotopically enriched ²⁸Si MOS device
-- $T_2^*$ = 120 μs, $T_2$ (Hahn echo) = 28 ms
+- Ramsey: 120 μs; Hahn echo: 1.2 ms; 500-pulse CPMG: 28 ms (Fig. 3).
 
 **Above-threshold two-qubit gates — Noiri et al. (2022):**
 - Single-qubit gate fidelity 99.8%, two-qubit gate fidelity 99.5% in ²⁸Si/SiGe
-- Exchange-based CZ gate via barrier control
+- Exchange resolved the conditional resonances; a driven conditional rotation and phase correction implemented the CNOT.
 
 **Hot silicon qubits — Petit et al. (2020):**
 - Universal quantum logic at 1.1 K operating temperature
-- Two-qubit gate fidelity >98% above 1 K
+- Conditional rotations demonstrated two-qubit logic. The 99.3% benchmark refers to single-qubit gates, not CZ.
 
 **Six-qubit processor — Philips et al. (2022):**
 - 6-qubit linear array in ²⁸Si/SiGe with nearest-neighbor exchange coupling and universal control
@@ -99,11 +98,12 @@ where $\Delta_v$ is the valley splitting (typically 0.03–1 meV in Si/SiGe, 0.3
 |--------|-------|-------|--------------------|
 | 1Q gate fidelity | 99.8% | EDSR with ²⁸Si/SiGe | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
 | 1Q gate fidelity (nuclear) | 99.99% | P donor nuclear spin in ²⁸Si | [Edlbauer, Wang et al. / SQC 2025](https://arxiv.org/abs/2506.03567) |
-| 2Q gate fidelity | 99.5% | Exchange-based CZ, Si/SiGe | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
+| 2Q gate fidelity | 99.5% | CNOT, 103 ns; frequency-selective conditional rotation in Si/SiGe | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
 | 2Q gate fidelity (CROT) | 99.64% | Electron exchange CROT, P donors | [Edlbauer, Wang et al. / SQC 2025](https://arxiv.org/abs/2506.03567) |
 | SPAM fidelity | >99.9% | 300mm CMOS foundry Si-MOS | [Steinacker, Stuyck et al. / Diraq & imec 2025](https://doi.org/10.1038/s41586-025-09531-9) |
 | T₂* | 120 μs | Enriched ²⁸Si, single electron | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
-| T₂ (Hahn echo) | 28 ms | Enriched ²⁸Si MOS | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
+| T₂ (Hahn echo) | 1.2 ms | Enriched Si MOS; one refocusing pulse | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
+| T₂ (CPMG) | 28 ms | Same device; 500 refocusing pulses | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
 | T₁ | 9.5 s | 300mm CMOS foundry Si-MOS | [Steinacker, Stuyck et al. / Diraq & imec 2025](https://doi.org/10.1038/s41586-025-09531-9) |
 | Operating temperature | 1–1.2 K demonstrated | Higher T eases cryogenic requirements | [Petit et al. 2020](https://doi.org/10.1038/s41586-020-2170-7) |
 | Qubit pitch | 60–100 nm | Gate-defined dot spacing | — |

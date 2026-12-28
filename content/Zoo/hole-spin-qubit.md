@@ -3,7 +3,7 @@ title: Hole Spin Qubit
 entry_type: qubit
 technology_family: Semiconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2013
 first_demonstrated_year: 2018
 keywords:
@@ -14,19 +14,18 @@ keywords:
 - electric dipole spin resonance
 - EDSR
 influence_score: 0.74
-last_updated: '2026-04-02'
+last_updated: '2026-12-27'
 generated_by: scibok-curation
 verified_by: scibok-manual-2026-03-21
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/hole-spin-qubit-figure.provenance.json"
-figure_reviewed_by: "codex-site-image-audit-2026-08-01"
-figure_reviewed_at: "2026-08-02T03:07:08.132079+00:00"
 ---
 
 ## Figure
 
-![[hole-spin-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The plate labels a hole −e instead of +e.
 
 ## Description
 
@@ -70,7 +69,7 @@ $$H_{2q} = J(t)\,\mathbf{S}_1\cdot\mathbf{S}_2$$
 **18-qubit modular array — Dijkema et al. (2026):**
 - Demonstrated operation of an 18-qubit array in germanium based on an extendable 2×N modular architecture.
 - Achieved simultaneous initialization, control, and readout across the entire array using parallel operation of modular unit cells.
-- Average single-qubit gate fidelities of 99.8% and median of 99.9% across the array.
+- Randomized benchmarking across the 18 qubits gave a mean single-qubit gate fidelity of 99.78(2)% and a median of 99.87(1)%. Individual estimates ranged from 99.42% to 99.95% [Extended Data Fig. 7](https://arxiv.org/pdf/2604.01063#page=11).
 - Characterized nearest-neighbor exchange couplings throughout the device and implemented controlled-Z gates.
 - Generated a three-qubit Greenberger–Horne–Zeilinger (GHZ) state.
 - Establishes a modular, extendable architecture for planar semiconductor quantum processors.
@@ -80,7 +79,7 @@ $$H_{2q} = J(t)\,\mathbf{S}_1\cdot\mathbf{S}_2$$
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
 | 1Q gate time | 1–50 ns | Fast EDSR control | — |
-| 1Q fidelity | 99.8–99.9% | 18-qubit Ge array | [Dijkema et al. 2026](https://arxiv.org/abs/2604.01063) |
+| 1Q fidelity | Mean 99.78(2)%; median 99.87(1)% | Per-qubit randomized benchmarking, 18-qubit Ge array | [Dijkema et al. 2026, Fig. 2e](https://arxiv.org/pdf/2604.01063#page=3) |
 | 2Q fidelity | 98–99.5% | Exchange-based | [Hendrickx et al. 2021](https://doi.org/10.1038/s41586-021-03332-6) |
 | $T_2^*$ | 1–20 μs | Device/material dependent | — |
 | Operating temperature | 20 mK – 1 K | Some hot-qubit demonstrations | — |

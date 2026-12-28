@@ -3,7 +3,7 @@ title: Fluxonium
 entry_type: qubit
 technology_family: Superconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2009
 first_demonstrated_year: 2009
 keywords:
@@ -15,20 +15,19 @@ keywords:
 - heavy fluxonium
 - disjoint support
 influence_score: 0.90
-last_updated: '2026-11-05'
+last_updated: '2026-12-27'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-11-05
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/fluxonium-figure.provenance.json"
-figure_reviewed_by: "Scibok deep audit 2026-11-05"
-figure_reviewed_at: "2026-11-05T15:15:43.205261+00:00"
 ---
 
 ## Figure
 
-![[fluxonium-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel d associates the optimized four-qubit CZ with the 22-qubit processor.
 
 ## Description
 
@@ -89,7 +88,7 @@ The transmon's Achilles heel is its weak anharmonicity (typically about $-200\,\
 - The single-pulse gate was coherence limited; reproducing its fidelity through a conventional decomposition would require approximately $99.94\%$ CZ fidelity.
 
 **Processor scaling — Zhan et al.; Schirk et al. (2026 preprints):**
-- A 22-qubit tunable-coupler processor demonstrated parallel 1Q fidelities approaching $99.99\%$, a best 32 ns CZ fidelity of $99.9\%$, and GHZ states involving up to 10 qubits.
+- On a four-qubit module, the Q2–Q3 pair with coupler C23 held at half flux reached $>99.9\%$ CZ fidelity at 32 ns by interleaved randomized benchmarking (mean $99.78\%$ over repeats). The separate 22-qubit processor demonstrated GHZ states up to 10 qubits. [Figs. 2 and 4](https://arxiv.org/pdf/2604.13363#page=4)
 - A complementary connectivity-four resonator-coupled processor reported parallel 1Q fidelities above $99.9\%$, 2Q fidelities above $99\%$, residual static $ZZ<1\,\text{kHz}$, and a five-qubit GHZ-state fidelity of $90\%$.
 
 ## Key Metrics
@@ -108,7 +107,8 @@ The transmon's Achilles heel is its weak anharmonicity (typically about $-200\,\
 | Integer-fluxonium erasure detection | $8.4\times$ $\lvert f\rangle$ lifetime; gate error $0.061(2)\%\to0.030(5)\%$ | Ancilla-free mid-circuit checks with the readout resonator | [An et al. 2026](https://arxiv.org/abs/2607.27123) |
 | Native three-qubit gate | $99.39(5)\%$ CCZ in 65 ns | Single-pulse gate with a microwave-driven transmon coupler | [Mazhorin et al. 2026](https://arxiv.org/abs/2607.27094) |
 | Wafer-scale junction yield | Nearly $100\%$ | 2-inch wafer; $<5\%$ phase-slip-junction and $<2\%$ array variation | [Wang et al. 2025](https://doi.org/10.1103/PhysRevApplied.23.044064) |
-| Scaled processor | 22 qubits; best CZ $99.9\%$ in 32 ns | 2026 preprint; parallel 1Q fidelity approaches $99.99\%$ | [Zhan et al. 2026](https://arxiv.org/abs/2604.13363) |
+| Fixed-bias CZ, four-qubit module | $>99.9\%$ best; $99.78\%$ mean | 32 ns, repeated interleaved RB on one pair | [Zhan et al. 2026, Fig. 2](https://arxiv.org/pdf/2604.13363#page=4) |
+| Scaled processor | 22 qubits; up to 10-qubit GHZ | Parallel single-qubit RB: best qubits reach $99.99\%$ | [Zhan et al. 2026, Fig. 4 and App. E](https://arxiv.org/pdf/2604.13363#page=6) |
 
 ## References
 

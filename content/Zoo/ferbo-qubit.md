@@ -3,7 +3,7 @@ title: FerBo Qubit
 entry_type: qubit
 technology_family: Super-Semi
 status: proposed
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2026
 keywords:
 - ferbo
@@ -16,29 +16,28 @@ keywords:
 - nanowire
 - hardware-level protection
 influence_score: 0.55
-last_updated: '2026-04-02'
+last_updated: '2026-12-27'
 generated_by: scibok-curation
 verified_by: scibok-manual-2026-04-02
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/ferbo-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex corpus visual/physics audit 2026-08-05"
-figure_reviewed_at: "2026-08-05T12:35:46.220699+00:00"
 ---
 
 ## Figure
 
-![[ferbo-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel c conflates a relative reduction with an absolute matrix element and labels transmission as external phase.
 
 ## Description
 
-The **FerBo qubit** is a superconducting quantum circuit proposed by Cáceres, Matute-Cañadas et al. (2026) at CEA-Saclay (Quantronics group) and UAM Madrid. Its name derives from **fermion-boson hybridization** — the central mechanism by which it achieves simultaneous protection against both relaxation and dephasing. The circuit consists of a parallel arrangement of a large inductance $L$, a small capacitor $C$, and a highly transmissive Josephson **weak link** (such as a semiconducting nanowire). Structurally, it resembles a **light fluxonium** ($E_L \ll E_J, E_C$), but with the conventional tunnel junction replaced by a weak link hosting **Andreev bound states**, introducing a fermionic degree of freedom that hybridizes with the bosonic LC mode.
+The **FerBo qubit** is a superconducting quantum circuit proposed by Caceres et al. (2026) at CEA-Saclay (Quantronics group) and UAM Madrid. Its name derives from **fermion-boson hybridization** — the central mechanism by which it achieves simultaneous protection against both relaxation and dephasing. The circuit consists of a parallel arrangement of a large inductance $L$, a small capacitor $C$, and a highly transmissive Josephson **weak link** (such as a semiconducting nanowire). Structurally, it resembles a **light fluxonium** ($E_L \ll E_J, E_C$), but with the conventional tunnel junction replaced by a weak link hosting **Andreev bound states**, introducing a fermionic degree of freedom that hybridizes with the bosonic LC mode.
 
-The key physical insight is that the qubit's computational states acquire **disjoint support** in the internal Andreev degree of freedom: the ground state $|0\rangle$ resides predominantly in the $|-\rangle$ Andreev manifold while the excited state $|1\rangle$ resides in the $|+\rangle$ manifold. This separation in Andreev space strongly suppresses matrix elements of bosonic operators — the charge relaxation susceptibility $|\langle 0|\hat{n}|1\rangle|^2$ drops by approximately four orders of magnitude at the operating point $\varphi_{\text{ext}} = 0$. Simultaneously, as in light fluxonium, the wavefunctions delocalize across multiple wells in phase space, exponentially suppressing flux dispersion with increasing impedance $Z$. These two protection mechanisms — one fermionic, one bosonic — operate simultaneously and independently.
+The key physical insight is that the qubit's computational states acquire **disjoint support** in the internal Andreev degree of freedom: the ground state $|0\rangle$ resides predominantly in the $|-\rangle$ Andreev manifold while the excited state $|1\rangle$ resides in the $|+\rangle$ manifold. This separation in Andreev space strongly suppresses matrix elements of bosonic operators — the charge relaxation susceptibility $|\langle 0|\hat{n}|1\rangle|^2$ drops by approximately four orders of magnitude at the operating point $\varphi_{\text{ext}} = 0$. Simultaneously, as in light fluxonium, the wavefunctions delocalize across multiple wells in phase space, exponentially suppressing flux dispersion with increasing impedance $Z$. These two protection mechanisms — one fermionic, one bosonic — can coexist in the model.
 
-The **protected regime** is reached when $Z/R_Q \gg 1$ (high impedance) and $\epsilon_r/E_C \ll 1$ (high transmission through the weak link), with a sharp boundary at $Z/R_Q \approx 2E_C/(\pi\epsilon_r)$. The qubit operates at a **zero external flux sweet spot** ($\varphi_{\text{ext}} = 0$), where both computational states share the same parity under phase inversion, providing additional selection-rule protection against relaxation. This is notably different from heavy fluxonium, which operates near $\varphi_{\text{ext}} = \pi$.
+The **protected regime** is reached when $Z/R_Q \gg 1$ (high impedance) and $\epsilon_r/E_C \ll 1$ (high transmission through the weak link), with a sharp boundary at $Z/R_Q \approx 2E_C/(\pi\epsilon_r)$. The qubit operates at a **zero external flux sweet spot** ($\varphi_{\text{ext}} = 0$), where both computational states have approximately the same parity under phase inversion, providing additional selection-rule protection against relaxation. This is notably different from heavy fluxonium, which operates near $\varphi_{\text{ext}} = \pi$.
 
-What distinguishes FerBo from other dual-protected qubits — the **0-$\pi$ qubit**, **cos(2$\varphi$) qubit**, **GKP qubit**, and **bifluxon** — is that those designs achieve simultaneous relaxation and dephasing protection through multiple bosonic degrees of freedom with stringent parameter requirements. FerBo achieves the same dual protection using only a **single bosonic mode** coupled to a **fermionic Andreev degree of freedom**, opening a wider and more experimentally accessible parameter window. The natural platform for implementation is a semiconducting **nanowire weak link** (e.g., InAs/Al), whose small intrinsic capacitance (~0.1 fF compared to several fF for tunnel junctions) makes the high-impedance regime significantly more accessible. The required superinductance can be realized with a Josephson junction array or a disordered superconductor.
+FerBo combines a single bosonic mode with an internal Andreev degree of freedom. The authors propose a nanowire weak link and a superinductance. The design must also suppress leakage to the second excited state and control weak-link noise; these calculations are not a measured coherence lifetime. [Discussion](https://arxiv.org/pdf/2604.01145#page=5)
 
 ## Hamiltonian
 
@@ -56,26 +55,26 @@ where $\hat{\sigma}_i$ are Pauli matrices acting on the two-dimensional even-par
 
 ## Motivation
 
-- **Dual noise protection from minimal hardware:** FerBo simultaneously suppresses both relaxation and dephasing using a single bosonic mode coupled to a fermionic Andreev degree of freedom — avoiding the multiple bosonic modes and stringent parameter matching required by the 0-$\pi$ qubit, cos(2$\varphi$) qubit, and bifluxon.
+- **Dual noise protection:** The model suppresses both charge-induced relaxation and flux sensitivity without a second bosonic mode.
 - **Wide, experimentally accessible parameter range:** The protected regime ($Z/R_Q \gg 1$, $\epsilon_r/E_C \ll 1$) has a clearly defined sharp boundary and does not require extreme fine-tuning, making experimental realization more practical than many competing protected-qubit proposals.
 - **Natural platform compatibility:** Semiconducting nanowire weak links (InAs/Al), already developed for gatemon and Andreev qubit experiments, provide the high-transmission channels needed. Their small intrinsic capacitance (~0.1 fF) naturally favors the high-impedance regime.
-- **Relaxation suppression by four orders of magnitude:** The disjoint Andreev support of the computational states suppresses charge-induced relaxation matrix elements $|\langle 0|\hat{n}|1\rangle|^2$ by ~$10^{-4}$ at the zero-flux operating point, a substantial improvement enabled by the fermion-boson hybridization.
+- **Charge sensitivity:** The calculated squared charge matrix element falls by roughly four orders of magnitude near zero flux for the example parameters. This is a relative change, not a universal rate.
 - **Zero-flux sweet spot:** Operating at $\varphi_{\text{ext}} = 0$ simplifies experimental operation (no precision flux biasing required) and provides additional selection-rule protection due to shared parity of the computational states under phase inversion.
 
 ## Key Metrics
 
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
-| Charge relaxation suppression | ~10⁻⁴ | $(\langle 0 \rvert \hat{n} \lvert 1 \rangle)^2$ at $\varphi_{\text{ext}} = 0$, protected regime | [Cáceres, Matute-Cañadas et al. 2026](https://arxiv.org/abs/2604.01145) |
-| Flux dispersion | Exponentially suppressed | $\delta E_{01}$ vs $Z/R_Q$ | [Cáceres, Matute-Cañadas et al. 2026](https://arxiv.org/abs/2604.01145) |
-| Protection boundary | $Z/R_Q \approx 2E_C/(\pi\epsilon_r)$ | Sharp transition to protected regime | [Cáceres, Matute-Cañadas et al. 2026](https://arxiv.org/abs/2604.01145) |
-| Optimal $E_C$ | ~15 GHz | Representative parameter set | [Cáceres, Matute-Cañadas et al. 2026](https://arxiv.org/abs/2604.01145) |
-| Operating point | $\varphi_{\text{ext}} = 0$ | Zero external flux sweet spot | [Cáceres, Matute-Cañadas et al. 2026](https://arxiv.org/abs/2604.01145) |
+| Squared charge matrix element | ~four orders of magnitude reduction | Modeled dip at zero flux; not measured relaxation | [Caceres et al. 2026, Fig. 3](https://arxiv.org/pdf/2604.01145#page=4) |
+| Flux dispersion | Exponentially suppressed | $\delta E_{01}$ vs $Z/R_Q$ | [Caceres et al. 2026](https://arxiv.org/abs/2604.01145) |
+| Protection boundary | $Z/R_Q \approx 2E_C/(\pi\epsilon_r)$ | Sharp transition to protected regime | [Caceres et al. 2026](https://arxiv.org/abs/2604.01145) |
+| Example $E_C/h$ | 15 GHz | Model input, not an optimized value | [Caceres et al. 2026, Fig. 2](https://arxiv.org/pdf/2604.01145#page=3) |
+| Operating point | $\varphi_{\text{ext}} = 0$ | Zero external flux sweet spot | [Caceres et al. 2026](https://arxiv.org/abs/2604.01145) |
 
 ## References
 
 ### Original proposal
-- J. J. Cáceres, F. J. Matute-Cañadas et al., "FerBo: a noise resilient qubit hybridizing Andreev and fluxonium states," [arXiv:2604.01145 (2026)](https://arxiv.org/abs/2604.01145)
+- J. J. Caceres et al., "FerBo: a noise resilient qubit hybridizing Andreev and fluxonium states," [arXiv:2604.01145 (2026)](https://arxiv.org/abs/2604.01145)
 
 ## Linked Papers
 
