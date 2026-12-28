@@ -15,7 +15,7 @@ keywords:
 - isotopic purification
 - valley splitting
 influence_score: 0.90
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 generated_by: scibok-curation
 extracted_by: manual
 verified_by: scibok-audit-2026-03-28
@@ -71,13 +71,13 @@ For otherwise degenerate opposite valleys, the splitting is $\Delta_v=2|v|$. Sma
 - Demonstrated a single-qubit gate with fault-tolerant control fidelity of 99.6% in isotopically enriched ²⁸Si MOS device
 - Ramsey: 120 μs; Hahn echo: 1.2 ms; 500-pulse CPMG: 28 ms (Fig. 3).
 
-**Above-threshold two-qubit gates — Noiri et al. (2022):**
-- Single-qubit gate fidelity 99.8%, two-qubit gate fidelity 99.5% in ²⁸Si/SiGe
-- Exchange resolved the conditional resonances; a driven conditional rotation and phase correction implemented the CNOT.
+**Universal gate set in silicon — Noiri et al. (2022):**
+- Energy-selective tunneling to adjacent reservoirs initialized and read out each spin in turn. Control took place near the charge-symmetry point with one electron in each dot.
+- Each single-qubit primitive combined two conditional rotations. Randomized benchmarking gave 99.84% fidelity for each qubit. A selective conditional rotation with a phase correction implemented a 103 ns CNOT. Interleaved randomized benchmarking gave 99.51 ± 0.02% for that gate, distinct from the 98.67% average two-qubit Clifford fidelity. [Figs. 1–2 and results, pp. 2–4](https://arxiv.org/pdf/2108.02626#page=4)
 
 **Hot silicon qubits — Petit et al. (2020):**
 - Universal quantum logic at 1.1 K operating temperature
-- Conditional rotations demonstrated two-qubit logic. The 99.3% benchmark refers to single-qubit gates, not CZ.
+- At 1.1 K, primitive single-qubit gate fidelities were 98.7 ± 0.3% for Q1 and 99.3 ± 0.2% for Q2. Conditional rotations demonstrated two-qubit logic at the same temperature. The sweep to 1.2 K measured dephasing, not gate fidelity. [Figs. 2–3 and temperature dependence, pp. 3–5](https://arxiv.org/pdf/1910.05289#page=3)
 
 **Six-qubit processor — Philips et al. (2022):**
 - 6-qubit linear array in ²⁸Si/SiGe with nearest-neighbor exchange coupling and universal control
@@ -96,16 +96,16 @@ For otherwise degenerate opposite valleys, the splitting is $\Delta_v=2|v|$. Sma
 
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
-| 1Q gate fidelity | 99.8% | EDSR with ²⁸Si/SiGe | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
+| 1Q gate fidelity | 99.84% | Per primitive, both spins; Clifford-based randomized benchmarking in ²⁸Si/SiGe | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
 | 1Q gate fidelity (nuclear) | 99.99% | P donor nuclear spin in ²⁸Si | [Edlbauer, Wang et al. / SQC 2025](https://arxiv.org/abs/2506.03567) |
-| 2Q gate fidelity | 99.5% | CNOT, 103 ns; frequency-selective conditional rotation in Si/SiGe | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
+| 2Q gate fidelity | 99.51 ± 0.02% | 103 ns CNOT in Si/SiGe; interleaved randomized benchmarking | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
 | 2Q gate fidelity (CROT) | 99.64% | Electron exchange CROT, P donors | [Edlbauer, Wang et al. / SQC 2025](https://arxiv.org/abs/2506.03567) |
 | SPAM fidelity | >99.9% | 300mm CMOS foundry Si-MOS | [Steinacker, Stuyck et al. / Diraq & imec 2025](https://doi.org/10.1038/s41586-025-09531-9) |
 | T₂* | 120 μs | Enriched ²⁸Si, single electron | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
 | T₂ (Hahn echo) | 1.2 ms | Enriched Si MOS; one refocusing pulse | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
 | T₂ (CPMG) | 28 ms | Same device; 500 refocusing pulses | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
 | T₁ | 9.5 s | 300mm CMOS foundry Si-MOS | [Steinacker, Stuyck et al. / Diraq & imec 2025](https://doi.org/10.1038/s41586-025-09531-9) |
-| Operating temperature | 1–1.2 K demonstrated | Higher T eases cryogenic requirements | [Petit et al. 2020](https://doi.org/10.1038/s41586-020-2170-7) |
+| Operating temperature | 1.1 K | Single-qubit benchmarking and two-qubit conditional rotations | [Petit et al. 2020](https://doi.org/10.1038/s41586-020-2170-7) |
 | Qubit pitch | 60–100 nm | Gate-defined dot spacing | — |
 
 ## Scaling Considerations

@@ -15,7 +15,7 @@ keywords:
 - heavy fluxonium
 - disjoint support
 influence_score: 0.90
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-11-05
@@ -89,7 +89,7 @@ The transmon's Achilles heel is its weak anharmonicity (typically about $-200\,\
 
 **Processor scaling — Zhan et al.; Schirk et al. (2026 preprints):**
 - On a four-qubit module, the Q2–Q3 pair with coupler C23 held at half flux reached $>99.9\%$ CZ fidelity at 32 ns by interleaved randomized benchmarking (mean $99.78\%$ over repeats). The separate 22-qubit processor demonstrated GHZ states up to 10 qubits. [Figs. 2 and 4](https://arxiv.org/pdf/2604.13363#page=4)
-- A complementary connectivity-four resonator-coupled processor reported parallel 1Q fidelities above $99.9\%$, 2Q fidelities above $99\%$, residual static $ZZ<1\,\text{kHz}$, and a five-qubit GHZ-state fidelity of $90\%$.
+- In Schirk et al.’s five-qubit device, simultaneous single-qubit randomized benchmarking gave a median fidelity of $99.957(5)\%$. Only two of four pairs exceeded $99\%$ for the refocused CZ gate: interleaved benchmarking gave $96.2(2)\%$ to $99.44(3)\%$, with a reported median of $98.8(12)\%$. Residual static $ZZ$ rates were below $1\,\text{kHz}$. The five-qubit GHZ fidelity was $90.0(2)\%$ after correcting for detector errors. [Tables I–II and Fig. 4](https://arxiv.org/pdf/2608.25503#page=5)
 
 ## Key Metrics
 

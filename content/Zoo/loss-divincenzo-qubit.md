@@ -15,7 +15,7 @@ keywords:
 - edsr
 - si/sige
 influence_score: 0.80
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-manual-2026-03-21
@@ -66,7 +66,8 @@ The same electrostatic gates that define the dots tune exchange. This allows com
 - Demonstrated 99.9% single-qubit gate fidelity in a Si/SiGe quantum dot with charge-noise-limited coherence.
 
 **Universal gate set in silicon — Noiri et al. (2022):**
-- A conditional spin rotation plus a local phase correction implemented a 103 ns CNOT with 99.5% fidelity. The reported single-qubit fidelity was 99.8%.
+- Energy-selective tunneling to adjacent reservoirs initialized and read out each spin in turn. Control took place near the charge-symmetry point with one electron in each dot.
+- Each single-qubit primitive combined two conditional rotations. Randomized benchmarking gave 99.84% fidelity for each qubit. A selective conditional rotation with a phase correction implemented a 103 ns CNOT. Interleaved randomized benchmarking gave 99.51 ± 0.02% for that gate, distinct from the 98.67% average two-qubit Clifford fidelity. [Figs. 1–2 and results, pp. 2–4](https://arxiv.org/pdf/2108.02626#page=4)
 
 **Long coherence in $^{28}\text{Si}$ — Veldhorst et al. (2014):**
 - In an enriched silicon MOS dot, Ramsey, Hahn and 500-pulse CPMG gave 120 μs, 1.2 ms and 28 ms, respectively (Fig. 3).
@@ -80,7 +81,7 @@ The same electrostatic gates that define the dots tune exchange. This allows com
 | T₂ (Hahn echo) | 1.2 ms | Enriched Si MOS; one refocusing pulse | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
 | T₂ (CPMG) | 28 ms | Same device; 500 refocusing pulses | [Veldhorst et al. 2014](https://doi.org/10.1038/nnano.2014.216) |
 | 1Q gate fidelity | >99.9% | Electrically driven electron spin in Si/SiGe | [Yoneda et al. 2018](https://doi.org/10.1038/s41565-017-0014-x) |
-| 2Q gate fidelity | 99.5% | CNOT, 103 ns; frequency-selective conditional rotation in Si/SiGe | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
+| 2Q gate fidelity | 99.51 ± 0.02% | 103 ns CNOT in Si/SiGe; interleaved randomized benchmarking | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
 | Gate time (2Q) | 103 ns | CNOT, not an exchange-only pulse | [Noiri et al. 2022](https://doi.org/10.1038/s41586-021-04182-y) |
 | Qubit footprint | ~50–100 nm pitch | Very small; CMOS-compatible | — |
 | Operating temperature | 20 mK–1 K | Silicon: some operation at >1 K | — |
