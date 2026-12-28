@@ -3,7 +3,7 @@ title: Trapped-Ion Qubit
 entry_type: qubit
 technology_family: Trapped Ion
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 1995
 first_demonstrated_year: 1995
 keywords:
@@ -16,20 +16,19 @@ keywords:
 - sympathetic cooling
 - shuttling
 influence_score: 0.92
-last_updated: '2026-11-02'
+last_updated: '2026-12-28'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-11-02
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/trapped-ion-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-08-05"
-figure_reviewed_at: "2026-08-05T04:28:42.485509+00:00"
 ---
 
 ## Figure
 
-![[trapped-ion-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The detection arrow starts at the dark state, and the plate mislabels a multipulse memory experiment as an echo.
 
 ## Description
 
@@ -75,7 +74,7 @@ Trapped ions offer natural identical qubits (every $^{171}\text{Yb}^+$ ion is id
 - Became the dominant entangling gate for trapped-ion QC.
 
 **Coherence records — hyperfine clock qubits:**
-- $T_2 > 10\,\text{min}$ demonstrated with sympathetic cooling in $^{171}\text{Yb}^+$ / $^{138}\text{Ba}^+$ (Wang et al. 2017).
+- $T_2 > 10\,\text{min}$ with KDDxy dynamical decoupling and sympathetic cooling in $^{171}\text{Yb}^+$ / $^{138}\text{Ba}^+$ (Wang et al. 2017).
 - $T_2 > 10\,\text{hours}$ demonstrated in a decoherence-free subspace using $^{171}\text{Yb}^+$ qubit pairs sympathetically cooled by $^{138}\text{Ba}^+$ (Pi et al. 2026, [arXiv:2603.19631](https://arxiv.org/abs/2603.19631)).
 
 **High-fidelity gates — Ballance et al. (2016), Gaebler et al. (2016):**
@@ -111,7 +110,7 @@ Trapped ions offer natural identical qubits (every $^{171}\text{Yb}^+$ ion is id
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
 | $T_1$ | >10,000 s (hyperfine) | Hyperfine ground states have no decay | [Bruzewicz et al. 2019](https://doi.org/10.1063/1.5088164) |
-| $T_2$ (echo) | >600 s | $^{171}\text{Yb}^+$ with sympathetic cooling | [Wang et al. 2017](https://doi.org/10.1038/s41566-017-0007-1) |
+| Memory coherence (KDDxy) | 666.9 ± 16.6 s | Fit for four initial superpositions of ¹⁷¹Yb⁺ with microwave decoupling and ¹³⁸Ba⁺ sympathetic cooling | [Wang et al., preprint Fig. 4a](https://arxiv.org/pdf/1701.04195#page=4) |
 | $T_2$ (DFS logical) | >10 h | $^{171}\text{Yb}^+$ pair, DFS encoding | [Pi et al. 2026](https://arxiv.org/abs/2603.19631) |
 | 1Q gate fidelity | 99.999985% | $^{43}\text{Ca}^+$ microwave RB; error $1.5 \times 10^{-7}$ | [Smith et al. 2024](https://arxiv.org/abs/2412.04421) |
 | 2Q gate fidelity | 99.9% | MS gate, $^{43}\text{Ca}^+$ | [Ballance et al. 2016](https://doi.org/10.1103/PhysRevLett.117.060504) |

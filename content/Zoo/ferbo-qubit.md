@@ -16,7 +16,7 @@ keywords:
 - nanowire
 - hardware-level protection
 influence_score: 0.55
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 generated_by: scibok-curation
 verified_by: scibok-manual-2026-04-02
 figure_renderer: "nano-banana-2"
@@ -51,12 +51,12 @@ In the **atomic limit** (weak link treated as a quantum dot with Andreev bound s
 
 $$H_{\rm WL}(\hat{\varphi}) = \Gamma\cos(\hat{\varphi}/2)\,\hat{\sigma}_x - \delta\Gamma\sin(\hat{\varphi}/2)\,\hat{\sigma}_y + \epsilon_r\,\hat{\sigma}_z$$
 
-where $\hat{\sigma}_i$ are Pauli matrices acting on the two-dimensional even-parity Andreev subspace, $\Gamma = \Gamma_L + \Gamma_R$ is the total coupling to the left and right leads, $\delta\Gamma = \Gamma_L - \Gamma_R$ is the coupling asymmetry, and $\epsilon_r$ is the resonant level position controlling the effective transmission. In the high-transmission limit ($\epsilon_r \to 0$), the Andreev bound states become nearly degenerate, and the hybridization with the bosonic mode produces the disjoint-support structure that protects against relaxation.
+where $\hat{\sigma}_i$ are Pauli matrices acting on the two-dimensional even-parity Andreev subspace, $\Gamma = \Gamma_L + \Gamma_R$ is the total coupling to the left and right leads, $\delta\Gamma = \Gamma_L - \Gamma_R$ is the coupling asymmetry, and $\epsilon_r$ is the resonant level position controlling the effective transmission. At a weak-link phase difference of $\pi$, the two eigenvalues of [Eq. (3)](https://arxiv.org/pdf/2604.01145#page=2) are $\pm\sqrt{(\delta\Gamma)^2+\epsilon_r^2}$. Tuning the level to resonance alone therefore does not close the gap: the ballistic crossing also requires symmetric lead couplings. This is the weak-link spectrum, not the qubit splitting of the full circuit.
 
 ## Motivation
 
 - **Dual noise protection:** The model suppresses both charge-induced relaxation and flux sensitivity without a second bosonic mode.
-- **Wide, experimentally accessible parameter range:** The protected regime ($Z/R_Q \gg 1$, $\epsilon_r/E_C \ll 1$) has a clearly defined sharp boundary and does not require extreme fine-tuning, making experimental realization more practical than many competing protected-qubit proposals.
+- **Design tradeoff:** Higher impedance flattens the transition energy against flux but narrows the range of level detunings that suppress charge-induced transitions. [Fig. 3](https://arxiv.org/pdf/2604.01145#page=4)
 - **Natural platform compatibility:** Semiconducting nanowire weak links (InAs/Al), already developed for gatemon and Andreev qubit experiments, provide the high-transmission channels needed. Their small intrinsic capacitance (~0.1 fF) naturally favors the high-impedance regime.
 - **Charge sensitivity:** The calculated squared charge matrix element falls by roughly four orders of magnitude near zero flux for the example parameters. This is a relative change, not a universal rate.
 - **Zero-flux sweet spot:** Operating at $\varphi_{\text{ext}} = 0$ simplifies experimental operation (no precision flux biasing required) and provides additional selection-rule protection due to shared parity of the computational states under phase inversion.
@@ -65,9 +65,9 @@ where $\hat{\sigma}_i$ are Pauli matrices acting on the two-dimensional even-par
 
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
-| Squared charge matrix element | ~four orders of magnitude reduction | Modeled dip at zero flux; not measured relaxation | [Caceres et al. 2026, Fig. 3](https://arxiv.org/pdf/2604.01145#page=4) |
+| Squared charge matrix element | ~four orders of magnitude reduction | Modeled zero-flux dip at $Z/R_Q=5$ for small detuning; not measured relaxation | [Caceres et al. 2026, Fig. 3](https://arxiv.org/pdf/2604.01145#page=4) |
 | Flux dispersion | Exponentially suppressed | $\delta E_{01}$ vs $Z/R_Q$ | [Caceres et al. 2026](https://arxiv.org/abs/2604.01145) |
-| Protection boundary | $Z/R_Q \approx 2E_C/(\pi\epsilon_r)$ | Sharp transition to protected regime | [Caceres et al. 2026](https://arxiv.org/abs/2604.01145) |
+| Protection boundary | $Z/R_Q \approx 2E_C/(\pi\epsilon_r)$ | Low charge susceptibility below this line for positive detuning and dominant $E_C$ | [Caceres et al. 2026, Fig. 7](https://arxiv.org/pdf/2604.01145#page=9) |
 | Example $E_C/h$ | 15 GHz | Model input, not an optimized value | [Caceres et al. 2026, Fig. 2](https://arxiv.org/pdf/2604.01145#page=3) |
 | Operating point | $\varphi_{\text{ext}} = 0$ | Zero external flux sweet spot | [Caceres et al. 2026](https://arxiv.org/abs/2604.01145) |
 
