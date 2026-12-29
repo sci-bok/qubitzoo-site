@@ -3,7 +3,7 @@ title: Transmon
 entry_type: qubit
 technology_family: Superconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2007
 first_demonstrated_year: 2008
 keywords:
@@ -16,20 +16,19 @@ keywords:
 - circuit qed
 - dispersive readout
 influence_score: 0.95
-last_updated: '2026-10-25'
+last_updated: '2026-12-29'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-audit-2026-10-25
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/transmon-figure.provenance.json"
-figure_reviewed_by: "Codex daily deep audit 2026-10-25"
-figure_reviewed_at: "2026-10-25T14:07:29.444353+00:00"
 ---
 
 ## Figure
 
-![[transmon-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The diagram confuses the qubit energy gap with charge dispersion and leaves the shunt circuit open.
 
 ## Description
 
@@ -47,11 +46,11 @@ $$H = 4E_C(\hat{n} - n_g)^2 - E_J\cos\hat{\varphi}$$
 
 where $E_C = e^2/2C_\Sigma$ is the charging energy, $E_J$ is the Josephson energy, $\hat{n}$ is the Cooper pair number operator, $n_g$ is the offset charge, and $\hat{\varphi}$ is the superconducting phase.
 
-In the transmon regime ($E_J/E_C \gg 1$), the charge dispersion of the $m$-th level scales as:
+At fixed low level index $m$ and $E_J/E_C \gg 1$, the charge dispersion is the **change in one energy level** between two offset charges, not the spacing between levels. [Koch et al., Eqs. (2.4)–(2.5)](https://arxiv.org/pdf/cond-mat/0703002#page=4) give the leading asymptotic dependence:
 
-$$\epsilon_m \propto e^{-\sqrt{8E_J/E_C}}$$
+$$\frac{\epsilon_m}{E_C} = \frac{E_m(1/2)-E_m(0)}{E_C} \sim (-1)^m \frac{2^{4m+5}}{m!}\sqrt{\frac{2}{\pi}}\left(\frac{E_J}{2E_C}\right)^{m/2+3/4} e^{-\sqrt{8E_J/E_C}}.$$
 
-while the anharmonicity decreases only algebraically:
+In contrast, the **relative** anharmonicity $\alpha/\omega_{01}$ approaches $-\sqrt{E_C/(8E_J)}$. The absolute anharmonicity in angular-frequency units is set by the charging energy [to leading order](https://arxiv.org/pdf/cond-mat/0703002#page=6):
 
 $$\hbar\alpha \approx -E_C, \qquad \alpha \equiv \omega_{12}-\omega_{01}$$
 
@@ -103,7 +102,7 @@ State-of-the-art snapshot (October 2026): planar tantalum-on-silicon transmons h
 ## Scaling Considerations
 
 - **Frequency crowding**: as qubit count grows, avoiding spectral collisions between qubits, readout resonators, and two-level system (TLS) defects becomes increasingly difficult. This is a primary challenge for large-scale fixed-frequency transmon arrays.
-- **Low anharmonicity**: the $|\alpha| \sim 200{-}350\,\text{MHz}$ anharmonicity, while sufficient for current gate speeds, causes persistent leakage to $|2\rangle$ and higher levels at faster gate rates. Competitors like fluxonium offer $\sim 10\times$ higher anharmonicity.
+- **Low anharmonicity**: The small separation $|\alpha|/(2\pi)$ between adjacent transition frequencies makes fast microwave pulses prone to driving population into $|2\rangle$ and higher levels.
 - **TLS defect losses**: two-level system defects at material interfaces (metal–substrate, metal–air, substrate–air) are the dominant source of $T_1$ variability and the primary obstacle to uniform coherence across large arrays.
 - **Quasiparticle poisoning**: nonequilibrium quasiparticles limit $T_1$ and cause parity switching events. Mitigation strategies (normal-metal traps, phonon engineering) are active areas of research.
 - **Residual ZZ coupling**: always-on parasitic $ZZ$ interaction between neighboring transmons is a significant source of correlated errors in multi-qubit systems, requiring careful frequency allocation or dynamical decoupling.

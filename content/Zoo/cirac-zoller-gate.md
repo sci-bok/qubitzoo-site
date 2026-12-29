@@ -14,7 +14,7 @@ keywords:
   - controlled-phase
   - quantum computing
 influence_score: 0.90
-last_updated: '2026-11-06'
+last_updated: '2026-12-29'
 generated_by: scibok-curation
 extracted_by: airtable-seed
 verified_by: scibok-audit-2026-11-06
@@ -79,7 +79,7 @@ The Cirac-Zoller gate specifically uses red-sideband pulses to swap information 
 
 **Modern descendants dominate practical trapped-ion hardware:**
 - Later trapped-ion systems largely replaced literal Cirac-Zoller pulse sequences with Molmer-Sorensen or geometric-phase variants that are more robust and do not require the same degree of ground-state preparation.
-- Two-qubit gate fidelities of $99.9(1)\%$ were demonstrated in $^{43}$Ca$^+$ by Ballance et al. (2016), while Smith et al. (2025) reached a one-qubit Clifford error of $1.5(4)\times10^{-7}$.
+- Ballance et al. inferred a gate error of $1.1(7)\times10^{-3}$ at 100 μs in $^{43}$Ca$^+$. The Bell-state infidelity after state-preparation and measurement correction was $2.5(7)\times10^{-3}$; subtracting the single-qubit spin-echo contribution gives the gate estimate. At 3.8 μs the gate error was $29(2)\times10^{-3}$. [Results, p. 3](https://arxiv.org/pdf/1512.04600#page=3)
 - Hughes et al. (2025) reported an electronically controlled smooth gate with estimated two-qubit error $8.4(7)\times10^{-5}$ without ground-state cooling. This is a descendant geometric-phase gate, not a literal Cirac-Zoller sequence, but it sharply illustrates how the field has relaxed the original cooling requirement.
 - A targeted 2024–2026 literature check found no newer direct Cirac-Zoller-gate milestone displacing the 2003 realization; current performance records continue to come from descendant gate families.
 
@@ -91,7 +91,7 @@ The Cirac-Zoller gate specifically uses red-sideband pulses to swap information 
 | Proof-of-principle logic gate | 1995 | Single-ion internal-state ↔ motion logic gate, not yet full two-ion CNOT | [Monroe et al. 1995](https://doi.org/10.1103/PhysRevLett.75.4714) |
 | First full Cirac-Zoller CNOT | 2003 | Two individually addressed $^{40}$Ca$^+$ ions | [Schmidt-Kaler et al. 2003](https://doi.org/10.1038/nature01494) |
 | Ground-state cooling requirement | Yes ($\bar{n} \approx 0$) | Required by the original protocol | [Cirac and Zoller 1995](https://doi.org/10.1103/PhysRevLett.74.4091) |
-| 2Q fidelity in modern descendants | $99.9(1)\%$ | Laser-driven geometric-phase gate with ground-state cooling | [Ballance et al. 2016](https://doi.org/10.1103/PhysRevLett.117.060504) |
+| 2Q fidelity in modern descendants | $99.9(1)\%$ | Best inferred value at 100 μs, laser-driven geometric-phase gate in calcium-43; not the entire speed sweep | [Ballance et al. 2016](https://doi.org/10.1103/PhysRevLett.117.060504) |
 | 2Q gate time in modern descendants | 3.8–520 μs | Demonstrated speed-fidelity sweep | [Ballance et al. 2016](https://arxiv.org/abs/1512.04600) |
 | 2Q fidelity without ground-state cooling | $99.9916(7)\%$ estimated | 225.8 μs electronically driven smooth gate | [Hughes et al. 2025](https://arxiv.org/abs/2510.17286) |
 | 1Q Clifford fidelity in descendant hardware | $99.999985\%$ | $^{43}$Ca$^+$ microwave-driven clock-qubit benchmark | [Smith et al. 2025](https://doi.org/10.1103/42w2-6ccy) |

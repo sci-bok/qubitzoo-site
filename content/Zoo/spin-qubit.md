@@ -3,7 +3,7 @@ title: Spin Qubit (Loss-DiVincenzo)
 entry_type: qubit
 technology_family: Semiconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 1998
 first_demonstrated_year: 2004
 keywords:
@@ -16,20 +16,19 @@ keywords:
 - germanium
 - single electron
 influence_score: 0.88
-last_updated: '2026-03-21'
+last_updated: '2026-12-29'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-manual-2026-03-21
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/spin-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-08-05"
-figure_reviewed_at: "2026-08-05T04:28:42.433368+00:00"
 ---
 
 ## Figure
 
-![[spin-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Readout plot labels time on both axes; exchange trajectory lacks a clear endpoint.
 
 ## Description
 
