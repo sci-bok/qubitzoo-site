@@ -13,21 +13,20 @@ keywords:
 - displacement error
 - squeezed state
 influence_score: 0.84
-last_updated: '2026-10-30'
+last_updated: '2026-12-30'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-10-30
-figure_reviewed: true
+figure_reviewed: false
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/gkp-codes-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-10-30"
-figure_reviewed_at: "2026-10-30T14:07:26.862837+00:00"
 ---
 
 ## Figure
 
-![[gkp-codes-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The spacing arrow spans three grid intervals instead of two. The correction cell shown is not the square cell described below.
 
 ## Description
 
@@ -37,13 +36,13 @@ $$|0_L\rangle \propto \sum_{s=-\infty}^{\infty} |q = 2s\sqrt{\pi}\rangle, \quad 
 
 These states have a comb-like structure in position space with spacing $2\sqrt{\pi}$ and are displaced by $\sqrt{\pi}$ between $|0_L\rangle$ and $|1_L\rangle$. The key property is that small displacement errors $e^{i\xi\hat{p}}$ or $e^{-i\eta\hat{q}}$ (with $|\xi|, |\eta| < \sqrt{\pi}/2$) can be detected and corrected by measuring the stabilizers $e^{2i\sqrt{\pi}\hat{p}}$ and $e^{-2i\sqrt{\pi}\hat{q}}$.
 
-In practice, ideal GKP states have infinite energy. Physical GKP states replace the delta-function comb with finite-width peaks under a finite envelope. A parameter $\Delta$ is often used for the peak width, but its precise definition varies across papers. With the symmetric convention used below, 10 dB of peak squeezing corresponds to $\Delta \approx 0.224$, not $\Delta \approx 0.5$; fault-tolerance thresholds depend on the surrounding architecture and noise model rather than on one universal value of $\Delta$.
+Ideal GKP states have infinite energy. Physical approximations replace the delta functions with narrow peaks under a broad envelope. The width of a peak in the wavefunction is not its standard deviation in a quadrature measurement. Fault-tolerance thresholds depend on the architecture and noise model.
 
 GKP states have been realized in trapped-ion motional modes, superconducting microwave cavities, and integrated photonics. Superconducting-cavity experiments have demonstrated beyond-break-even GKP memories, while trapped-ion experiments have demonstrated a universal logical gate set including a two-GKP-qubit entangling gate.
 
 ## Hamiltonian
 
-GKP states are eigenstates of the stabilizer operators:
+For $[\hat q,\hat p]=i$, ideal square-code states are eigenstates of the following stabilizer displacements (the subscripts denote the translated quadrature):
 
 $$S_q = e^{2i\sqrt{\pi}\hat{p}}, \quad S_p = e^{-2i\sqrt{\pi}\hat{q}}$$
 
@@ -51,13 +50,13 @@ with eigenvalue +1. The logical Pauli operators are:
 
 $$\bar{X} = e^{i\sqrt{\pi}\hat{p}}, \quad \bar{Z} = e^{-i\sqrt{\pi}\hat{q}}$$
 
-For a common symmetric finite-energy convention with peak variance $\Delta^2$, the logical-zero position wavefunction is
+For a symmetric finite-energy approximation, let $x_{s,\mu}=(2s+\mu)\sqrt{\pi}$ with $\mu=0,1$. Using the [original Gaussian convention](https://arxiv.org/pdf/quant-ph/0008040#page=6) with $\kappa=\Delta$ gives
 
-$$\psi_{0,\Delta}(q) \propto \sum_{s\in\mathbb{Z}} e^{-2\pi\Delta^2 s^2}\exp\!\left[-\frac{(q-2s\sqrt{\pi})^2}{2\Delta^2}\right],$$
+$$\psi_{\mu,\Delta}(q)\propto\sum_{s\in\mathbb Z}\exp\!\left[-\frac{\Delta^2 x_{s,\mu}^2}{2}\right]\exp\!\left[-\frac{(q-x_{s,\mu})^2}{2\Delta^2}\right].$$
 
-with $\psi_{1,\Delta}(q)=\psi_{0,\Delta}(q-\sqrt{\pi})$ up to the corresponding shifted envelope. This keeps the $2\sqrt{\pi}$ logical-comb spacing explicit and avoids mixing the $|0_L\rangle$ and $|1_L\rangle$ peak sets.
+The two combs use different grid points but sample the same envelope centered at zero. Squaring an isolated peak gives a probability density proportional to $\exp[-(q-x_{s,\mu})^2/\Delta^2]$, so its variance is $\Delta^2/2$, not $\Delta^2$.
 
-Relative to vacuum quadrature variance $1/2$, this convention gives $\text{sq}_\text{dB}=-10\log_{10}(2\Delta^2)$.
+Relative to vacuum variance $1/2$, the peak squeezing is $-10\log_{10}(\Delta^2)$ dB. Thus 10 dB means $\Delta\approx0.316$ and a peak standard deviation of about $0.224$. This describes well-separated peaks, not the variance of the entire comb or a measured effective squeezing of a particular device.
 
 ## Motivation
 
@@ -72,12 +71,10 @@ GKP codes convert sufficiently small shifts in either phase-space quadrature int
 
 **Superconducting cavity realization — Campagne-Ibarcq et al. (2020):**
 - GKP states prepared in a 3D superconducting microwave cavity using a transmon ancilla
-- Demonstrated SBS (small-Big-small) displacement gates with 99.7% single-qubit gate fidelity
 - First real-time GKP error correction in a circuit QED platform
 
 **Beyond-break-even QEC — Sivak et al. (2023):**
 - Pauli-averaged logical coherence gain $G=2.27\pm0.07$ over the best physical component
-- First demonstration of beyond-break-even quantum error correction
 - Used real-time feedback with optimized control via reinforcement learning
 
 **Universal trapped-ion logical gates — Matsos et al. (2025):**
@@ -111,7 +108,7 @@ GKP codes convert sufficiently small shifts in either phase-space quadrature int
 | Quasi-deterministic optical GKP generation rate | $\sim2{,}000$ states/s | 250-kHz photonic experiment; demonstrated state was one-dimensional and not yet fault tolerant | [Yu et al. 2026](https://doi.org/10.1038/s41566-026-01962-8) |
 | Integrated-photonic symmetric effective squeezing | $0.62\pm0.02$ dB | Generated GKP state remained below fault-tolerant quality | [Larsen et al. 2025](https://doi.org/10.1038/s41586-025-09044-5) |
 | Ideal logical-comb spacing | $2\sqrt{\pi}$ | $q$-quadrature spacing within either logical basis state | [Gottesman et al. 2001](https://doi.org/10.1103/PhysRevA.64.012310) |
-| Ideal correctable shift radius | $<\sqrt{\pi}/2$ | For isolated square-lattice shift errors before modular ambiguity | [Gottesman et al. 2001](https://doi.org/10.1103/PhysRevA.64.012310) |
+| Ideal correctable shift per quadrature | $<\sqrt{\pi}/2$ in magnitude | Both components must meet the bound for nearest-cell decoding; the region is a square, not a disk | [Gottesman et al., Eq. 24](https://arxiv.org/pdf/quant-ph/0008040#page=5) |
 
 > **Note:** Gate fidelities here are logical-level process fidelities. Coherence gains compare an encoded memory with the best relevant physical component in the same experiment; they are not bare-device $T_1$ values.
 

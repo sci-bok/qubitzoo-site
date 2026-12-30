@@ -7,15 +7,15 @@ doi: 10.1103/5l86-pw21
 arxiv_id: '2505.02740'
 type: reference
 generated_by: scibok-audit-backfill
-last_updated: '2026-10-23'
+last_updated: '2026-12-30'
 ---
 
-Demonstrates a compact SNAIL parametric amplifier with an on-chip pump filter, flat 20 dB gain across up to 250 MHz, and simultaneous high-fidelity readout of two transmon qubits.
+A SNAIL parametric amplifier with an on-chip pump filter served two transmon readout channels.
 
 ## Key Results
-- 20 dB gain with less than 1 dB ripple across up to 250 MHz
-- Intermodulation products suppressed by more than 23 dB at the compression point
-- Two-qubit assignment fidelities of 99.51% and 98.55%
+- [Fig. 2 and accompanying text](https://arxiv.org/pdf/2505.02740#page=3): 20 dB gain with less than 1 dB ripple across 200 MHz; 250 MHz is the 3 dB bandwidth.
+- [Two-tone test](https://arxiv.org/pdf/2505.02740#page=5): intermodulation products were at least 23 dB below the signal at typical readout power (about −120 dBm input).
+- [Fig. A12](https://arxiv.org/pdf/2505.02740#page=16): simultaneous 400 ns acquisition, 5,000 trajectories per preparation and readout setting. The binary assignment fidelities were 99.51% for RO1 and 98.55% for RO2, not a joint assignment probability.
 
 ## Links
 - **Journal:** [Physical Review Applied](https://doi.org/10.1103/5l86-pw21)

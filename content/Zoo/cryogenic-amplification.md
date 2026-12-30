@@ -3,7 +3,7 @@ title: Cryogenic Amplification (Quantum-Limited)
 entry_type: infrastructure
 technology_family: Classical Hardware
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 1982
 first_demonstrated_year: 2008
 keywords:
@@ -15,20 +15,19 @@ keywords:
 - HEMT
 - signal chain
 influence_score: 0.85
-last_updated: '2026-10-23'
+last_updated: '2026-12-30'
 generated_by: scibok-curation
 extracted_by: manual
 verified_by: scibok-manual-2026-10-23
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/cryogenic-amplification-figure.provenance.json"
-figure_reviewed_by: "codex-daily-audit-2026-10-23"
-figure_reviewed_at: "2026-10-23T14:09:27.042365+00:00"
 ---
 
 ## Figure
 
-![[cryogenic-amplification-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel a reverses the amplifier chain. Panel d shows system noise rising with first-stage gain, contrary to its own fixed-noise cascade equation.
 
 ## Description
 
@@ -87,7 +86,7 @@ The idler operator $b_{\mathrm{in}}$ is required to preserve bosonic commutation
 - Macklin et al. then demonstrated more than 20 dB gain across 3 GHz. Their weak-measurement calibration gave 75% intrinsic JTWPA quantum efficiency, and they reported 96.7% projective readout fidelity in 100 ns with power headroom consistent with simultaneous readout of more than 20 qubits.
 
 **Integration and scaling advances (2025–2026):**
-- Joshi et al. demonstrated a compact SNAIL amplifier with an on-chip pump filter, 20 dB flat gain across up to 250 MHz, and simultaneous two-qubit assignment fidelities of 99.51% and 98.55%.
+- Joshi et al. measured 20 dB gain with less than 1 dB ripple over 200 MHz. The wider 250 MHz figure is the [3 dB bandwidth](https://arxiv.org/pdf/2505.02740#page=3). In the [readout chain](https://arxiv.org/pdf/2505.02740#page=12), the SNAIL amplifier preceded the 4 K HEMT.
 - Kow and Bell demonstrated a multistage TWPA with 20 dB forward gain across 1.6 GHz, more than 35 dB passive reverse isolation, and noise at 1.7 times the quantum limit, pointing toward reduced-isolator readout chains.
 - Nehra et al. demonstrated a dc-powered inelastic-Cooper-pair-tunneling amplifier within 0.2 photons of the quantum limit, with 13 dB average gain across 3.5 GHz, removing the microwave pump-tone infrastructure used by conventional parametric amplifiers.
 
@@ -99,7 +98,7 @@ The idler operator $b_{\mathrm{in}}$ is required to preserve bosonic commutation
 | Early Josephson amplifier noise | $<0.5$ photon | Phase-sensitive 4–8 GHz device; also 10 dB squeezing | [Castellanos-Beltran et al. 2008](https://doi.org/10.1038/nphys1090) |
 | Demonstrated JTWPA gain-bandwidth | $>20$ dB over 3 GHz | Resonantly phase-matched traveling-wave device | [Macklin et al. 2015](https://doi.org/10.1126/science.aaa8525) |
 | JTWPA measurement efficiency | 75% intrinsic; 70% including following-amplifier noise | Calibrated by weak measurement | [Macklin et al. 2015](https://doi.org/10.1126/science.aaa8525) |
-| Multiplexed SNAIL readout | 99.51% and 98.55% assignment fidelity | Two transmons; 20 dB gain across up to 250 MHz | [Joshi et al. 2025](https://doi.org/10.1103/5l86-pw21) |
+| Multiplexed SNAIL readout | 99.51% (RO1), 98.55% (RO2) | Simultaneous 400 ns acquisition; separate binary assignment fidelities, not a joint two-qubit fidelity | [Joshi et al., Fig. A12](https://arxiv.org/pdf/2505.02740#page=16) |
 | Reverse-isolating TWPA | 20 dB gain; $>35$ dB reverse isolation | 1.6 GHz bandwidth; noise 1.7× the quantum limit | [Kow and Bell 2026](https://doi.org/10.1103/zkyt-r8vd) |
 | DC-powered broadband amplifier | 13 dB over 3.5 GHz; within 0.2 photons of the quantum limit | Inelastic-Cooper-pair-tunneling amplifier | [Nehra et al. 2026](https://doi.org/10.1103/c4zz-pbk4) |
 
