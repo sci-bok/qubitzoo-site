@@ -3,7 +3,7 @@ title: Qubit Readout
 entry_type: readout
 technology_family: Classical Hardware
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 1999
 first_demonstrated_year: 2004
 keywords:
@@ -14,20 +14,19 @@ keywords:
 - state discrimination
 - single-shot
 influence_score: 0.88
-last_updated: '2026-11-11'
+last_updated: '2026-12-30'
 generated_by: scibok-curation
 extracted_by: manual
 verified_by: scibok-deep-audit-2026-11-11
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/qubit-readout-figure.provenance.json"
-figure_reviewed_by: "codex-daily-audit-2026-11-11"
-figure_reviewed_at: "2026-11-11T15:10:47.095279+00:00"
 ---
 
 ## Figure
 
-![[qubit-readout-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The 729 nm shelving arrow starts on the wrong calcium level. The transmon diagram also mislabels the qubit energy gap as the Josephson energy.
 
 ## Description
 
@@ -80,14 +79,14 @@ up to sign conventions and higher-level corrections. The interaction is approxim
 
 **Cross-platform and scaling milestones — Myerson et al. (2008), Bluvstein et al. (2024), Ma et al. (2024), and Lainé et al. (2026):**
 - Time-resolved trapped-ion fluorescence reached 99.991(1)% average fidelity over one million trials; adaptive detection reached 99.99% in 145 μs average time.
-- A reconfigurable neutral-atom processor reported 99.8% fluorescence readout and programmable mid-circuit readout.
+- Bluvstein et al. used 500 μs of local imaging for mid-circuit readout of ⁸⁷Rb. They adopted a conservative fidelity estimate of about 99.8% because the two-Gaussian fit alone could overestimate fidelity. [Methods](https://arxiv.org/pdf/2312.03982#page=14)
 - Enhanced-latching Pauli-spin-blockade readout in silicon MOS quantum dots reached 97.59% average experimental singlet-triplet discrimination; the separately quoted 99.67% result in that work applies to simulated traces, not the experimental benchmark.
 - A compact single-electron-box sensor integrated into an industrial 300-mm silicon-MOS unit cell reached 99.92% dispersive parity-readout fidelity in 340 μs and 99% in 20 μs.
 
 **Recent superconducting results — Spring et al. (2025, 2026), Marxer et al. (2026), and Xin et al. (2026):**
 - Four-to-one frequency-multiplexed readout reached 99.77% average assignment fidelity with a 56 ns integration window; the best of four channels exceeded 99.9%.
 - A balanced transmon device maintained readout fidelities above 99.94% alongside 99.98% simultaneous one-qubit gates and a 99.93% 40-hour-averaged CZ gate.
-- A 2026 preprint demonstrated 0.17(1)% assignment error with a 58 ns pulse, 97(1) ns total time until subsequent operations incurred less than $10^{-4}$ measurement-induced error, and $2.7(2)\times10^{-5}$ leakage per measurement.
+- Spring et al. reported 0.17(1)% assignment error with a 58 ns pulse. At 97(1) ns from pulse onset, the added error on a subsequent π pulse fell below $10^{-4}$ [Fig. 4](https://arxiv.org/pdf/2608.25484#page=5). The mean leakage probability per measurement was $2.7(2)\times10^{-5}$ with the drive on versus $1.3(3)\times10^{-5}$ with it off [Fig. 7](https://arxiv.org/pdf/2608.25484#page=8).
 - A measurement-integrated leakage-reduction unit removed 98.4% of transmon leakage without time overhead while retaining 99.2% computational-state assignment fidelity, improving logical error correction without post-selection.
 
 ## Key Metrics
@@ -96,9 +95,9 @@ up to sign conventions and higher-level corrections. The interaction is approxim
 |--------|-------|-------|--------------------|
 | Superconducting assignment fidelity | $>99.94\%$ | Two-transmon device; 240 ns readout pulse; retained alongside high-fidelity 1Q and CZ gates | [Marxer et al. 2026](https://doi.org/10.1103/n86s-2b88) |
 | Multiplexed superconducting readout | $99.77\%$ average | Four qubits, 56 ns integration; best channel $>99.9\%$ | [Spring et al. 2025](https://doi.org/10.1103/PRXQuantum.6.020345) |
-| Low-leakage superconducting readout | $99.83(1)\%$ assignment fidelity | 58 ns pulse; 97(1) ns total duration; leakage $2.7(2)\times10^{-5}$ per measurement; preprint | [Spring et al. 2026](https://arxiv.org/abs/2608.25484) |
+| Low-leakage superconducting readout | $99.83(1)\%$ assignment fidelity | 58 ns pulse; 97(1) ns to the next π-pulse error criterion, not feedback latency | [Spring et al. 2026, preprint](https://arxiv.org/pdf/2608.25484#page=1) |
 | Trapped-ion fluorescence readout | $99.991(1)\%$ | $^{40}\mathrm{Ca}^+$ optical qubit; adaptive mode reaches $99.99\%$ in 145 μs average time | [Myerson et al. 2008](https://doi.org/10.1103/PhysRevLett.100.200502) |
-| Neutral-atom fluorescence readout | $99.8\%$ | $^{133}\mathrm{Cs}$ processor with programmable mid-circuit readout | [Bluvstein et al. 2024](https://doi.org/10.1038/s41586-023-06927-3) |
+| Neutral-atom fluorescence readout | ≈99.8% | ⁸⁷Rb, 500 μs local exposure, not the full feedback latency | [Bluvstein et al., Fig. 1c](https://arxiv.org/pdf/2312.03982#page=2) and [Methods](https://arxiv.org/pdf/2312.03982#page=14) |
 | Silicon singlet-triplet readout | $97.59\%$ | Experimental enhanced-latching threshold benchmark; excludes the simulated-trace ML result | [Ma et al. 2024](https://doi.org/10.1103/PhysRevApplied.21.034022) |
 | Silicon-MOS dispersive parity readout | $99.92\%$ | Compact single-electron-box sensor in a 300-mm-process unit cell; 340 μs integration, or 99% in 20 μs | [Lainé et al. 2026](https://doi.org/10.1038/s44460-026-00084-6) |
 | Measurement-integrated leakage removal | $98.4\%$ | Concurrent transmon LRU with no time overhead; computational-state assignment fidelity remains 99.2% | [Xin et al. 2026](https://doi.org/10.1103/y66v-988s) |

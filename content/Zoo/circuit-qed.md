@@ -3,7 +3,7 @@ title: Circuit Quantum Electrodynamics (Circuit QED)
 entry_type: infrastructure
 technology_family: Superconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2004
 first_demonstrated_year: 2004
 keywords:
@@ -17,20 +17,19 @@ keywords:
 - qnd measurement
 - quantum bus
 influence_score: 0.85
-last_updated: '2026-10-12'
+last_updated: '2026-12-30'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-manual-2026-10-12
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/circuit-qed-figure.provenance.json"
-figure_reviewed_by: "codex-visual-physics-review-2026-10-12"
-figure_reviewed_at: "2026-10-12T14:43:04.023446+00:00"
 ---
 
 ## Figure
 
-![[circuit-qed-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The resonator diagram does not distinguish a voltage node from an antinode at the center of the fundamental mode. The junction inset is also ambiguous.
 
 ## Description
 
@@ -81,8 +80,8 @@ Compared with earlier lumped-element proposals, lithographic transmission-line r
 **Cavity quantum bus — Majer et al. (2007):**
 - Demonstrated coherent state transfer between two spatially separated superconducting qubits through virtual photons in a shared transmission-line cavity.
 
-**Long-lived cavity modes and bosonic encodings — Teoh et al. (2023):**
-- Used two superconducting cavities with photon lifetimes above 1 ms as the modes of a dual-rail qubit, with transmon-assisted control and erasure detection.
+**Dual-rail cavity proposal — Teoh et al. (2023):**
+- The [proposed encoding](https://arxiv.org/pdf/2212.12077#page=3) shares one photon between two cavities. Photon loss takes either codeword to the vacuum, which changes joint parity and can flag an erasure. The lifetimes above 1 ms cited in [Fig. 3](https://arxiv.org/pdf/2212.12077#page=7) come from earlier component experiments, not a measurement of this dual-rail device.
 
 **Fast multiplexed dispersive readout — Spring et al. (2025):**
 - Combined readout and filter resonators with intrinsic notch filtering, obtaining 99.77% average assignment fidelity across four qubits in a 56-ns integration window; the best channel exceeded 99.9%.
@@ -95,7 +94,7 @@ Compared with earlier lumped-element proposals, lithographic transmission-line r
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
 | First strong-coupling demonstration | $g/2\pi\approx5.8$ MHz; $2g/2\pi\approx11.6$ MHz | 6.04-GHz CPW resonator; $\kappa/2\pi=0.8$ MHz, $\gamma/2\pi=0.7$ MHz | [Wallraff et al. 2004](https://doi.org/10.1038/nature02851) |
-| Long-lived cavity photon | $T_1>1$ ms | Two 3D stub cavities used for dual-rail encoding | [Teoh et al. 2023](https://doi.org/10.1073/pnas.2221736120) |
+| Cavity photon lifetimes in the dual-rail model | 1.5 ms and 0.5 ms | Assumed for the two modes in the idle-error estimate, not measured logical lifetimes | [Teoh et al., Table I](https://arxiv.org/pdf/2212.12077#page=4) |
 | Multiplexed assignment fidelity | 99.77% average; best $>99.9\%$ | Four qubits, 56-ns integration, resonator linewidths up to 42 MHz | [Spring et al. 2025](https://doi.org/10.1103/PRXQuantum.6.020345) |
 | Millimeter-wave readout | $>99\%$ fidelity | 34.7-GHz cavity, 3.1-GHz transmon, $g/2\pi=1.3$ GHz | [Dixit et al. 2026](https://doi.org/10.1103/c84y-ggqs) |
 
