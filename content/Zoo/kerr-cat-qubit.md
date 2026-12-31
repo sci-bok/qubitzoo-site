@@ -3,7 +3,7 @@ title: Kerr-Cat Qubit
 entry_type: qubit
 technology_family: Superconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2017
 first_demonstrated_year: 2020
 keywords:
@@ -16,20 +16,19 @@ keywords:
 - superconducting qubit
 - detuned Kerr-cat
 influence_score: 0.84
-last_updated: '2026-10-31'
+last_updated: '2026-12-31'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-10-31
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/kerr-cat-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-10-31"
-figure_reviewed_at: "2026-10-31T14:10:33.749842+00:00"
 ---
 
 ## Figure
 
-![[kerr-cat-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The separation arrow starts at the origin instead of the opposite lobe. The energy diagram also confuses the confinement gap with the spacing within the encoded pair.
 
 ## Description
 
@@ -41,7 +40,7 @@ The exactly orthogonal even- and odd-parity cat states
 
 $$|\mathcal{C}_\alpha^\pm\rangle \propto |\alpha\rangle \pm |-\alpha\rangle$$
 
-are the complementary $X_L$-basis states. Keeping these two bases distinct is essential: tunnelling between the two phase-space wells produces logical bit flips, whereas single-photon loss acts approximately as $\hat a|\pm\alpha\rangle=\pm\alpha|\pm\alpha\rangle$ and therefore produces the dominant logical phase flips.
+are the complementary $X_L$-basis states. Keeping these two bases distinct is essential: tunnelling between the two phase-space wells produces logical bit flips, whereas single-photon loss obeys $\hat a|\pm\alpha\rangle=\pm\alpha|\pm\alpha\rangle$ and thus acts approximately as a logical phase flip for well-separated lobes.
 
 The phase-space separation of the wells grows with the mean photon number $\bar n=|\alpha|^2$. Their overlap is $\langle-\alpha|\alpha\rangle=e^{-2|\alpha|^2}$, which underlies the exponential suppression of bit flips in the ideal large-cat regime. Phase-flip errors from photon loss instead grow roughly linearly with $\bar n$, producing a strongly biased but not error-free qubit.
 
@@ -51,7 +50,7 @@ A representative rotating-frame Hamiltonian is
 
 $$\frac{H}{\hbar}=\Delta\hat a^\dagger\hat a-K\hat a^{\dagger 2}\hat a^2+\varepsilon_2\hat a^{\dagger 2}+\varepsilon_2^*\hat a^2,$$
 
-where $K>0$ is the self-Kerr strength, $\varepsilon_2$ is the complex two-photon-drive amplitude, and $\Delta$ is the detuning between the oscillator and half the pump frequency. For the resonant case $\Delta=0$, choose the phase convention in which $\varepsilon_2>0$ and define $\alpha=\sqrt{\varepsilon_2/K}$. The Hamiltonian can then be factorized as
+where $K>0$ is the self-Kerr strength, $\varepsilon_2$ is the complex two-photon-drive amplitude, and $\Delta$ is the oscillator frequency minus half the pump frequency, [in angular units](https://arxiv.org/pdf/2411.04442#page=2). For the resonant case $\Delta=0$, choose the phase convention in which $\varepsilon_2>0$ and define $\alpha=\sqrt{\varepsilon_2/K}$. The Hamiltonian can then be factorized as
 
 $$\frac{H}{\hbar}=-K(\hat a^{\dagger 2}-\alpha^2)(\hat a^2-\alpha^2)+K|\alpha|^4.$$
 
@@ -83,9 +82,9 @@ The engineering challenge is to retain that bias during gates. Strong pumps can 
 - Demonstrated a parametrically driven conditional-displacement interaction between a Kerr-cat and a high-Q cavity, enabling universal cavity control while frequency-selective dissipation suppressed heating-induced cavity dephasing.
 
 **Direct operation benchmarking — Qing et al. (2026):**
-- Demonstrated a detuned Kerr-cat in a planar circuit with initialization, universal one-qubit control, and QND readout.
-- Measured a $1.2\,\mathrm{ms}$ bit-flip time and $4\,\mu\mathrm{s}$ phase-flip time, plus SPAM-free fidelities of $99.18(7)\%$ for the bias-preserving $Z(\pi/2)$ gate and $92.5(2)\%$ for $X(\pi/2)$.
-- Direct dihedral randomized benchmarking found operational noise bias above $100$ and up to about $250$, showing why lifetime ratios alone are insufficient.
+- At $\Delta=2K$ and mean photon number 5.2, the [initialization sequence](https://arxiv.org/pdf/2411.04442#page=4) allowed 400 µs for population outside the computational manifold to relax before heralding with cat-quadrature readout. The measured decay times were up to 1.2 ms for $\langle Z\rangle$ and about 4 µs for $\langle Y\rangle$.
+- A [single-photon drive](https://arxiv.org/pdf/2411.04442#page=3) produced a relative phase between the wells. Blue-detuning the stabilization drive enabled tunnelling for the $X(\pi/2)$ gate.
+- [Gate-set tomography](https://arxiv.org/pdf/2411.04442#page=5) separated process errors from state preparation and measurement. A different experiment, [dihedral randomized benchmarking](https://arxiv.org/pdf/2411.04442#page=6), measured the bias of a gate set using virtual $X(\pi)$ rotations. The peak bias does not characterize every gate or duration.
 
 Bias-preserving Kerr-cat–Kerr-cat entangling gates remain an active development target; the widely cited CNOT and Toffoli constructions in Puri et al. (2020) are proposals, not experimental demonstrations.
 
@@ -95,11 +94,11 @@ Bias-preserving Kerr-cat–Kerr-cat entangling gates remain an active developmen
 |---|---|---|---|
 | QND readout fidelity | $99.6\%$ | Planar resonant Kerr-cat, $\lvert\alpha\rvert^2=8$ | [Hajr et al. 2024](https://doi.org/10.1103/PhysRevX.14.041049) |
 | Coherent-state (bit-flip) lifetime | $\sim0.95\,\mathrm{ms}$ | Resonant planar device near $\lvert\alpha\rvert^2=8$ | [Hajr et al. 2024](https://doi.org/10.1103/PhysRevX.14.041049) |
-| Detuned coherent-state lifetime | $1.2\,\mathrm{ms}$ | About $3\times$ the resonant value in the same 2026 study | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
-| Detuned phase-flip time | $4\,\mu\mathrm{s}$ | Dominant error channel | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
-| $Z(\pi/2)$ process fidelity | $99.18(7)\%$ | SPAM-free gate-set tomography; bias-preserving operation | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
-| $X(\pi/2)$ process fidelity | $92.5(2)\%$ | SPAM-free gate-set tomography; tunnelling operation | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
-| Directly benchmarked operation bias | $>100$, up to $\sim250$ | Dihedral randomized benchmarking, not a lifetime-ratio estimate | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
+| Detuned coherent-state lifetime | $1.2\,\mathrm{ms}$ | Up to this value vs 0.38 ms on resonance at the same photon number | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
+| Detuned phase-flip time | $\sim4\,\mu\mathrm{s}$ | Decay of $\langle Y\rangle$, not a gate time | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
+| $Z(\pi/2)$ process fidelity | $99.18(7)\%$ | 70 ns, gate-set tomography excluding SPAM | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
+| $X(\pi/2)$ process fidelity | $92.5(2)\%$ | 418 ns, gate-set tomography excluding SPAM | [Qing et al. 2026](https://doi.org/10.1073/pnas.2520479123) |
+| Operational bias $p_Z/(p_X+p_Y)$ | Up to about 250 | Peak over the detuned gate-time sweep, phase-flip probability below 2%; not a lower bound | [Qing et al., Fig. 4](https://arxiv.org/pdf/2411.04442#page=6) |
 | Kerr strength $K/2\pi$ | $0.93(3)\,\mathrm{MHz}$ | Kerr-cat ancilla used for conditional cavity control | [Ding et al. 2025](https://doi.org/10.1038/s41467-025-60352-w) |
 
 ## References

@@ -7,15 +7,16 @@ doi: 10.1073/pnas.2520479123
 arxiv_id: '2411.04442'
 type: reference
 generated_by: scibok-deep-audit
-last_updated: '2026-10-31'
+last_updated: '2026-12-31'
 ---
 
 Directly benchmarks a complete control toolbox for a detuned Kerr-cat qubit in a planar circuit.
 
 ## Key Results
-- SPAM-free fidelities of 99.18(7)% for Z(pi/2) and 92.5(2)% for X(pi/2)
-- Detuned coherent-state lifetime of 1.2 ms and phase-flip time of 4 microseconds
-- Dihedral randomized benchmarking finds operational noise bias above 100 and up to about 250
+
+- [Figure 2](https://arxiv.org/pdf/2411.04442#page=4): at mean photon number 5.2 and detuning $2K$, the bit-flip time reached 1.2 ms versus 0.38 ms on resonance. The phase-flip time was about 4 µs in both cases.
+- [Figure 3c–d](https://arxiv.org/pdf/2411.04442#page=5): detuned process fidelities of 99.18(7)% for the 70 ns $Z(\pi/2)$ and 92.5(2)% for the 418 ns $X(\pi/2)$, from gate-set tomography excluding state preparation and measurement errors.
+- [Figure 4](https://arxiv.org/pdf/2411.04442#page=6): the bias $p_Z/(p_X+p_Y)$ peaked near 250 in a dihedral benchmarking sweep. Some settings were below 100. The gate set used virtual $X(\pi)$, not the physical $X(\pi/2)$ above.
 
 ## Links
 - **Journal:** [PNAS](https://doi.org/10.1073/pnas.2520479123)

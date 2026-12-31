@@ -4,7 +4,7 @@ entry_type: encoding
 technology_family: Cross-Platform
 moc_facets: [Codes]
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 1997
 first_demonstrated_year: 2022
 keywords:
@@ -14,20 +14,19 @@ keywords:
 - stabilizer code
 - threshold theorem
 influence_score: 0.83
-last_updated: '2026-11-12'
+last_updated: '2026-12-31'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-11-12
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/surface-code-logical-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-08-05"
-figure_reviewed_at: "2026-08-05T04:32:43.526452+00:00"
 ---
 
 ## Figure
 
-![[surface-code-logical-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The highlighted logical strings run through measurement ancillas. The plotted curves do not cross at the marked threshold.
 
 ## Description
 
@@ -53,7 +52,7 @@ The surface code is currently the dominant QEC architecture for superconducting 
 
 ## Experimental Status
 
-**Record surface-code memory — Sivak et al. (2026):**
+**Surface-code memory — Sivak et al. (2026):**
 - On Willow, a distance-7 surface code decoded with AlphaQubit2 reached an average logical error per cycle of $7.72(9)\times10^{-4}$ across the X and Z memory bases.
 - Reinforcement-learning fine-tuning reduced logical error by about 20% after conventional expert calibration; under injected drift, joint control-and-decoder steering improved logical stability by $3.5\times$.
 
