@@ -4,7 +4,7 @@ entry_type: encoding
 technology_family: Cross-Platform
 moc_facets: [Codes]
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2022
 first_demonstrated_year: 2023
 keywords:
@@ -17,20 +17,19 @@ keywords:
 - metastable qubits
 - error budget
 influence_score: 0.82
-last_updated: '2026-11-24'
+last_updated: '2026-12-31'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-11-24
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/erasure-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-11-24"
-figure_reviewed_at: "2026-11-24T15:05:57.264289+00:00"
 ---
 
 ## Figure
 
-![[erasure-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The ion arrow points from the bright leakage state into the qubit manifold, reversing the fault. The readout drawing labels both inputs Rail 1.
 
 ## Description
 
@@ -40,7 +39,7 @@ Erasure qubits now span several hardware families:
 
 **Metastable neutral atoms:** In $^{171}\mathrm{Yb}$, nuclear-spin qubits encoded within the metastable $^3P_0$ manifold can be monitored for decay into disjoint bright states with little back-action on qubits that remain in the code space. This underlies the Wu et al. proposal and Zhang et al.'s 2026 demonstration of erasure-aware logical circuits. Rydberg-array experiments have also used fast imaging to identify erasures and improve entangling-gate or repeated-round performance (Scholl et al. 2023; Lin et al. 2026).
 
-**Dual-rail superconducting qubits:** Two coupled transmons or cavities encode a single excitation as $|0_L\rangle=|01\rangle$ and $|1_L\rangle=|10\rangle$. Single-excitation loss maps either logical state to $|00\rangle$, outside the code space, so the event can be heralded. Recent work has progressed from coherent single-qubit demonstrations to integrated logical measurement and fast, symmetric readout checks (Kubica et al. 2023; Levine et al. 2024; Chou et al. 2024; Hung et al. 2026).
+**Dual-rail superconducting qubits:** One choice of basis for the single excitation shared by two transmons or cavities is $|0_L\rangle=|01\rangle$ and $|1_L\rangle=|10\rangle$. Single-excitation loss maps either logical state to $|00\rangle$, outside the code space, so the event can be heralded. Recent work has progressed from coherent single-qubit demonstrations to integrated logical measurement and fast, symmetric readout checks (Kubica et al. 2023; Levine et al. 2024; Chou et al. 2024; Hung et al. 2026).
 
 **Single-fluxonium erasure qubits:** Nonadjacent levels of one integer fluxonium can encode the logical states while the intermediate level acts as a detectable erasure state. Liu et al. (2026) used the $|0\rangle$-$|2\rangle$ subspace at zero flux, with $|1\rangle$ as the erasure channel; An et al. (2026) used $|g\rangle$ and $|f\rangle$ as logical states with $|e\rangle$ as the erasure state. Both experiments used the readout resonator for ancilla-free erasure checks, reducing hardware overhead relative to dual rail, but their reported gains are conditional on rejecting detected erasures rather than demonstrations of full erasure-aware logical correction.
 
@@ -62,7 +61,7 @@ For a dual-rail superconducting realization with two coupled modes, a representa
 
 $$\frac{H}{\hbar}=\omega_1 a_1^\dagger a_1+\omega_2 a_2^\dagger a_2+g\left(a_1^\dagger a_2+a_1a_2^\dagger\right),$$
 
-with $\mathcal{C}=\mathrm{span}\{|01\rangle,|10\rangle\}$. A single loss jump $a_1$ or $a_2$ takes the system to $|00\rangle\in\mathcal{L}$. An erasure check must distinguish $|00\rangle$ from the single-excitation manifold without learning whether the logical state was $|01\rangle$ or $|10\rangle$.
+with $\mathcal{C}=\mathrm{span}\{|01\rangle,|10\rangle\}$. A single loss jump $a_1$ or $a_2$ takes the system to $|00\rangle\in\mathcal{L}$. For example, Hung et al. used the antisymmetric and symmetric superpositions of the two rail states as logical zero and one at resonance. [Encoding, p. 2](https://arxiv.org/pdf/2604.16292#page=2) An erasure check must distinguish $|00\rangle$ from the single-excitation manifold without revealing the encoded state.
 
 ## Motivation
 
@@ -98,8 +97,10 @@ Quantum-error-correction overhead depends not only on how often hardware fails b
 - Achieved $98.61\%$ SPAM-corrected Bell-state fidelity, increasing to $99.16\%$ after removing detected erasures.
 
 **Fast symmetric dual-rail readout — Hung et al. (2026):**
-- Demonstrated a $384\,\mathrm{ns}$ single-shot erasure check with residual error $6.0(2)\times10^{-4}$ and induced dephasing $8(3)\times10^{-5}$ per check.
-- Continuous erasure detection during one-qubit gates achieved median gate error $7.2\times10^{-5}$ with less than $10^{-5}$ added by detection.
+- The readout pulse lasted **384 ns**. The matched filter integrated the signal for **496 ns**, including resonator decay. The separation error was about 0.8%. [Pulse and filter, p. 13](https://arxiv.org/pdf/2604.16292#page=13); [classification, p. 5](https://arxiv.org/pdf/2604.16292#page=5)
+- Interleaved randomized benchmarking used common checks every five Cliffords to reject flagged shots. The residual error on retained shots was $6.0(2)\times10^{-4}$ per check, while the erasure probability was $2.54(1)\times10^{-2}$ per check. Also rejecting shots flagged by the interleaved checks changed these to $5.4(2)\times10^{-4}$ and $3.12(1)\times10^{-2}$, respectively. [Fig. 2, p. 3](https://arxiv.org/pdf/2604.16292#page=3)
+- A separate echo measurement gave induced dephasing of $2.2(3)\times10^{-4}$ per check. Subtracting half the bit-flip probability left **pure dephasing** of $8(3)\times10^{-5}$ per check. [Analysis, p. 5](https://arxiv.org/pdf/2604.16292#page=5)
+- Over five days the median postselected error per 90° X rotation was $7.2\times10^{-5}$ with continuous monitoring versus $6.5\times10^{-5}$ with discrete checks. The erasure probability per gate rose from $1.8\times10^{-3}$ to $2.6\times10^{-3}$ with continuous monitoring. [Fig. 5, p. 8](https://arxiv.org/pdf/2604.16292#page=8)
 
 **Single-fluxonium erasure conversion — Liu et al. and An et al. (2026):**
 - Liu et al. encoded a logical qubit in the $|0\rangle$-$|2\rangle$ subspace of a zero-flux fluxonium and increased the post-selected logical lifetime from $193\,\mu\mathrm{s}$ to $869\,\mu\mathrm{s}$; the inferred error added by each erasure check was $7.2\times10^{-5}$.
@@ -116,7 +117,7 @@ Quantum-error-correction overhead depends not only on how often hardware fails b
 | Superconducting erasure probability per 1Q gate | $2.19(2)\times10^{-3}$ | Residual non-erasure errors about $40\times$ lower | [Levine et al. 2024](https://doi.org/10.1103/PhysRevX.14.011051) |
 | Neutral-atom controlled-gate fidelity with erasure detection | $99.81(1)\%$ | Repeated-round mid-circuit architecture | [Lin et al. 2026](https://arxiv.org/abs/2603.01612) |
 | Trapped-ion Raman-scattering erasure conversion | $\sim94\%$ | Nearly all qubit-decay errors also detected | [Quinn et al. 2026](https://doi.org/10.1103/p3cy-8yjk) |
-| Symmetric dual-rail erasure check | $384\,\mathrm{ns}$ | Residual error $6.0(2)\times10^{-4}$; induced dephasing $8(3)\times10^{-5}$ per check | [Hung et al. 2026](https://doi.org/10.1103/54jp-hwdd) |
+| Symmetric dual-rail erasure check | 384 ns probe; 496 ns integration | Residual error $6.0(2)\times10^{-4}$ per check after common-check postselection, not the classification error | [Hung et al., Fig. 2](https://arxiv.org/pdf/2604.16292#page=3); [Appendix E](https://arxiv.org/pdf/2604.16292#page=13) |
 | Single-fluxonium erasure conversion | Logical lifetime $193\to869\,\mu\mathrm{s}$ | $\lvert0\rangle$-$\lvert2\rangle$ encoding at zero flux; post-selected non-erasure outcomes | [Liu et al. 2026](https://arxiv.org/abs/2601.11086) |
 | Integer-fluxonium erasure detection | $8.4\times$ $\lvert f\rangle$ lifetime; gate error $0.061(2)\%\to0.030(5)\%$ | Ancilla-free mid-circuit check; conditional on rejecting detected erasures | [An et al. 2026](https://arxiv.org/abs/2607.27123) |
 

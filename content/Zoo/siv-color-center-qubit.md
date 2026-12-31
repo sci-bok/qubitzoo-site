@@ -4,7 +4,7 @@ entry_type: qubit
 technology_family: Color Center
 moc_facets: [Spin-Photon]
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2017
 first_demonstrated_year: 2017
 keywords:
@@ -16,20 +16,19 @@ keywords:
 - spin-photon interface
 - group-IV vacancy
 influence_score: 0.82
-last_updated: '2026-11-25'
+last_updated: '2026-12-31'
 generated_by: scibok-curation
 extracted_by: manual
 verified_by: scibok-deep-audit-2026-11-25
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/siv-color-center-qubit-figure.provenance.json"
-figure_reviewed_by: "Scibok deep audit 2026-11-25 full-resolution review"
-figure_reviewed_at: "2026-11-25T15:18:11.387828+00:00"
 ---
 
 ## Figure
 
-![[siv-color-center-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The level diagram spans the optical transition with a ground-branch splitting label. The network diagram omits the interaction with the second memory.
 
 ## Description
 
@@ -59,13 +58,13 @@ Here $\tau_i$ and $\sigma_i$ act on orbital and spin subspaces, respectively; $\
 
 $$\Delta_m=\sqrt{\lambda_m^2+4\left(\Upsilon_{x,m}^2+\Upsilon_{y,m}^2\right)},$$
 
-so the commonly quoted 48 GHz (SiV⁻) and 850 GHz (SnV⁻) values are low-strain ground-manifold splittings, not universally equal to a bare spin-orbit constant. Qubit states are the Zeeman-split Kramers pair within the lower branch. Strain mixes the orbital states and can enable otherwise suppressed microwave transitions, but too much mixing reduces optical cycling.
+where $\Delta_m$ is an angular frequency. The commonly quoted 48 GHz (SiV⁻) and 850 GHz (SnV⁻) values are low-strain values of $\Delta_g/(2\pi)$, not necessarily the bare spin-orbit frequency. Qubit states are the Zeeman-split Kramers pair within the lower branch. Strain mixes the orbital states and can enable otherwise suppressed microwave transitions, but too much mixing reduces optical cycling.
 
 ## Motivation
 
 - **Spectral stability:** Inversion symmetry suppresses the first-order Stark response to homogeneous electric fields, enabling near-transform-limited optical transitions in nanostructures — critical for photon-mediated entanglement.
 - **High ZPL fraction:** About 70% (SiV⁻) and $57(1)\%$ at low temperature (SnV⁻) of emission enters the zero-phonon line, versus roughly 3–4% for NV⁻.
-- **Quantum networking:** Best-in-class spin-photon interface for diamond platforms; SiV demonstrated metropolitan-scale entanglement.
+- **Quantum networking:** SiV nodes distributed entanglement through a metropolitan fiber loop.
 - **Temperature tradeoff spectrum:** SiV (100 mK) → SnV (1.5 K) → PbV (potentially higher) — SnV already accessible without dilution refrigerator.
 - **Nanophotonic integration:** High ZPL fraction enables efficient cavity coupling; SiV nanocavities have demonstrated single-photon cooperativity above 30 and a nearly deterministic photon-spin interface.
 
@@ -80,9 +79,9 @@ so the commonly quoted 48 GHz (SiV⁻) and 850 GHz (SnV⁻) values are low-strai
 - Demonstrated heralded storage of photonic time-bin qubits and universal control of a two-qubit local register; this paper did **not** demonstrate remote two-node entanglement
 
 **Metropolitan entanglement — Knaut et al. (2024):**
-- Entanglement of SiV quantum memory nodes across a deployed telecom fiber network in Boston
-- Electron-spin Bell-state fidelities of $0.86(3)$ and $0.74(3)$ locally, and error-detected nuclear-spin Bell fidelity $0.77(5)$
-- Nuclear-memory entanglement fidelity $0.69(7)$ through a 35 km deployed urban fiber loop; entanglement also persisted through 40 km fiber spools
+- The SiV centers were **6 m apart** in separate laboratories. The deployed **35 km** link was a fiber loop routed out through the Boston area and back. [Fig. 1, p. 2](https://arxiv.org/pdf/2310.01316#page=2); [Fig. 4, p. 6](https://arxiv.org/pdf/2310.01316#page=6)
+- On the short link, the two photonic measurement outcomes heralded electron Bell states with fidelities $0.86(3)$ and $0.74(3)$ for the minus and plus states, respectively. Using the electrons to flag errors gave $0.77(5)$ for the nuclear minus state. [Electron spins, p. 3](https://arxiv.org/pdf/2310.01316#page=3); [nuclear spins, p. 4](https://arxiv.org/pdf/2310.01316#page=4)
+- On the deployed loop, the photon traveled at 1350 nm between conversion stages, with 17 dB loop loss. The **error-detected** Bell fidelity for the two silicon-29 nuclei was $0.69(7)$ for the minus state. The 40 km result used fiber spools, not the deployed loop. [Link and loss, p. 5](https://arxiv.org/pdf/2310.01316#page=5); [Fig. 4, p. 6](https://arxiv.org/pdf/2310.01316#page=6)
 
 **SnV coherence — Debroux et al. (2021):**
 - Quantum control of SnV spin qubit at 1.7 K (³He cryostat)
@@ -111,12 +110,12 @@ so the commonly quoted 48 GHz (SiV⁻) and 850 GHz (SnV⁻) values are low-strai
 | SiV⁻ single-shot readout | 89% | Resonance fluorescence, 100 mK | [Sukachev et al. 2017](https://doi.org/10.1103/PhysRevLett.119.223602) |
 | SnV⁻ single-shot readout | 87.4% raw; 98.5% conditional | Repeated-readout conditioning | [Rosenthal et al. 2024](https://doi.org/10.1103/PhysRevX.14.041008) |
 | SnV⁻ $\pi$-pulse fidelity | $99.51(3)\%$ | Microwave control, 1.7 K | [Rosenthal et al. 2023](https://doi.org/10.1103/PhysRevX.13.031022) |
-| Deployed-network nuclear Bell fidelity | $0.69(7)$ | 35 km Boston-area fiber loop; 17 dB link loss | [Knaut et al. 2024](https://doi.org/10.1038/s41586-024-07252-z) |
-| Fastest demonstrated SiV⁻ Rabi rate | 800 MHz | Mechanically dressed basis | [Cornell et al. 2026](https://doi.org/10.1038/s41567-026-03369-2) |
+| Deployed-loop nuclear Bell fidelity | $0.69(7)$ | Error-detected minus state; 35 km fiber loop, 6 m node separation | [Knaut et al., Fig. 4](https://arxiv.org/pdf/2310.01316#page=6); [Fig. 1](https://arxiv.org/pdf/2310.01316#page=2) |
+| SiV⁻ Rabi rate | 800 MHz | Mechanically dressed basis | [Cornell et al. 2026](https://doi.org/10.1038/s41567-026-03369-2) |
 
 ## Scaling Considerations
 
-- **Quantum networking:** Best-in-class spin-photon interface for diamond platforms. SiV demonstrated Boston-to-Harvard entanglement over deployed fiber.
+- **Quantum networking:** Knaut et al. tested transmission through deployed fiber, not operation with the nodes 35 km apart.
 - **Nanophotonic integration:** High ZPL fraction and stable optical lines support high-cooperativity nanocavities, but cavity yield, spectral alignment, and fiber packaging remain system-level bottlenecks.
 - **Temperature tradeoff:** SiV needs dilution refrigerator; SnV works at ³He temperatures. PbV may work even higher.
 - **Fabrication:** Requires implantation + annealing in high-purity diamond. Yield and placement precision improving but below semiconductor standards.

@@ -3,7 +3,7 @@ title: Tunable Coupler
 entry_type: coupling
 technology_family: Superconducting
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2014
 first_demonstrated_year: 2014
 keywords:
@@ -18,20 +18,19 @@ keywords:
 - Google Willow
 - modular architecture
 influence_score: 0.82
-last_updated: '2026-11-22'
+last_updated: '2026-12-31'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-11-22
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/tunable-coupler-figure.provenance.json"
-figure_reviewed_by: "Codex daily deep audit 2026-11-22"
-figure_reviewed_at: "2026-11-22T15:07:47.375710+00:00"
 ---
 
 ## Figure
 
-![[tunable-coupler-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> The lower schematic in panel (a) disconnects the first qubit and puts the second in parallel with the coupler. Panel (b) labels the same bias both ON and OFF.
 
 ## Description
 
@@ -39,7 +38,7 @@ A tunable coupler is a superconducting interaction element—typically a flux-tu
 
 This solves a core superconducting-hardware tradeoff. Fixed capacitive coupling gives fast gates but leaves unwanted always-on interactions and residual $ZZ$ crosstalk. Frequency-tuning the computational qubits can suppress some of that interaction, but it pushes the data qubits themselves into flux-noise-sensitive operating regimes. A tunable coupler instead places most of the flux-control burden on a dedicated interaction element, allowing the qubits to remain comparatively coherence-friendly while still supporting fast two-qubit gates.
 
-Modern tunable-coupler families include the integrated inductive gmon architecture (Chen et al. 2014), separate flux-tunable transmon couplers between fixed-frequency qubits (Yan et al. 2018; Sung et al. 2021), floating and multichip couplers, double-transmon couplers, and newer nonlinear or long-range variants. Tunable-coupler hardware now supports both pair-level gate fidelities above 99.9% and processor-scale surface-code experiments.
+Modern tunable-coupler families include the integrated inductive gmon architecture (Chen et al. 2014), separate flux-tunable transmon couplers (Yan et al. 2018; Sung et al. 2021), floating and multichip couplers, double-transmon couplers, and newer nonlinear or long-range variants. Tunable-coupler hardware now supports both pair-level gate fidelities above 99.9% and processor-scale surface-code experiments.
 
 ## Hamiltonian
 
@@ -78,8 +77,9 @@ That combination is why tunable couplers became a dominant design choice for man
 - This paper was a proposal and numerical study, not the experimental 99.1% CZ demonstration previously claimed by this entry.
 
 **High-fidelity CZ and $ZZ$-free iSWAP — Sung et al. (2021):**
-- Experimentally achieved 99.76(3)% CZ fidelity and 99.87(3)% iSWAP fidelity.
-- Reported residual $ZZ$ below 10 kHz with gate durations of about 200 ns for CZ and 120 ns for iSWAP.
+- The first transmon had a fixed frequency. Both the second transmon and the coupler were flux-tunable. [Device, p. 2](https://arxiv.org/pdf/2011.01261#page=2)
+- Interleaved randomized benchmarking gave a **60 ns CZ** interaction fidelity of **99.76 ± 0.07%** and a **30 ns iSWAP** interaction fidelity of **99.87 ± 0.23%**. The iSWAP estimate subtracts the error from extra single-qubit rotations used for phase correction. These are native interaction estimates, not two-qubit Clifford fidelities. [CZ, pp. 4–5](https://arxiv.org/pdf/2011.01261#page=4); [iSWAP, pp. 6–7](https://arxiv.org/pdf/2011.01261#page=6); [correction, p. 7](https://arxiv.org/pdf/2011.01261#page=7)
+- The measured residual $ZZ$ phase was 0.02 ± 0.03° per iSWAP, consistent with zero. Separately, a cross-Ramsey measurement found nearly zero static $ZZ$ at a coupler frequency of 5.45 GHz with the qubits at 4.16 and 4.00 GHz. [Fig. 5, p. 6](https://arxiv.org/pdf/2011.01261#page=6); [Fig. 14, p. 13](https://arxiv.org/pdf/2011.01261#page=13)
 
 **Expanded coupler variants — Li et al. and Field et al. (2024):**
 - Li et al. realized a double-transmon coupler with 99.90% CZ and 99.98% single-qubit fidelity.
@@ -117,7 +117,7 @@ That combination is why tunable couplers became a dominant design choice for man
 
 **Coupler-flux crosstalk calibration — Gao et al. (2026):**
 - Experimentally demonstrated two indirect calibration methods for tunable couplers without dedicated coupler drive or readout: zero-knowledge characterization through coupler-resonator shifts and symmetric-branch cancellation.
-- With iterative compensation, suppressed residual coupler flux crosstalk below $5\times10^{-5}$, addressing a processor bring-up and simultaneous-control bottleneck rather than setting a two-qubit-gate record.
+- After iterative compensation, the fitted residual flux-crosstalk coefficients had magnitudes below $5\times10^{-5}$, a measure of flux response rather than gate error. [Fig. S2, p. 8](https://arxiv.org/pdf/2611.06656#page=8)
 
 ## Key Metrics
 
@@ -125,14 +125,14 @@ That combination is why tunable couplers became a dominant design choice for man
 |--------|-------|-------|--------------------|
 | Integrated coupling range | 0 to about 30 MHz | Gmon inductive coupler; nanosecond-scale tuning | [Chen et al. 2014](https://doi.org/10.1103/PhysRevLett.113.220502) |
 | Separate-coupler exchange range | about +5 to -5 MHz through zero | Simulated three-mode transmon-coupler design | [Yan et al. 2018](https://doi.org/10.1103/PhysRevApplied.10.054062) |
-| Residual $ZZ$ at optimized idle | <10 kHz | Representative experimental operating point | [Sung et al. 2021](https://doi.org/10.1103/PhysRevX.11.021058) |
+| Static $ZZ$ at idle | Near zero | Cross-Ramsey at 5.45 GHz coupler bias, distinct from cancellation during iSWAP | [Sung et al., Fig. 14](https://arxiv.org/pdf/2011.01261#page=13) |
 | CZ gate fidelity | 99.93% | 40-hour average; 33 ns total duration | [Marxer et al. 2026](https://doi.org/10.1103/n86s-2b88) |
-| iSWAP gate fidelity | 99.87(3)% | Approximately 120 ns; engineered to be nearly $ZZ$-free | [Sung et al. 2021](https://doi.org/10.1103/PhysRevX.11.021058) |
+| iSWAP interaction fidelity | 99.87 ± 0.23% | 30 ns; interleaved benchmarking corrected for extra single-qubit rotations | [Sung et al., Fig. 5](https://arxiv.org/pdf/2011.01261#page=6); [analysis](https://arxiv.org/pdf/2011.01261#page=7) |
 | Double-transmon-coupler CZ fidelity | 99.90% | First experimental DTC realization | [Li et al. 2024](https://doi.org/10.1103/PhysRevX.14.041050) |
 | Centimeter-scale tunable coupling | $XX>23$ MHz; $ZZ>10$ MHz | Experimental 1 cm hybrid-mode coupler | [Xu et al. 2026](https://doi.org/10.1103/ls5b-279m) |
 | Fast adiabatic CZ fidelity | 99.927(15)% | 24 ns; 8.5-hour average 99.878(16)% | [Chen et al. 2026](https://arxiv.org/abs/2604.05048) |
 | Spectator leakage | order of $10^{-4}$ | Invariant-subspace control with up to three simultaneous spectators | [Wang et al. 2026](https://doi.org/10.1103/zywf-twfv) |
-| Residual coupler flux crosstalk | $<5\times10^{-5}$ | Indirect calibration without dedicated coupler drive or readout | [Gao et al. 2026](https://arxiv.org/abs/2611.06656) |
+| Residual coupler flux crosstalk | $<5\times10^{-5}$ | Magnitude of fitted slope after compensation | [Gao et al. 2026](https://arxiv.org/abs/2611.06656) |
 | Processor-scale median entangling fidelity | 99.4% | Sycamore deployment benchmark | [Arute et al. 2019](https://doi.org/10.1038/s41586-019-1666-5) |
 
 ## Scaling Considerations
@@ -179,8 +179,6 @@ That combination is why tunable couplers became a dominant design choice for man
 - [[chen-2026-fast-adiabatic-cz-floating-coupler]]
 - [[wang-2026-spectator-leakage-suppression]]
 - [[gao-2026-flux-crosstalk-calibration]]
-- [[gao-2026-flux-crosstalk-calibration-from]]
-- [[song-2026-universal-photonic-synthetic-temporal-mode]]
 
 ## Evergreen context
 
