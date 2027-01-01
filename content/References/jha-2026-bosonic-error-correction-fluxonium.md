@@ -7,16 +7,15 @@ doi: null
 arxiv_id: '2609.26880'
 type: reference
 generated_by: scibok-deep-audit
-last_updated: '2026-11-26'
+last_updated: '2027-01-01'
 ---
 
-First standalone bosonic quantum-error-correction demonstration in a fully planar superconducting circuit, using a heavy-fluxonium ancilla to control and stabilize finite-energy GKP states in an on-chip Archimedean spiral resonator.
+The device uses a heavy-fluxonium controller to stabilize GKP states in a planar spiral resonator. Each correction cycle uses a reset rather than measurement and real-time feedback. [Fig. 4](https://arxiv.org/pdf/2609.26880#page=5)
 
 ## Key Results
-- Heavy-fluxonium bit-flip lifetime: $451\pm70~\mu\mathrm{s}$
-- Measurement-free GKP error correction with rapid fluxonium reset
-- Pauli-averaged logical-lifetime enhancement: $1.59\pm0.05$
-- First resonator control with a weakly coupled fluxonium and first standalone bosonic QEC in a fully planar superconducting architecture
+- At half flux, the controller’s time-averaged relaxation time was $451\pm70\,\mu\mathrm{s}$. [Device, p. 2](https://arxiv.org/pdf/2609.26880#page=2) [Table S2](https://arxiv.org/pdf/2609.26880#page=13)
+- Repeated pairs of echoed conditional displacements at the largest displacement used for correction gave a much shorter population-contrast decay time of $52.5\pm3.6\,\mu\mathrm{s}$. Excitation and leakage can also reduce this contrast, so the fit does not isolate relaxation. [Fig. S12(c)](https://arxiv.org/pdf/2609.26880#page=34); [interpretation, p. 35](https://arxiv.org/pdf/2609.26880#page=35)
+- The logical lifetime increased from $35.3\pm0.9$ to $56.2\pm1.0\,\mu\mathrm{s}$ with correction, a factor of $1.59\pm0.05$. The authors averaged the three Pauli **decay rates** and inverted the result. [Table S4](https://arxiv.org/pdf/2609.26880#page=33) Both the Fock qubit and the fluxonium controller lived longer on this measure, so the experiment did not reach break-even. [Comparison, p. 6](https://arxiv.org/pdf/2609.26880#page=6)
 
 ## Links
 - **arXiv:** [2609.26880](https://arxiv.org/abs/2609.26880)

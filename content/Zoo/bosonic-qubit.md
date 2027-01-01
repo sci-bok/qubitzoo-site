@@ -3,7 +3,7 @@ title: Bosonic Qubit
 entry_type: qubit
 technology_family: Cross-Platform
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 2001
 first_demonstrated_year: 2013
 keywords:
@@ -13,22 +13,21 @@ keywords:
   - harmonic oscillator
   - quantum error correction
 influence_score: 0.80
-last_updated: '2026-10-21'
+last_updated: '2027-01-01'
 generated_by: scibok-curation
 extracted_by: claude-code
 verified_by: scibok-deep-audit-2026-10-21
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/bosonic-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-10-21"
-figure_reviewed_at: "2026-10-21T14:08:29.807635+00:00"
 ---
 
 > **Note:** This is a **category entry** covering the bosonic-qubit paradigm. Individual encodings have their own detailed entries, including [[cat-codes]], [[binomial-codes]], [[gkp-codes]], and [[dual-rail-superconducting-qubit]].
 
 ## Figure
 
-![[bosonic-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel (d) shows feedback before syndrome decoding. In the even/odd cat basis drawn in panel (b), measuring parity measures logical Z rather than just an error syndrome.
 
 ## Description
 
@@ -93,7 +92,8 @@ where the sign of $\chi$ follows the displayed convention. The number-dependent 
 - Copetudo et al. reported a direct Raman-assisted controlled-phase interaction between microwave photons without populating the nonlinear coupler (preprint).
 
 **Fully planar bosonic QEC — Jha et al. (2026 preprint):**
-- Demonstrated finite-energy GKP state preparation and measurement-free stabilization in an on-chip Archimedean spiral resonator controlled by a heavy-fluxonium ancilla. The corrected logical lifetime improved by $1.59\pm0.05$ on average across the three Pauli axes, establishing the first standalone bosonic QEC demonstration in a fully planar superconducting circuit.
+- Jha et al. used a heavy-fluxonium controller to stabilize finite-energy GKP states in a planar spiral resonator. Resetting the controller removes entropy without measuring the syndrome. [Device](https://arxiv.org/pdf/2609.26880#page=2); [correction cycle](https://arxiv.org/pdf/2609.26880#page=5)
+- The logical lifetime increased from $35.3\pm0.9$ to $56.2\pm1.0\,\mu\mathrm{s}$ with correction, a factor of $1.59\pm0.05$. The authors averaged the three Pauli **decay rates** and inverted the result. [Table S4](https://arxiv.org/pdf/2609.26880#page=33) Both the Fock qubit and the fluxonium controller lived longer on this measure, so the experiment did not reach break-even. [Comparison, p. 6](https://arxiv.org/pdf/2609.26880#page=6)
 
 ## Key Metrics
 
@@ -108,7 +108,7 @@ where the sign of $\chi$ follows the displayed convention. The number-dependent 
 | Trapped-ion GKP logical gates | 0.960 single-qubit process fidelity; 0.680 two-qubit CZ process fidelity; 0.842 Bell-state fidelity | Deterministic, energy-preserving control of finite-energy GKP states in two motional modes | [Matsos et al. 2025](https://doi.org/10.1038/s41567-025-03002-8) |
 | Dual-rail CZ | $\sim500$ ns; $\sim0.5\%$ erasure; $<0.1\%$ residual Pauli error | Bias-preserving cavity-qubit entangling gate | [D-Wave Quantum Inc. 2026](https://doi.org/10.1038/s41586-026-10822-y) |
 | Photon-loss-conditioned gate infidelity | 5× reduction | Error-semitransparent logical $\{X,H,T\}$ control | [Roy et al. 2026](https://doi.org/10.1038/s41467-026-78317-y) |
-| Fully planar GKP QEC lifetime gain | $1.59\pm0.05$ | Measurement-free QEC with a heavy-fluxonium ancilla and on-chip spiral resonator | [Jha et al. 2026](https://arxiv.org/abs/2609.26880) |
+| Planar GKP lifetime gain | $1.59\pm0.05$ | Corrected versus uncorrected GKP, not versus the Fock qubit | [Jha et al., Table S4](https://arxiv.org/pdf/2609.26880#page=33) |
 
 ## References
 
@@ -159,7 +159,7 @@ where the sign of $\chi$ follows the displayed convention. The number-dependent 
 - [[kerr-cat-qubit]] — driven-dissipative cat code variant
 - [[circuit-qed]] — hardware platform
 - [[transmon]] — ancilla qubit used for bosonic state preparation, control, and readout
-- [[fluxonium]] — long-lived nonlinear ancilla used in the first fully planar standalone bosonic-QEC demonstration
+- [[fluxonium]] — nonlinear controller in the planar GKP experiment
 - [[dual-rail-superconducting-qubit]] — two-mode bosonic encoding that converts photon loss into a detected erasure
 - [[erasure-qubit]] — system-level context for exploiting detected leakage or loss
 - [[trapped-ion-qubit]] — platform context for mechanical-mode GKP state preparation and logical gates

@@ -7,15 +7,14 @@ doi: 10.1103/PhysRevLett.120.150503
 arxiv_id: '1705.07873'
 type: reference
 generated_by: scibok-curation
-last_updated: '2026-03-15'
+last_updated: '2027-01-01'
 ---
-Demonstrates the heavy fluxonium qubit: a fluxonium with very large shunt capacitance (low E_C ~ 0.5 GHz) operated at half-flux-quantum. Shows T₁ up to 1.5 ms — protected by the exponentially small transition matrix element between qubit states localized in different wells.
+The split-junction device used a coil to tune through an avoided crossing between an interwell fluxon transition and an intrawell plasmon transition. On the fluxon side the transition dipole fell, but higher levels still contributed to the dispersive readout. [Fig. 1](https://arxiv.org/pdf/1705.07873#page=2); [Fig. 3](https://arxiv.org/pdf/1705.07873#page=4)
 
 ## Key Results
-- T₁ = 1.5 ms (protected by disjoint wavefunctions)
-- E_C/h ≈ 0.5 GHz (heavy, i.e., large capacitance)
-- Operated at external flux Φ = Φ₀/2
-- Protection mechanism: wavefunctions localized in separate potential wells
+- The authors report $T_1>2\,\mathrm{ms}$ near 3.5 GHz. In the simultaneous relaxation and echo experiment they quote $T_1>1.5\,\mathrm{ms}$ and $T_{2,\mathrm{echo}}\approx2\,\mu\mathrm{s}$. They attribute the short echo time tentatively to first-order flux noise in both loops. [Benchmark, p. 1](https://arxiv.org/pdf/1705.07873#page=1); [time traces, p. 4](https://arxiv.org/pdf/1705.07873#page=4)
+- The fitted charging energy was $E_C/h=0.55\,\mathrm{GHz}$. [Table I](https://arxiv.org/pdf/1705.07873#page=7)
+- The two loops have different flux biases. The half-flux point discussed for the small SQUID loop does not establish half-flux operation of the main loop in the relaxation experiment. [Spectroscopy, p. 3](https://arxiv.org/pdf/1705.07873#page=3)
 
 ## Links
 - **Journal:** [Physical Review Letters](https://doi.org/10.1103/PhysRevLett.120.150503)

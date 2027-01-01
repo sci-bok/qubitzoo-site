@@ -12,26 +12,25 @@ keywords:
 - protected qubit
 - superconducting
 influence_score: 0.80
-last_updated: '2026-12-27'
+last_updated: '2027-01-01'
 generated_by: scibok-curation
 verified_by: scibok-deep-audit-2026-12-27
-figure_reviewed: true
+figure_reviewed: false
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/heavy-fluxonium-qubit-figure.provenance.json"
-figure_reviewed_by: "Independent physics review 2026-12-17 (non-generating Codex reviewer)"
-figure_reviewed_at: "2026-12-17T15:10:41.455005+00:00"
 ---
 
 ## Figure
 
-![[heavy-fluxonium-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel (b) implies that small overlap suppresses bit flips generally at half flux. Protection depends on which operator couples the qubit to noise. Panel (d) does not distinguish bare relaxation from decay during control.
 
 ## Description
 
 Heavy fluxonium is the large-capacitance, low-$E_C$ regime of fluxonium. Lowering $E_C$ increases the effective phase-particle mass and concentrates the persistent-current basis states $|L\rangle$ and $|R\rangle$ in different wells, making their overlap and many local-noise transition matrix elements exponentially small.
 
-At the half-flux sweet spot, the stationary energy eigenstates are not individually localized: they are approximately the symmetric and antisymmetric combinations $(|L\rangle\pm|R\rangle)/\sqrt{2}$. The disjoint localized-state support strongly suppresses bit flips, while symmetry cancels first-order flux-noise dephasing. This is an error bias, not complete protection; dielectric loss, thermal population, residual flux noise, and control/readout back-action remain relevant.
+At the half-flux sweet spot, the stationary energy eigenstates are not individually localized: they are approximately the symmetric and antisymmetric combinations $(|L\rangle\pm|R\rangle)/\sqrt{2}$. Symmetry makes the transition frequency stationary to first order in flux. This removes the linear sensitivity to slow flux drift, not all transitions induced by noise. In particular, dielectric loss, thermal population, residual flux noise, and control/readout back-action remain relevant.
 
 ## Hamiltonian
 
@@ -45,18 +44,17 @@ At $\varphi_\mathrm{ext}=\pi$, the potential is symmetric and the two lowest eig
 
 $$|0\rangle\simeq\frac{|L\rangle+|R\rangle}{\sqrt2},\qquad |1\rangle\simeq\frac{|L\rangle-|R\rangle}{\sqrt2}.$$
 
-The charge matrix element $|\langle0|\hat n|1\rangle|$ and analogous local transition matrix elements shrink with the overlap of the localized states. A small flux detuning breaks the symmetry and selects states localized predominantly in one well, but it also restores first-order flux sensitivity.
+For the displayed Hamiltonian, $[H,\hat\varphi]=-8iE_C\hat n$, so $|\langle0|\hat n|1\rangle|=(\hbar\omega_{01}/8E_C)|\langle0|\hat\varphi|1\rangle|$. A small tunnel splitting can suppress the charge matrix element even when the phase matrix element is large: the latter approaches half the separation of the well centers in the localized-state approximation. Flux detuning localizes the eigenstates once the well bias dominates tunneling, at the cost of first-order flux sensitivity. [Half-flux regime](https://arxiv.org/pdf/2609.26880#page=2); [localized fluxon regime](https://arxiv.org/pdf/1705.07873#page=2)
 
 ## Motivation
 
-Heavy fluxonium targets hardware-level suppression of bit-flip errors without giving up the multilevel structure needed for control and dispersive readout. The same small computational-transition matrix element that protects the qubit makes ordinary resonant driving slow, so useful implementations exploit higher plasmon-like levels, fast flux pulses, or parametrically activated interactions. The architecture is therefore a practical bridge between conventional fluxonium and more strongly protected circuits such as 0-π.
+Heavy fluxonium targets hardware-level suppression of bit-flip errors without giving up the multilevel structure needed for control and dispersive readout. A small charge matrix element makes resonant electric driving slow at fixed drive strength, so useful implementations exploit higher plasmon-like levels, fast flux pulses, or parametrically activated interactions. The architecture is therefore a practical bridge between conventional fluxonium and more strongly protected circuits such as 0-π.
 
 ## Experimental Status
 
 **Selection-rule protection — Lin et al. (2018):**
-- Demonstrated a fluxonium transition whose dipole could be tuned down while dispersive cavity coupling survived through virtual transitions to higher levels.
-- Energy-relaxation time increased by two orders of magnitude and exceeded $2\,\mathrm{ms}$, validating hardware-level suppression of bit flips.
-- The device was not simultaneously protected from dephasing: first-order flux noise limited the measured echo coherence to $T_2\approx2\,\mu\mathrm{s}$.
+- The split-junction device used a coil to tune through an avoided crossing between an interwell fluxon transition and an intrawell plasmon transition. On the fluxon side the transition dipole fell, but higher levels still contributed to the dispersive readout. [Fig. 1](https://arxiv.org/pdf/1705.07873#page=2); [Fig. 3](https://arxiv.org/pdf/1705.07873#page=4)
+- The authors report $T_1>2\,\mathrm{ms}$ near 3.5 GHz. In the simultaneous relaxation and echo experiment they quote $T_1>1.5\,\mathrm{ms}$ and $T_{2,\mathrm{echo}}\approx2\,\mu\mathrm{s}$. They attribute the short echo time tentatively to first-order flux noise in both loops. [Benchmark, p. 1](https://arxiv.org/pdf/1705.07873#page=1); [time traces, p. 4](https://arxiv.org/pdf/1705.07873#page=4)
 
 **High-coherence fluxonium — Nguyen et al. (2019):**
 - Reported $T_2>100\,\mu\mathrm{s}$ reproducibly and above $300\,\mu\mathrm{s}$ in one device at the half-flux sweet spot.
@@ -71,24 +69,25 @@ Heavy fluxonium targets hardware-level suppression of bit-flip errors without gi
 - Benchmarked average physical-gate fidelity at $99.991(1)\%$.
 
 **Planar bosonic error correction — Jha et al. (2026, preprint):**
-- Coupled a heavy-fluxonium control qubit with $451\pm70\,\mu\mathrm{s}$ bit-flip lifetime to an on-chip Archimedean spiral resonator.
-- Prepared and stabilized finite-energy GKP states with measurement-free error correction. The corrected-to-uncorrected Pauli-averaged GKP lifetime ratio was $1.59\pm0.05$ ($35.3\pm0.9$ to $56.2\pm1.0\,\mu\mathrm{s}$).
-- Demonstrated the first standalone bosonic QEC experiment in a fully planar superconducting architecture, but did not yet exceed break-even relative to the Fock qubit or fluxonium controller.
+- At half flux, the controller’s time-averaged relaxation time was $451\pm70\,\mu\mathrm{s}$. [Device, p. 2](https://arxiv.org/pdf/2609.26880#page=2) [Table S2](https://arxiv.org/pdf/2609.26880#page=13)
+- Repeated pairs of echoed conditional displacements at the largest displacement used for correction gave a much shorter population-contrast decay time of $52.5\pm3.6\,\mu\mathrm{s}$. Excitation and leakage can also reduce this contrast, so the fit does not isolate relaxation. [Fig. S12(c)](https://arxiv.org/pdf/2609.26880#page=34); [interpretation, p. 35](https://arxiv.org/pdf/2609.26880#page=35)
+- Measurement-free correction stabilized finite-energy GKP states in an on-chip spiral resonator. [Protocol](https://arxiv.org/pdf/2609.26880#page=5) The logical lifetime increased from $35.3\pm0.9$ to $56.2\pm1.0\,\mu\mathrm{s}$ with correction, a factor of $1.59\pm0.05$. The authors averaged the three Pauli **decay rates** and inverted the result. [Table S4](https://arxiv.org/pdf/2609.26880#page=33) Both the Fock qubit and the fluxonium controller lived longer on this measure, so the experiment did not reach break-even. [Comparison, p. 6](https://arxiv.org/pdf/2609.26880#page=6)
 
 ## Key Metrics
 
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
-| Protected-transition $T_1$ | $>2\,\mathrm{ms}$ | Dipole tuned down at a roughly 3.5 GHz transition; dephasing remained flux-noise limited | [Lin et al. 2018](https://doi.org/10.1103/PhysRevLett.120.150503) |
+| Protected-transition $T_1$ | $>2\,\mathrm{ms}$ | Near 3.5 GHz in a tunable split-junction device, not a half-flux coherence time | [Lin et al., p. 1](https://arxiv.org/pdf/1705.07873#page=1) |
 | Ramsey coherence $T_2^*$ | $1.48\pm0.13\,\mathrm{ms}$ | Uncorrected half-flux coherence | [Somoroff et al. 2023](https://doi.org/10.1103/PhysRevLett.130.267001) |
 | 1Q physical-gate fidelity | $99.991(1)\%$ | Average gate fidelity | [Somoroff et al. 2023](https://doi.org/10.1103/PhysRevLett.130.267001) |
 | Fast-flux 1Q gates | $99.8\%$ in 20–60 ns | 14 MHz heavy fluxonium; nonadiabatic Landau-Zener control | [Zhang et al. 2021](https://doi.org/10.1103/PhysRevX.11.011010) |
-| Planar GKP control-qubit lifetime | $451\pm70\,\mu\mathrm{s}$ | Heavy-fluxonium bit-flip lifetime | [Jha et al. 2026](https://arxiv.org/abs/2609.26880) |
-| Planar GKP corrected/uncorrected lifetime ratio | $1.59\pm0.05$ | Pauli-averaged GKP lifetime, $35.3\pm0.9$ to $56.2\pm1.0\,\mu\mathrm{s}$; below break-even; preprint | [Jha et al. 2026](https://arxiv.org/abs/2609.26880) |
+| Bare controller $T_1$ | $451\pm70\,\mu\mathrm{s}$ | Time average at half flux | [Jha et al., Table S2](https://arxiv.org/pdf/2609.26880#page=13) |
+| Controller contrast decay during displacements | $52.5\pm3.6\,\mu\mathrm{s}$ | Exponential fit under repeated displacement pairs, not bare relaxation | [Jha et al., Fig. S12](https://arxiv.org/pdf/2609.26880#page=34) |
+| Planar GKP corrected/uncorrected lifetime ratio | $1.59\pm0.05$ | Inverse mean decay rate, below break-even | [Jha et al., Table S4](https://arxiv.org/pdf/2609.26880#page=33) |
 
 ## References
 
-### First demonstration
+### Selection-rule protection
 - Y.-H. Lin et al., "Demonstration of Protection of a Superconducting Qubit from Energy Decay," [Phys. Rev. Lett. 120, 150503 (2018)](https://doi.org/10.1103/PhysRevLett.120.150503) — [arXiv:1705.07873](https://arxiv.org/abs/1705.07873)
 
 ### Experimental demonstrations
@@ -110,7 +109,7 @@ Heavy fluxonium targets hardware-level suppression of bit-flip errors without gi
 - [[charge-noise-in-superconducting-qubits]] — heavy fluxonium inherits fluxonium's basic win of suppressing CPB-style charge dispersion before it layers on stronger matrix-element protection.
 - [[charge-noise-sweet-spot]] — heavy fluxonium gets its best coherence only at carefully chosen flux-protected operating points on top of that baseline charge insensitivity.
 - [[coherence-time-hierarchy]] — the millisecond-scale $T_1$ and $T_2$ claims are only meaningful in the sweet-spot versus off-sweet-spot context
-- [[noise-bias-and-asymmetric-error-channels]] — disjoint-support wavefunctions suppress relaxation more strongly than the remaining dephasing channels
+- [[noise-bias-and-asymmetric-error-channels]] — the balance of relaxation and dephasing depends on the bias point and noise coupling
 
 ## Related Entries
 

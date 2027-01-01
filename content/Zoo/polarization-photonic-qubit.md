@@ -3,22 +3,21 @@ title: Polarization Photonic Qubit
 entry_type: qubit
 technology_family: Photonic
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/polarization-photonic-qubit-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-08-05"
-figure_reviewed_at: "2026-08-05T04:32:43.370163+00:00"
 keywords: [photon polarization, horizontal vertical, waveplate, CNOT, quantum communication, integrated photonics]
 influence_score: 0.80
-last_updated: '2026-08-02'
+last_updated: '2027-01-01'
 generated_by: scibok-curation
 verified_by: codex-literature-audit-2026-08-02
 ---
 
 ## Figure
 
-![[polarization-photonic-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel (b) gives the quarter-wave plates the half-wave matrix and puts orthogonal H and V at non-antipodal points. Panel (d) sends light through a second analyzer after destructive detection.
 
 ## Description
 
@@ -26,11 +25,11 @@ A polarization photonic qubit encodes a two-level state in orthogonal polarizati
 
 $$|\psi\rangle=\alpha|H\rangle+\beta e^{i\phi}|V\rangle.$$
 
-Waveplates or integrated birefringent elements implement arbitrary single-qubit rotations, while polarizing beam splitters provide state analysis. Polarization is the most direct free-space photonic encoding and is ubiquitous in entanglement distribution and quantum communication. Its principal weakness is uncontrolled birefringence in fibres and integrated waveguides; time-bin and frequency-bin encodings often travel more robustly.
+Here $\alpha,\beta\geq0$, $\alpha^2+\beta^2=1$, and $\phi$ is the relative phase. A waveplate stack or integrated birefringent elements can implement arbitrary single-qubit rotations, while polarizing beam splitters provide state analysis. Polarization is the most direct free-space photonic encoding and is ubiquitous in entanglement distribution and quantum communication. Its principal weakness is uncontrolled birefringence in fibres and integrated waveguides; time-bin and frequency-bin encodings often travel more robustly.
 
 ## Hamiltonian and Control
 
-Any lossless polarization transformation is an $SU(2)$ rotation,
+A lossless transformation confined to these two modes is unitary. After removing an overall phase, it is an $SU(2)$ rotation about a unit axis $\mathbf n$,
 
 $$U(\theta,\mathbf n)=\exp\!\left(-i\frac{\theta}{2}\mathbf n\cdot\boldsymbol\sigma\right),$$
 
@@ -56,9 +55,9 @@ Polarization qubits are a mature quantum-communication encoding. Crespi et al. d
 
 ## Scaling Considerations
 
-- Fibre birefringence and polarization-mode dispersion demand active compensation.
-- Integrated circuits must preserve both polarization modes with matched loss and phase.
-- Deterministic photon-photon interactions remain absent; scalable computing relies on ancillas, feed-forward, cluster states, or fusion.
+- A drifting fibre transformation can require polarization tracking.
+- Unequal loss in the two modes can distort the state even when conditioned on photon survival.
+- With passive linear optics, the postselected CNOT is not a deterministic gate. Scaling requires additional resources such as ancillas and feed-forward.
 
 ## References
 
@@ -72,8 +71,8 @@ Polarization qubits are a mature quantum-communication encoding. Crespi et al. d
 
 - [[erasure-error-vs-pauli-error]] — photon loss is often detectable and should not be modeled as an anonymous Pauli error.
 - [[threshold-theorem]] — explains why probabilistic gates require architectural overhead rather than invalidating scalability outright.
-- [[coherence-time-hierarchy]] — decoherence is dominated by environment-induced birefringence and polarization-mode dispersion, which drive differential phase drift between $H$ and $V$; this is a dephasing problem, not a $T_1$ relaxation problem, and is why time-bin transport outlasts polarization on long fibers.
-- [[noise-bias-and-asymmetric-error-channels]] — uncontrolled birefringence biases the residual in-codespace error toward a $Z$-like phase channel in the $H$/$V$ basis while photon loss remains a separate flagged erasure, giving a naturally asymmetric error model.
+- [[coherence-time-hierarchy]] — A fixed birefringent element rotates polarization coherently. If the rotation varies during acquisition, averaging over different rotations can reduce the observed polarization. [Ferrari et al., Appendix E](https://arxiv.org/pdf/2607.07805#page=11)
+- [[noise-bias-and-asymmetric-error-channels]] — Random phase shifts about the $H/V$ axis give dephasing in that basis. Rotations about other axes can also change the $H/V$ populations. Losing the photon instead takes the state outside the one-photon subspace.
 
 ## Related Entries
 
