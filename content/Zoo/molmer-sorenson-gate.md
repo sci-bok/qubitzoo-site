@@ -3,7 +3,7 @@ title: Mølmer-Sørensen Gate
 entry_type: gate
 technology_family: Trapped Ion
 status: demonstrated
-figure_reviewed: true
+figure_reviewed: false
 first_proposed_year: 1999
 first_demonstrated_year: 2000
 keywords:
@@ -13,75 +13,56 @@ keywords:
 - bichromatic drive
 - XX gate
 influence_score: 0.79
-last_updated: '2026-06-09'
+last_updated: '2027-01-01'
 generated_by: scibok-curation
 verified_by: scibok-manual-2026-03-21
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/molmer-sorenson-gate-figure.provenance.json"
-figure_reviewed_by: "Codex scientific visual audit 2026-08-05"
-figure_reviewed_at: "2026-08-05T05:03:40.743575+00:00"
 ---
 
 ## Figure
 
-![[molmer-sorenson-gate-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel (b) says the red sideband increases phonon number even though the final ket shows one fewer phonon. Panel (d) mixes two different interaction phases.
 
 ## Description
 
-The **Mølmer-Sørensen (MS) gate** is the standard high-fidelity entangling gate in trapped-ion quantum computing. It uses a bichromatic laser field — two tones placed symmetrically around the qubit carrier frequency, near the red and blue motional sidebands — to generate an effective spin-spin (XX) interaction between two or more ions sharing a common motional mode.
+The **Mølmer-Sørensen (MS) gate** is a widely used entangling gate in trapped-ion quantum computing. It uses a bichromatic laser field — two tones placed symmetrically around the qubit carrier frequency, near the red and blue motional sidebands — to generate an effective spin-spin (XX) interaction between two or more ions sharing a common motional mode.
 
-The key physics is that each drive tone couples the ion's internal state to the shared motional bus: the blue-detuned tone drives $|0,n\rangle \to |1,n+1\rangle$ transitions while the red-detuned tone drives $|0,n\rangle \to |1,n-1\rangle$. When both tones act simultaneously on all addressed ions, the motional excitation is virtual — the motional state returns to its initial value after the gate duration — while a geometric phase accumulates that depends on the product of the ions' spin states. This produces the desired entangling interaction.
-
-A crucial practical advantage is that the MS gate does **not require ground-state cooling** of the motional mode. Because the interaction is mediated through virtual phonon excitation, the gate works for thermal motional states as long as the Lamb-Dicke parameter $\eta\sqrt{\bar{n}+1} \ll 1$ is satisfied.
+For a transition from the lower to the upper spin state, the red sideband removes a phonon and the blue sideband adds one. Together the tones exert a spin-dependent force. During the gate the mode can be displaced and entangled with the spins. It need not remain only virtually excited. [Gaebler et al., p. 3](https://arxiv.org/pdf/1604.00032#page=3)
 
 ## Hamiltonian
 
-In the interaction picture, the MS gate Hamiltonian for $N$ ions is:
+Take one harmonic mode of angular frequency $\nu$ and tones at $\omega_0\pm(\nu+\delta)$ about the carrier $\omega_0$. In the Lamb–Dicke and sideband rotating-wave approximations, choose phases so that
 
-$$H_{\text{MS}} = \hbar\Omega\sum_{i=1}^N \eta_i \sigma_\phi^{(i)} \left(a\, e^{-i\delta t} + a^\dagger e^{i\delta t}\right)$$
+$$H_I(t)/\hbar = F(a e^{i\delta t}+a^\dagger e^{-i\delta t}),\qquad F=\sum_i g_i\sigma_\phi^{(i)}.$$
 
-where $\Omega$ is the Rabi frequency, $\eta_i$ is the Lamb-Dicke parameter for ion $i$, $\delta$ is the detuning from the motional sideband, and $a$, $a^\dagger$ are the motional mode operators. After adiabatic elimination of the motional degrees of freedom, this reduces to an effective spin-spin interaction:
+Here $a$ annihilates a phonon, $\sigma_\phi=X\cos\phi+Y\sin\phi$, and the real, signed force amplitudes $g_i$ include the mode participation and drive strength in angular-frequency units.
 
-$$H_{\text{eff}} = \hbar\sum_{i<j} J_{ij}\,\sigma_\phi^{(i)}\sigma_\phi^{(j)}, \quad J_{ij} \propto \frac{\eta_i\eta_j\Omega^2}{\delta}$$
+For a constant pulse, the displacement vanishes after one loop, $T=2\pi/|\delta|$. The commutator at two times is $2i\hbar^2 F^2\sin[\delta(t_1-t_2)]$, so the closed-loop propagator is
 
-For a two-ion gate, evolution for time $\tau = \pi/(4J_{12})$ produces the maximally entangling unitary:
+$$U(T)=\exp[-i(T/\delta)F^2].$$
 
-$$U_{\text{MS}} = \exp\!\left(-i\frac{\pi}{4}\sigma_\phi^{(1)}\sigma_\phi^{(2)}\right)$$
+For two ions the cross term gives an angle $2g_1g_2T/\delta$. Choosing this to be $\pi/4$ with $\phi=0$ gives, up to a global phase,
+
+$$e^{-i\pi X_1X_2/4}|00\rangle=(|00\rangle-i|11\rangle)/\sqrt{2}.$$
 
 ## Motivation
 
-- The MS gate became the dominant trapped-ion entangling gate because it is experimentally **robust to motional-state preparation errors** — unlike early Cirac–Zoller gates, it does not require ground-state cooling.
-- Maps naturally onto global-beam plus local-addressing hardware used in modern ion-trap systems.
-- Scalable to multi-ion entangling operations via amplitude/frequency pulse shaping.
-- Achieves the highest two-qubit gate fidelities reported for any qubit platform (99.9%+).
+Ideal loop closure removes the dependence on the initial motional state. Ground-state cooling is not a mathematical requirement of this model, but occupied levels must remain in the Lamb–Dicke regime and all relevant modes must close. Heating and frequency drift can spoil the gate. [Error budget, Table I](https://arxiv.org/pdf/1604.00032#page=4)
 
 ## Experimental Status
 
-**Original proposal — Mølmer and Sørensen (1999):**
-- Proposed bichromatic driving scheme for entangling hot trapped ions without ground-state cooling.
-- Two papers: Mølmer and Sørensen, PRL 82, 1835 (1999) and Sørensen and Mølmer, PRL 82, 1971 (1999).
-
-**First multi-particle entanglement — Sackett et al. (2000):**
-- Demonstrated entanglement of up to 4 ions using the MS interaction at NIST.
-
-**High-fidelity demonstration — Benhelm et al. (2008):**
-- Achieved 99.3% Bell-state fidelity with $^{40}$Ca$^+$ ions using an MS gate.
-- First demonstration approaching fault-tolerant thresholds.
-
-**State-of-the-art — Ballance et al. (2016):**
-- Achieved 99.9% two-qubit gate fidelity with $^{43}$Ca$^+$ hyperfine qubits.
-- Used careful pulse shaping and error suppression techniques.
+- **MS gate.** Gaebler et al. drove the axial stretch mode of two $^9\mathrm{Be}^+$ ions. At about 30 μs their best maximum-likelihood Bell-state fidelity was $0.9992(4)$. They used the infidelity, $8(4)\times10^{-4}$, to estimate the MS gate error. They retained the microwave transfer error and did not use two-qubit randomized benchmarking. [Preprint, p. 3](https://arxiv.org/pdf/1604.00032#page=3); [analysis, p. 4](https://arxiv.org/pdf/1604.00032#page=4) The experiment used sideband cooling. [Preparation, p. 3](https://arxiv.org/pdf/1604.00032#page=3)
+- **A different native interaction.** Ballance et al. used a $\sigma_z\otimes\sigma_z$ phase gate in $^{43}\mathrm{Ca}^+$. At 100 μs they inferred a gate error of $1.1(7)\times10^{-3}$ by subtracting the spin-echo contribution from the Bell-state error after correcting for state preparation and measurement. [Gate, p. 1](https://arxiv.org/pdf/1512.04600#page=1); [analysis, p. 3](https://arxiv.org/pdf/1512.04600#page=3)
 
 ## Key Metrics
 
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
-| 2Q gate fidelity | 99.9%+ | State-of-the-art trapped-ion MS gate | [Ballance et al. 2016](https://doi.org/10.1103/PhysRevLett.117.060504) |
-| Gate time | 10–200 μs | Detuning/fidelity tradeoff | — |
-| Cooling requirement | No ground-state cooling required | Major practical advantage over Cirac–Zoller | — |
-| Gate type | XX (or YY) entangling | Geometric phase gate | — |
-| Scalability | Multi-ion entangling | Via pulse shaping; demonstrated for 4+ ions | [Sackett et al. 2000](https://doi.org/10.1038/35005011) |
+| MS gate error estimate | $8(4)\times10^{-4}$ | Beryllium-9, best Bell-state result at about 30 μs | [Gaebler et al., preprint p. 4](https://arxiv.org/pdf/1604.00032#page=4) |
+| Mean stretch-mode occupation | $\simeq0.006$ | After sideband cooling, not a cooling threshold | [Gaebler et al., p. 3](https://arxiv.org/pdf/1604.00032#page=3) |
 
 ## References
 
@@ -105,8 +86,8 @@ $$U_{\text{MS}} = \exp\!\left(-i\frac{\pi}{4}\sigma_\phi^{(1)}\sigma_\phi^{(2)}\
 
 ## Evergreen context
 
-- [[motional-mode-coupling-in-ion-traps]] — the bichromatic red/blue-sideband picture behind the virtual-phonon XX interaction
-- [[threshold-theorem]] — why the jump from proof-of-principle gates to 99.9% entangling fidelity matters for fault-tolerant viability
+- [[motional-mode-coupling-in-ion-traps]] — the bichromatic red/blue-sideband picture behind the closed-loop spin interaction
+- [[threshold-theorem]] — A state fidelity alone cannot establish fault tolerance.
 - [[divincenzo-criteria]] — the MS gate is the practical answer to the universal two-qubit-control criterion in modern ion-trap stacks
 
 ## Related Entries

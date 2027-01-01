@@ -16,7 +16,7 @@ keywords:
 - sympathetic cooling
 - shuttling
 influence_score: 0.92
-last_updated: '2026-12-28'
+last_updated: '2027-01-01'
 generated_by: scibok-curation
 extracted_by: scibok
 verified_by: scibok-deep-audit-2026-11-02
@@ -78,9 +78,8 @@ Trapped ions offer natural identical qubits (every $^{171}\text{Yb}^+$ ion is id
 - $T_2 > 10\,\text{hours}$ demonstrated in a decoherence-free subspace using $^{171}\text{Yb}^+$ qubit pairs sympathetically cooled by $^{138}\text{Ba}^+$ (Pi et al. 2026, [arXiv:2603.19631](https://arxiv.org/abs/2603.19631)).
 
 **High-fidelity gates — Ballance et al. (2016), Gaebler et al. (2016):**
-- Two-qubit gate fidelities $> 99.9\%$ demonstrated via Mølmer-Sørensen gates.
-- Ballance et al.: 99.9(1)% in $^{43}\text{Ca}^+$ hyperfine qubits.
-- Gaebler et al.: 99.948% (error $5.2 \times 10^{-4}$) in $^{9}\text{Be}^+$.
+- Gaebler et al. drove the axial stretch mode of two $^9\mathrm{Be}^+$ ions. At about 30 μs their best maximum-likelihood Bell-state fidelity was $0.9992(4)$. They used the infidelity, $8(4)\times10^{-4}$, to estimate the MS gate error. They retained the microwave transfer error and did not use two-qubit randomized benchmarking. [Preprint, p. 3](https://arxiv.org/pdf/1604.00032#page=3); [analysis, p. 4](https://arxiv.org/pdf/1604.00032#page=4)
+- Ballance et al. used a $\sigma_z\otimes\sigma_z$ phase gate in $^{43}\mathrm{Ca}^+$. At 100 μs they inferred a gate error of $1.1(7)\times10^{-3}$ by subtracting the spin-echo contribution from the Bell-state error after correcting for state preparation and measurement. [Gate, p. 1](https://arxiv.org/pdf/1512.04600#page=1); [analysis, p. 3](https://arxiv.org/pdf/1512.04600#page=3)
 
 **Readout via electron shelving:**
 - $> 99.99\%$ readout fidelity demonstrated (Myerson et al. 2008).
@@ -113,10 +112,10 @@ Trapped ions offer natural identical qubits (every $^{171}\text{Yb}^+$ ion is id
 | Memory coherence (KDDxy) | 666.9 ± 16.6 s | Fit for four initial superpositions of ¹⁷¹Yb⁺ with microwave decoupling and ¹³⁸Ba⁺ sympathetic cooling | [Wang et al., preprint Fig. 4a](https://arxiv.org/pdf/1701.04195#page=4) |
 | $T_2$ (DFS logical) | >10 h | $^{171}\text{Yb}^+$ pair, DFS encoding | [Pi et al. 2026](https://arxiv.org/abs/2603.19631) |
 | 1Q gate fidelity | 99.999985% | $^{43}\text{Ca}^+$ microwave RB; error $1.5 \times 10^{-7}$ | [Smith et al. 2024](https://arxiv.org/abs/2412.04421) |
-| 2Q gate fidelity | 99.9% | MS gate, $^{43}\text{Ca}^+$ | [Ballance et al. 2016](https://doi.org/10.1103/PhysRevLett.117.060504) |
+| MS gate error estimate | $8(4)\times10^{-4}$ | Beryllium-9, best Bell-state result at about 30 μs | [Gaebler et al., preprint p. 4](https://arxiv.org/pdf/1604.00032#page=4) |
 | Readout fidelity | 99.99% | Electron shelving / fluorescence | [Myerson et al. 2008](https://doi.org/10.1103/PhysRevLett.100.200502) |
 | Gate time (1Q) | 1–10 μs | Microwave or Raman | — |
-| Gate time (2Q) | 10–200 μs | MS gate; speed-fidelity tradeoff | — |
+| Phase gate duration | 100 μs | Calcium-43, point used for the quoted error estimate | [Ballance et al., p. 3](https://arxiv.org/pdf/1512.04600#page=3) |
 | Connectivity | All-to-all (in chain) | Via shared phonon modes | — |
 | Ions per chain | 10–50 | Practical limit before mode crowding | — |
 | Operating temperature | ~4 K (trap), ions at mK | Doppler + resolved sideband cooling | — |
@@ -145,7 +144,7 @@ Trapped ions offer natural identical qubits (every $^{171}\text{Yb}^+$ ion is id
 - A. H. Myerson et al., "High-Fidelity Readout of Trapped-Ion Qubits," [Phys. Rev. Lett. 100, 200502 (2008)](https://doi.org/10.1103/PhysRevLett.100.200502)
 - T. P. Harty et al., "High-Fidelity Preparation, Gates, Memory, and Readout of a Trapped-Ion Quantum Bit," [Phys. Rev. Lett. 113, 220501 (2014)](https://doi.org/10.1103/PhysRevLett.113.220501) | [arXiv:1403.1524](https://arxiv.org/abs/1403.1524)
 - C. J. Ballance et al., "High-Fidelity Quantum Logic Gates Using Trapped-Ion Hyperfine Qubits," [Phys. Rev. Lett. 117, 060504 (2016)](https://doi.org/10.1103/PhysRevLett.117.060504) | [arXiv:1512.04600](https://arxiv.org/abs/1512.04600)
-- J. P. Gaebler et al., "High-Fidelity Universal Gate Set for $^{9}\text{Be}^+$ Ion Qubits," [Phys. Rev. Lett. 117, 060505 (2016)](https://doi.org/10.1103/PhysRevLett.117.060505) | [arXiv:1604.00032](https://arxiv.org/abs/1604.00032) — 2Q error $5.2 \times 10^{-4}$
+- J. P. Gaebler et al., "High-Fidelity Universal Gate Set for $^{9}\text{Be}^+$ Ion Qubits," [Phys. Rev. Lett. 117, 060505 (2016)](https://doi.org/10.1103/PhysRevLett.117.060505) | [arXiv:1604.00032](https://arxiv.org/abs/1604.00032)
 - Y. Wang et al., "Single-qubit quantum memory exceeding ten-minute coherence time," [Nature Photon. 11, 646 (2017)](https://doi.org/10.1038/s41566-017-0007-1) | [arXiv:1701.04195](https://arxiv.org/abs/1701.04195) — see also P. Wang et al., [Nature Commun. 12, 233 (2021)](https://doi.org/10.1038/s41467-020-20330-w) for $T_2 > 1$ hour
 - M. C. Smith et al., "Single-qubit gates with errors at the $10^{-7}$ level," [Phys. Rev. Lett. 134, 230601 (2025)](https://doi.org/10.1103/42w2-6ccy) | [arXiv:2412.04421](https://arxiv.org/abs/2412.04421) — 1Q fidelity 99.999985%
 - J. Pi et al., "Beyond-Ten-Hour Coherence in a Decoherence-Free Trapped-Ion Clock Qubit," [arXiv:2603.19631 (2026)](https://arxiv.org/abs/2603.19631) — DFS logical-memory coherence exceeding ten hours

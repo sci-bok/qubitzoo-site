@@ -7,15 +7,14 @@ doi: 10.1103/PhysRevX.6.031006
 arxiv_id: '1602.00008'
 type: reference
 generated_by: scibok-curation
-last_updated: '2026-03-15'
+last_updated: '2027-01-01'
 ---
-Introduces binomial quantum codes: a family of bosonic error-correcting codes with compact support in Fock space, designed to correct errors from photon loss, gain, and dephasing up to a given order. Simpler to prepare than GKP states while offering comparable protection for small codes.
+For up to $L$ losses, $G$ gains or dephasing powers through $\hat n^D$, choose $S=L+G$ and $N=\max(L,G,2D)$. The logical states use **even and odd indices on the same Fock ladder**, not two offset ladders. [Michael et al., Eqs. (6)–(7)](https://arxiv.org/pdf/1602.00008#page=4)
 
 ## Key Results
-- Code words are superpositions of binomial-coefficient-weighted Fock states
-- Smallest code corrects single photon loss: |0_L⟩ = (|0⟩+|4⟩)/√2, |1_L⟩ = |2⟩
-- Corrects t photon loss errors using ≤ 2t+1 photons
-- Experimentally demonstrated in superconducting cavities
+- For a single loss, the two logical states have equal mean photon number 2 and occupy Fock levels 0, 2 and 4 between them. [Eq. (2)](https://arxiv.org/pdf/1602.00008#page=3)
+- Setting $L=t$ and $G=D=0$ in this construction gives a largest occupied photon number of $(t+1)^2$. [Eq. (7)](https://arxiv.org/pdf/1602.00008#page=4)
+- This is a theoretical construction. Continuous-time damping is corrected approximately, order by order in the time between checks. [Scope, p. 1](https://arxiv.org/pdf/1602.00008#page=1)
 
 ## Links
 - **Journal:** [Physical Review X](https://doi.org/10.1103/PhysRevX.6.031006)
