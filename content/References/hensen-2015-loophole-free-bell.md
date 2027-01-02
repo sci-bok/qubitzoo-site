@@ -6,13 +6,13 @@ journal: "Nature"
 doi: 10.1038/nature15759
 type: reference
 generated_by: scibok-audit-backfill
-last_updated: '2026-03-25'
+last_updated: '2027-01-02'
 ---
 
-This paper presents work on loophole-free bell inequality violation using electron spins separated by 1.3 kilometres.
+Hensen et al. entangled each spin with the emission time of a photon. The photons met at a beam splitter at station C. One early and one late detection in different output ports heralded entanglement of the two spins. Success was **probabilistic**, about $6.4\times10^{-9}$ per attempt. [Protocol, p. 3](https://arxiv.org/pdf/1508.05949#page=3); [Probability, p. 5](https://arxiv.org/pdf/1508.05949#page=5)
 
 ## Key Results
-- Presents loophole-free bell inequality violation using electron spins separated by 1.3 kilometres
+With a 3.7 μs window, the combined initialization and single-shot readout fidelities were (97.1 ± 0.2)% at A and (96.3 ± 0.3)% at B. These are local measurements, not the fidelity of the remote pair. [Fig. 2 and text](https://arxiv.org/pdf/1508.05949#page=4)
 
 ## Links
 - **Journal:** [Nature](https://doi.org/10.1038/nature15759)

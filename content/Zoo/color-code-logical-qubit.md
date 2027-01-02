@@ -5,7 +5,6 @@ technology_family: Cross-Platform
 moc_facets: [Codes]
 status: demonstrated
 first_proposed_year: 2006
-first_demonstrated_year: 2021
 keywords:
 - color code
 - logical qubit
@@ -13,72 +12,56 @@ keywords:
 - transversal gates
 - stabilizer code
 influence_score: 0.77
-last_updated: '2026-03-21'
+last_updated: '2027-01-02'
 generated_by: scibok-curation
 verified_by: scibok-manual-2026-03-21
-figure_reviewed: true
+figure_reviewed: false
 figure_renderer: "nano-banana-2"
 figure_model: "google/gemini-3.1-flash-image-preview"
 figure_provenance: "Figures/color-code-logical-qubit-figure.provenance.json"
-figure_reviewed_by: "codex-visual-physics-review-2026-07-25"
-figure_reviewed_at: "2026-07-26T02:25:00.961553+00:00"
 ---
 
 ## Figure
 
-![[color-code-logical-qubit-figure.png]]
+> [!warning] Figure withdrawn pending correction
+> Panel (a) gives adjacent faces the same label and places data sites on edges without a third link. The highlighted path in (b) does not specify a valid logical support.
 
 ## Description
 
-Color-code logical qubits are encoded in 2D or 3D topological stabilizer codes defined on trivalent, three-colorable lattices. Relative to surface codes, color codes can offer transversal implementation of a larger Clifford gate set (including the Hadamard and phase gates), reducing some lattice-surgery overheads for Clifford-heavy workloads.
+In a two-dimensional color code, qubits sit on vertices. Three edges meet at each bulk vertex, and adjacent faces have different colors in a three-coloring. Each face carries **both** an X check and a Z check on the same qubits. [Bombin and Martin-Delgado, p. 2](https://arxiv.org/pdf/quant-ph/0605138#page=2)
 
-The code is defined on a lattice where each face is assigned one of three colors (red, green, blue) such that no two adjacent faces share the same color. Physical qubits reside on the vertices. Both X-type and Z-type stabilizers are defined on the same faces, a key structural difference from the surface code.
+## Stabilizers and logical operators
 
-## Hamiltonian
+$$S_f^X=\prod_{i\in f} X_i,\qquad S_f^Z=\prod_{i\in f} Z_i,\qquad H=-\sum_f(S_f^X+S_f^Z).$$
 
-For each face $f$ in a colorable lattice:
+Checks of opposite types commute because their supports overlap on an even number of vertices. The common +1 eigenspace is the ground space of this ideal Hamiltonian. An experimental processor can instead measure the checks with ancillas. [Eq. (13)](https://arxiv.org/pdf/quant-ph/0605138#page=4); [Ryan-Anderson et al., PRX](https://doi.org/10.1103/PhysRevX.11.041058), Fig. 1.
 
-$$S_f^X = \prod_{i\in f} X_i, \qquad S_f^Z = \prod_{i\in f} Z_i$$
+A triangular patch with one boundary of each color encodes one qubit. Logical operators can be drawn as three strings meeting at a junction, one arm reaching each boundary. For the seven-qubit example in Ryan-Anderson et al., the three face supports are $\{1,2,3,4\}$, $\{2,3,5,6\}$ and $\{3,4,6,7\}$. Both logical X and logical Z can use sites 5, 6 and 7. That triple overlaps every face evenly but overlaps itself oddly, so the two logical operators anticommute. [Fig. 3](https://arxiv.org/pdf/quant-ph/0605138#page=3); [Ryan-Anderson et al., PRX](https://doi.org/10.1103/PhysRevX.11.041058), p. 2, Fig. 1.
 
-Code space is the +1 eigenspace of all face stabilizers. Logical operators correspond to colored string operators connecting boundaries of matching color.
+## Transversal gates
 
-## Motivation
+Hadamard exchanges X and Z on each face. A bitwise CNOT between corresponding sites of two identical triangular blocks implements logical CNOT. The phase gate needs more care. [Clifford operations, p. 3](https://arxiv.org/pdf/quant-ph/0605138#page=3)
 
-Color codes are a leading alternative to the surface code when gate-transversality and decoding tradeoffs favor reduced compilation overhead. The native transversal Clifford gate set eliminates the need for magic state distillation for H and S gates, which is especially advantageous for Clifford-heavy workloads common in many quantum algorithms.
+Applying $S=\operatorname{diag}(1,i)$ at every site sends a weight-$w$ face check $S_f^X$ to $(-1)^{w/2}S_f^X S_f^Z$ for even $w$. A hexagon gives a minus sign. The uniform construction works for faces of weight divisible by four. With $n\equiv3\pmod 4$ physical qubits in the triangular block, physical $S$ on every qubit implements logical $S^\dagger$. [Fig. 4 and text](https://arxiv.org/pdf/quant-ph/0605138#page=4) Thus the seven-qubit example uses physical $S^\dagger$ on all seven sites for logical $S$.
 
 ## Experimental Status
 
-**First fault-tolerant QEC with color code — Ryan-Anderson et al. (2021):**
-- Realized real-time fault-tolerant quantum error correction on a Quantinuum trapped-ion processor
-- Demonstrated fault-tolerant parity readout and logical qubit persistence through repeated QEC rounds
-- Color code on a distance-3 lattice with flag qubits
+Ryan-Anderson et al. used seven data qubits and three syndrome ancillas in a trapped-ion processor. They prepared logical Pauli eigenstates, used flagged syndrome circuits with conditional extra measurements and decoded in real time. Final destructive readout allowed one last syndrome correction. [Ryan-Anderson et al., PRX](https://doi.org/10.1103/PhysRevX.11.041058), pp. 1–2, 4–6.
 
-**Transversal Clifford gates — Ryan-Anderson et al. (2024):**
-- Demonstrated native transversal Hadamard and phase gates on encoded color-code qubits
-- Confirmed the architectural advantage of color codes for Clifford-heavy circuits
-- [arXiv:2404.02280](https://arxiv.org/abs/2404.02280)
+The mean logical error **per QEC cycle** was $1.75(4)\times10^{-2}$ from exponential fits for six logical Pauli eigenstates. The zero-cycle preparation and measurement error was $1.7(2)\times10^{-3}$ on average. Neither number is a logical gate fidelity or a memory lifetime. [Ryan-Anderson et al., PRX](https://doi.org/10.1103/PhysRevX.11.041058), p. 6, Fig. 4 and Table III.
 
 ## Key Metrics
 
 | Metric | Value | Notes | Fidelity reference |
 |--------|-------|-------|--------------------|
-| Logical lifetime | ~10 QEC rounds (d=3) | Demonstrated logical qubit persistence through repeated error correction | [Ryan-Anderson et al. 2021](https://doi.org/10.1103/PhysRevX.11.041058) |
-| 1Q gate fidelity (transversal H/S) | 99%+ (d=3) | Native Clifford advantage — transversal gates without magic state distillation | [Ryan-Anderson et al. 2024](https://doi.org/10.1126/science.adp6016) |
-| 2Q gate fidelity (logical CNOT) | ~97–99% (d=3, small scale) | Via code deformation; limited by physical gate fidelities | [Postler et al. 2022](https://doi.org/10.1038/s41586-022-04721-1) |
-| Threshold | ~0.1–1% | Decoder/noise model dependent | — |
-| Transversal Clifford support | Yes | Major architectural advantage | — |
-| Qubit overhead | Comparable order to surface code | Constants depend on layout | — |
-
-> **Note:** For QEC code entries, gate fidelities are logical-level operations on encoded information.
+| Code distance | 3 | One encoded qubit in seven data qubits | [Ryan-Anderson et al., PRX](https://doi.org/10.1103/PhysRevX.11.041058), pp. 1–2 |
+| Logical preparation and measurement error | $1.7(2)\times10^{-3}$ | Mean at zero cycles | [Ryan-Anderson et al., PRX](https://doi.org/10.1103/PhysRevX.11.041058), Table III |
+| Logical error per cycle | $1.75(4)\times10^{-2}$ | Mean fitted error over six input states | [Ryan-Anderson et al., PRX](https://doi.org/10.1103/PhysRevX.11.041058), Table III |
 
 ## References
 
-### Original proposal
-- H. Bombin and M. A. Martin-Delgado, "Topological Quantum Distillation," [Phys. Rev. Lett. 97, 180501 (2006)](https://doi.org/10.1103/PhysRevLett.97.180501) — [arXiv:quant-ph/0605138](https://arxiv.org/abs/quant-ph/0605138)
-
-### Experimental demonstrations
-- C. Ryan-Anderson et al., "Realization of Real-Time Fault-Tolerant Quantum Error Correction," [Phys. Rev. X 11, 041058 (2021)](https://doi.org/10.1103/PhysRevX.11.041058) — [arXiv:2107.07505](https://arxiv.org/abs/2107.07505)
-- C. Ryan-Anderson et al., "High-fidelity and fault-tolerant teleportation of a logical qubit using transversal gates and lattice surgery on a trapped-ion quantum computer," [arXiv:2404.02280 (2024)](https://arxiv.org/abs/2404.02280)
+- H. Bombin and M. A. Martin-Delgado, [Topological Quantum Distillation](https://doi.org/10.1103/PhysRevLett.97.180501), Phys. Rev. Lett. (2006).
+- C. Ryan-Anderson et al., [Realization of Real-Time Fault-Tolerant Quantum Error Correction](https://doi.org/10.1103/PhysRevX.11.041058), Phys. Rev. X (2021).
 
 ## Linked Papers
 
